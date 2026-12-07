@@ -1,19 +1,19 @@
 # Papers
 
-Current versions of the four papers, synced from the author's publication set on 2026-11-26. Earlier versions are archived with the author's Zenodo records, not here.
+Current versions of the four papers, synced from the author's publication set on 2026-12-07. Earlier versions are archived with the author's Zenodo records, not here.
 
 | Folder | Paper | PDF | SHA-256 (PDF) |
 |---|---|---|---|
-| [`full/`](full) | Entropic Scalar EFT: From Entanglement Microstructure to Gravity and Cosmic Structure | [Entropic_Scalar_EFT.pdf](full/Entropic_Scalar_EFT.pdf) | `756174663aae193d…` |
-| [`compact/`](compact) | Entropic Scalar EFT: Microstructure, Gravity, and the Retained Quantum Sector (Compact Derivation) | [Entropic_Scalar_EFT_Compact.pdf](compact/Entropic_Scalar_EFT_Compact.pdf) | `9af3dff380243473…` |
-| [`empirical-results/`](empirical-results) | History-dependent gravity and cosmological release: galaxy, cluster, and cosmological tests against MOND and ΛCDM | [Empirical_Results.pdf](empirical-results/Empirical_Results.pdf) | `b64159f3f1f515c5…` |
-| [`microstructure-cdt/`](microstructure-cdt) | A microscopic realization of causal triangulations with native matter and clock dynamics | [Microstructure_CDT.pdf](microstructure-cdt/Microstructure_CDT.pdf) | `749fb1651afceab6…` |
+| [`full/`](full) | Entropic Scalar EFT: From Entanglement Microstructure to Gravity and Cosmic Structure | [Entropic_Scalar_EFT.pdf](full/Entropic_Scalar_EFT.pdf) | `169dc849420b4d08…` |
+| [`compact/`](compact) | Entropic Scalar EFT: Microstructure, Gravity, and the Retained Quantum Sector (Compact Derivation) | [Entropic_Scalar_EFT_Compact.pdf](compact/Entropic_Scalar_EFT_Compact.pdf) | `d93b15a0eff6d815…` |
+| [`empirical-results/`](empirical-results) | History-dependent gravity and cosmological release: galaxy, cluster, and cosmological tests against MOND and ΛCDM | [Empirical_Results.pdf](empirical-results/Empirical_Results.pdf) | `3275ec3faebb9318…` |
+| [`microstructure-cdt/`](microstructure-cdt) | A microscopic realization of causal triangulations with native matter and clock dynamics | [Microstructure_CDT.pdf](microstructure-cdt/Microstructure_CDT.pdf) | `da40c69e32cec824…` |
 
 ## Contents
 
 **full/**: The full theory paper; the canonical reference. The Lean ledger maps its 1,437 statements to Lean names. Source: `source/Entropic Scalar EFT.tex` (single file).
 
-**compact/**: A condensed derivation of the full paper. Source: `source/Astra Quantum gravity completion compact.tex` (single file).
+**compact/**: A condensed derivation of the full paper. Source: `source/Entropic Scalar EFT Compact.tex` (single file).
 
 **empirical-results/**: The fifteen registered test families with their evidence and limits. Its data are in [`../data/`](../data). Source: `source/Empirical_Results.tex` with chapter inputs `01_` to `07_` and `figures/`.
 

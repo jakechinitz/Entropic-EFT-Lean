@@ -12,8 +12,12 @@ rotation-curve law, and fits SPARC with a lower $\chi^2$ when its $a_0$ is
 fitted. Against \LCDM, the stock model matches the cosmological
 fit with two fewer parameters, predicts $\Omega_\Lambda$, $H_0$ and the
 matter density, fixes $a_0$, and reaches the LMC and NGC~628 values with
-no halo freedom. \LCDM\ fits Antlia 2 and, at low concentration, the
-isolated-lens profiles more closely. Table~\ref{tab:headtohead} gives the
+no halo freedom. At low concentration \LCDM\ fits the isolated-lens
+profiles more closely. On Antlia 2 the stock remnant is colder and the
+cuspy halo hotter than the measured dispersion, with an evidence ratio
+near one. Wide binaries in Gaia DR4 follow the registered Newtonian
+outcome in a first analysis, an outcome the stock model shares with \LCDM.
+Table~\ref{tab:headtohead} gives the
 values and Section~\ref{sec:open} the open items.
 
 \subsection{The derivation has identifiable physical commitments}
@@ -220,6 +224,24 @@ G13 & \path{evidence/stock_transport/}. Eight-seed step responses with
 paired fixed-scale controls, and the response to $a_0=\epsilon cH(t)$
 from a settled state, for the spherical Milky Way benchmark
 in Section~\ref{sec:stocklags}. \\
+G14 & \path{02 Research/Forward tests 2026-11-09/REGISTRATION_2026-11-09_v2.txt}
+and \path{02 Research/Forward tests 2026-11-09/REGISTRATION_2026-11-09_v2.sha256}.
+Forward tests registered on 9 November 2026, including the Gaia DR4
+wide-binary outcome and its decision rule. The public repository holds
+the prediction and threshold in the full paper from commit
+\texttt{a90b8191ef}, pushed on 8 November 2026 and merged on
+14 November 2026. \\
+G15 & \path{02 Research/Gaia DR4 wide binaries 2026-12-06}: \path{NOTE.md},
+\path{plan.json}, \path{FROZEN.txt}, \path{scripts/}, and \path{results/}.
+First Gaia DR4 wide-binary likelihood with its frozen plan, variants,
+and simulated-sample checks. \\
+G16 & \path{02 Research/Gaia DR4 satellite orbits 2026-12-07}. Gaia DR3
+and DR4 systemic proper motions and pericentres of Crater II and
+Antlia 2. \\
+G17 & \path{02 Research/Antlia 2 DR4 orbit rerun 2026-12-07}: \path{NOTE.md},
+\path{INPUTS_DR4_rerun.md}, \path{analysis_dr4_output.txt}, and
+\path{bf_robustness_dr4.txt}. Antlia 2 moving-LMC grid on the Gaia DR4
+orbit. \\
 C1 & \path{02 Research/Full Planck tied abundance/model.py},
 \path{RESULTS.md}, and \path{fits_lenscorr.jsonl} in that folder;
 \path{02 Research/Dark energy prediction tests/common.py}.
@@ -350,10 +372,10 @@ The register is exploratory, with the existing outcomes known.}\label{tab:fiftee
 \multicolumn{4}{@{}l}{\textbf{Families registered as distinctive tests}}\\[3pt]
 S01 & High-redshift kinematics & Reference line projection agrees; galaxy catalogue residuals retain a high-redshift tension. & \ref{sec:redshift}\\
 S02 & CMB--galaxy normalization & Exponential-fit $a_0=1.25883\times10^{-10}\,\mathrm{m\,s^{-2}}$; standard linear-depletion value $1.25005\times10^{-10}\,\mathrm{m\,s^{-2}}$; conditional mass and survival factors. & \ref{sec:crossnorm}\\
-S10 & Binaries and Solar System & Cassini null benchmark is compatible; a Gaia catalogue likelihood remains open. & \ref{sec:binaries}\\
+S10 & Binaries and Solar System & Cassini null benchmark is compatible; the Newtonian wide-binary outcome was registered before Gaia DR4, and a first DR4 likelihood gives $\alpha_{\rm grav}=0.09\pm0.11$. & \ref{sec:binaries}\\
 S11 & $G$ and lepton masses & Close selected-formula values; finite routing tests leave discovery bias unquantified. & \ref{sec:constants}\\
 S13 & Milky Way, LMC, streams, tilt & LMC mass agreement and repeated tilt realizations; Galactic mass and a joint stream fit remain unresolved. & \ref{sec:lmc}, \ref{sec:halo}\\
-S14 & Satellites and tidal dwarfs & Crater II favors stock within the tested grids; Antlia 2 and odds depend strongly on model error. & \ref{sec:crater}\\
+S14 & Satellites and tidal dwarfs & Crater II favors stock within the tested grids; on its Gaia DR4 orbit Antlia 2 has an evidence ratio near one with both models off the measured dispersion; odds depend strongly on model error. & \ref{sec:crater}\\
 S15 & Old-disk vertical gravity & NGC~628 gives $\chi^2=2.04$ for five dispersions; a broader tracer and force comparison is needed. & \ref{sec:olddisk}\\
 \midrule
 \multicolumn{4}{@{}l}{\textbf{Families registered as recovery of established phenomenology}}\\[3pt]

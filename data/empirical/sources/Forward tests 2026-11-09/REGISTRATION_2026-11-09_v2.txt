@@ -1,0 +1,248 @@
+REGISTERED FORWARD TESTS
+Entropic Scalar EFT / Entanglement Capacity Geometry
+Jacob Chinitz
+Registration written 9 November 2026 (UTC)
+
+This note fixes numerical predictions, decision rules and analysis plans
+before the corresponding measurement, data set or computation is examined.
+Section 6 records what had been seen at the time of writing.
+
+Version 2, written 9 November 2026 at 20:46 UTC. It supersedes the note
+with SHA-256
+acba6276df9e185bfd63a53da8e9204918db6e27fae6a419f035d58145ad6861
+written at 20:26 UTC on the same day. Sections 1, 2 and 5 are unchanged.
+The prediction table of Section 3 and the bands, method and estimator of
+Section 4 are unchanged. Earlier project work located after 20:26 UTC is
+now recorded in Sections 3, 4 and 6, and the registered test of Section 3
+is moved to a sample that has not been published.
+
+All predictions use the published microstructure with no adjustment:
+
+  closure parameter        eta_*   = 0.0298668443935
+  sharing entropy          g       = 7.41980002357
+  galactic loading         epsilon = g/(4 pi^2) = 0.187945730
+  marked response          zeta_*  = 9 exp(-g) (1 - 8 eta_*/49)^(21/2)
+                                   = 0.005123584485
+
+
+1. TAU LEPTON MASS
+
+Prediction.
+  m_tau/m_e = 720^2 (2/7)^4 (1 + zeta_*)(1 + (2/7) zeta_*) = 3477.343310
+  m_tau     = 1776.9188 MeV      (m_e = 0.51099895069 MeV)
+The numerical uncertainty of the prediction is below 0.0001 MeV.
+
+Measurements at the time of writing.
+  PDG average                 1776.93 +- 0.09 MeV
+  Belle II (2023)             1777.09 +- 0.08 +- 0.11 MeV
+  BESIII (2014)               1776.91 +- 0.12 +0.10/-0.13 MeV
+
+Test. The BESIII tau-threshold scan now in analysis, announced with a total
+uncertainty near 0.07 MeV and a release expected in 2027, and any later
+measurement of equal or better precision.
+
+Decision rule. Let s be the total uncertainty of the new measurement,
+statistical and systematic in quadrature, and D its difference from
+1776.9188 MeV.
+  |D| <= 2 s            agreement
+  2 s < |D| <= 3 s      tension
+  |D| > 3 s, with the updated world average also beyond 3 of its own
+  standard deviations   failure of the second-shell factor (1 + (2/7) zeta_*)
+A result at the Belle II central value with s = 0.07 MeV gives |D| = 2.4 s.
+
+
+2. WIDE BINARIES IN GAIA DATA RELEASE 4
+
+Gaia DR4 is scheduled for 2 December 2026.
+
+Prediction. The Milky Way is the active transverse carrier. Stars and
+binaries inside it are resolved Einstein descendants and carry no separate
+transverse response. Binaries with separations of 10 to 30 kAU and total
+masses of 1 to 2 solar masses in the solar neighbourhood have Newtonian
+internal dynamics. The only departure is the smooth Galactic tide, with
+radial estimates
+  1.1e-5 <= Delta v / v <= 6e-4.
+In the acceleration ratio gamma_g = g_obs/g_Newton this is
+  |gamma_g - 1| <= 1.2e-3,
+and in the interpolation parameter alpha_grav of Banik et al. (0 Newtonian,
+1 Milgromian) it is alpha_grav = 0.
+
+Comparators. General relativity with cold dark matter gives the same
+Newtonian result. Milgromian dynamics with the Galactic external field
+gives an orbital-velocity enhancement of about 20 percent at these
+separations (Banik and Zhao 2018).
+
+Decision rule. A Gaia DR4 analysis that models undetected companions and
+reports a velocity enhancement of 1 percent or more (acceleration
+enhancement of 2 percent or more) at 10 to 30 kAU with a significance of
+three standard deviations or more, reproduced by a second independent DR4
+analysis, rejects the carrier nesting rule. DR4 analyses consistent with
+Newtonian dynamics at the few-percent level are the predicted outcome.
+
+The same nesting rule gives the Solar anomalous quadrupole Q_2 = 0 and
+leaves the galactic radial acceleration relation with a_0 = epsilon c H_0.
+
+
+3. REDSHIFT DEPENDENCE OF THE ACCELERATION SCALE
+
+Prediction, with no free coefficient.
+  a_0(z) = epsilon c H(z),      a_0(z)/a_0(0) = H(z)/H_0.
+
+Values in units of 1e-10 m/s^2 on the reference background
+(H_0 = 67.4 km/s/Mpc, Omega_m = 0.315) and on the frozen release cosmology
+(H_0 = 68.42 km/s/Mpc, Omega_m = 0.291):
+
+    z      H(z)/H_0 (ref)   a_0 (ref)   a_0 (frozen)
+   0.00       1.0000         1.2307       1.2494
+   0.33       1.1942         1.4697       1.4749
+   0.50       1.3222         1.6272       1.6247
+   0.75       1.5405         1.8960       1.8818
+   1.00       1.7903         2.2033       2.1772
+   1.25       2.0671         2.5441       2.5061
+   1.44       2.2937         2.8229       2.7758
+   2.30       3.4648         4.2643       4.1749
+
+The straight line that best represents the reference curve on a uniform
+grid over 0.33 <= z <= 1.44 has intercept 1.0028 and slope 1.2256. For the
+frozen release cosmology the line has intercept 1.0239 and slope 1.1784.
+The absolute normalization inherits the stellar-mass calibration of the
+sample, taken as 20 percent.
+
+Published summary values at the time of writing (MUSE-DARK III, Ciocan et
+al., A&A 709, L16, 2026; 79 star-forming galaxies, 0.33 < z < 1.44), in the
+same units:
+  forward model with the Milgromian law (their Appendix E)
+      a_0(z ~ 1) = 2.19 +0.12/-0.10;  line 1.03 +- 0.05, 1.20 +- 0.10
+  DC14 halo decomposition (their main text)
+      a_0(z ~ 1) = 2.38 +0.12/-0.10;  line 1.00 +- 0.04, 1.59 +- 0.10
+  best-evidence halo per galaxy (their Appendix D)
+      a_0(z ~ 1) = 2.61 +0.13/-0.09;  line 1.05 +- 0.05, 1.63 +0.13/-0.12
+The authors state that their measured evolution is faster than H(z). The
+three inferences differ by more than their quoted uncertainties, so the
+comparison depends on the mass model. The registered test below uses the
+fit made with the response law as the mass model.
+
+Earlier project analyses of a_0(z), all completed before this note.
+  July 2026. Binned a_0(z) was rebuilt from the public MUSE-DARK release
+  (rotation-curve radii, DC14 halo fits, disk masses and gas densities for
+  78 to 85 galaxies). With galaxy-level bootstrap errors the four redshift
+  bins have pulls +1.0, -0.2, 0.0 and -0.1 against 1.231 H(z)/H_0.
+  25 October 2026. A registered test on relaxed KROSS disks at z near 0.85
+  was inconclusive. The fitted factor on epsilon c H(z) was
+  log k = +0.195 +- 0.241 for the relaxed sample and +0.103 +- 0.234 for
+  the base sample.
+  29 October 2026. On the RC100 sample the law gives a dark fraction inside
+  the effective radius of 0.45 at z near 2 against an observed median of
+  0.27 +- 0.02. Six galaxies at z = 5.5 to 7.4 give chi^2 = 3.8 for this
+  theory, 3.8 for cold dark matter halos and 7.1 for a constant scale.
+  Central-value diagnostics on 263 KMOS3D, KGES and KROSS objects give a
+  median log-velocity residual of -0.087 dex under the H(z) law.
+The MUSE-DARK III sample is therefore a known comparison and carries no
+registered test here.
+
+Registered forward test. MUSE-DARK IV (the MUSCATEL sample of 212
+star-forming galaxies) is listed by its authors as in preparation, and no
+acceleration-scale result from it is public. The same rule applies to any
+later resolved sample at 0.3 < z < 3.
+
+  Prediction. For a sample spanning z_lo to z_hi, the straight-line
+  coefficients are those of the least-squares line through
+  a_0(z) = epsilon c H(z) on a uniform grid over that window, on the
+  reference background. The sample-wide scale is epsilon c H(z_med) at the
+  median redshift z_med.
+
+  Comparator. The fit that uses the Milgromian response law as the mass
+  model, the analogue of Appendix E of MUSE-DARK III. Halo-decomposition
+  fits are reported beside it.
+
+  Outcomes fixed in advance.
+    both line coefficients within two quoted standard
+    deviations of the prediction, and a_1 > 0 at three
+    standard deviations or more                          agreement
+    either coefficient beyond three standard deviations,
+    or a_1 consistent with zero                          failure
+    anything else                                        undecided
+
+
+4. THE FOUR-DIMENSIONAL LONGEST-CHAIN CONSTANT
+
+Definition. Points are sprinkled by a Poisson process of density rho in
+four-dimensional Minkowski space. In a causal interval of volume V the
+longest chain L obeys L (rho V)^(-1/4) -> m_4. The exact value is known only
+in two dimensions (m_2 = 2). The Bollobas-Brightwell bounds give
+1.855 <= m_4 <= 2.530.
+
+Role in the theory. With the Poisson event law, the longest-chain clock, the
+paired-cell volume and the absolute angular rule, the bare gravitational
+coefficient obeys
+  G_0/G_* = 0.1055192687 m_4^(8/3).
+The published papers use the illustrative value m_4 = 2.35 and state that
+exact equality requires m_4 = 2.32408. The registered connected-host
+lattice result is G_vol/G_0 = 1.064 with logarithmic standard error 0.089.
+
+Earlier work. A diamond-geometry campaign was registered on 15 October
+2026 and run on 16 and 17 October. Its primary result is the mean of
+L/N^(1/4) over four sprinklings of N = 3e7 points, 2.246 +- 0.012. By
+superadditivity this is a lower bound on m_4. Two-point extrapolations of
+that campaign gave m_4 between 2.29 and 2.34, depending on the assumed
+correction exponent. The computation registered here uses the growth form
+of the problem, in which the finite-size correction is a boundary effect of
+the periodic box and is extrapolated in the box size.
+
+Bands fixed in advance.
+  2.298 <= m_4 <= 2.350     G_0/G_* within 3 percent of one
+  2.234 <= m_4 <= 2.409     G_0/G_* within 10 percent of one
+  outside                   the paired-cell calibration needs a
+                            renormalization larger than 10 percent between
+                            G_0 and the measured coefficient
+
+Method. Growth form of the same problem. Poisson points of unit density
+fill [0,T] times a periodic box of side W in three space dimensions. Each
+point receives level 1 + (largest level among points in its causal past).
+The mean level of new points grows as v t, and
+  m_4 = v_inf / (pi/24)^(1/4) = v_inf / 0.6014987.
+The equality m_4 = 2.32408 corresponds to v_inf = 1.39793.
+
+Estimator. v(W) is the least-squares slope of the mean level against time
+on [T/2, T], for W = 8, 12, 16, 24, 32, 48 with T = 2000, 2000, 2000, 2500,
+3000, 4000 and independent seeds. The limit is the three-parameter fit
+v(W) = v_inf - A W^(-p). The quoted uncertainty combines the statistical
+error with half the spread of v_inf over fits that drop the smallest one
+and the smallest two sizes. A run at W = 64 in the transient regime is a
+cross-check and is expected within 0.3 percent of v_inf.
+
+Validation completed before any 3+1 growth rate was examined. The fast
+algorithm reproduces an all-pairs calculation point by point in 1+1, 2+1
+and 3+1 dimensions (zero mismatches in twelve test runs). In 1+1 dimensions
+the same estimator gives v_inf = 1.41389 +- 0.00060 against the exact value
+sqrt(2) = 1.41421.
+
+
+5. STANDING PREDICTIONS RESTATED
+
+  Newton constant      G_* = 6.6742891e-11 m^3 kg^-1 s^-2
+                       (CODATA 2022: 6.67430(15)e-11;
+                        NIST 2026:   6.67387(38)e-11)
+  Old-disk vertical dispersions of the DiskMass galaxies, registered
+  per galaxy with SHA-256
+  5a72f3e1a3ae0b659963a339ae54bd92253c34e2cd76f932903a9f6ad9b74427
+  Hubble constant      69.4 +- 0.6 km/s/Mpc with the homogeneous mode;
+                       a local value of 73 or above with an uncertainty of
+                       1 km/s/Mpc excludes the mode together with the
+                       abundance tie at three standard deviations
+
+
+6. STATE OF KNOWLEDGE AT REGISTRATION
+
+  Tau mass. The BESIII threshold-scan value is unpublished.
+  Wide binaries. Gaia DR4 is unreleased. Analyses of DR3 disagree with one
+  another, and an earlier registered comparison in this project on DR3
+  catalogues was undecided.
+  a_0(z). The MUSE-DARK III summary values and the earlier project analyses
+  listed in Section 3 are known. No MUSE-DARK IV result is public.
+  m_4. The lower bound and extrapolations of the October campaign listed in
+  Section 4 are known. For the growth computation, the 1+1 validation has
+  been run and timing runs in 3+1 dimensions were made with output
+  suppressed. The 3+1 production was started at 20:27 UTC, after the first
+  version of this note was frozen. No 3+1 growth rate had been examined
+  when this version was written.

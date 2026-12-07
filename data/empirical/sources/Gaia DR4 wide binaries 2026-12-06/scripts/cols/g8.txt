@@ -1,0 +1,1 @@
+source_id, has_systemic_rv, rv_assumed_sb2, fraction_double_lined, rv_renormalised_gof

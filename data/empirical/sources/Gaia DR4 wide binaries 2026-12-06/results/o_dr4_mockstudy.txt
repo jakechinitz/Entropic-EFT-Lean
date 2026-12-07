@@ -1,0 +1,2 @@
+mock study alpha_true=0.0: f_common: mean -0.008 sd 0.098 median +0.013  f_per_bin: mean -0.008 sd 0.119 median +0.010
+mock study alpha_true=1.0: f_common: mean +0.986 sd 0.145 median +0.996  f_per_bin: mean +0.939 sd 0.212 median +0.941

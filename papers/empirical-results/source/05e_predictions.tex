@@ -129,12 +129,14 @@ Cepheid or supernova distances, fitted with per-galaxy mass-to-light
 ratios, distances and inclinations under their priors, give
 $a_0=(1.21\pm0.19)\times10^{-10}\,\mathrm{m\,s^{-2}}$, or
 $H_0=66\pm11\,\kms\,\mathrm{Mpc}^{-1}$. All 153 galaxies of quality 1--2
-give $1.03\pm0.11$, and the subsamples range from $0.97$ for gas-dominated
+with inclinations of at least $30^\circ$ give $1.03\pm0.11$, and the subsamples range from $0.97$ for gas-dominated
 dwarfs to $1.37$ for massive galaxies with absolute distances; that drift,
 also seen in Section~\ref{sec:sparcthree}, sets the present systematic
 floor. A $2\%$ determination of $a_0$ with absolute distances separates
-$68.4$ from $73$ at $3\sigma$.
-\source{T1, section 27.3}
+$68.4$ from $73$ at $3\sigma$. The rotation-curve comparison of
+Section~\ref{sec:sparcthree} also excludes inclinations above $80^\circ$,
+which leaves 130 of the 153 galaxies and 38 of the 44.
+\source{T1, section 27.3; X1}
 
 
 \subsection{A common CMB-to-galaxy normalization}
@@ -195,8 +197,7 @@ halo. A radial Galactic-tide estimate for one to two solar masses at
 The range depends on separation, mass, and orientation; a universal
 $10^{-4}$ ceiling is unwarranted. The selected Solar quadrupole
 $Q_2=0$ is 0.89 quoted standard deviations from the Cassini central
-value. No full Gaia selection-and-contamination likelihood has been
-performed. \source{U1, S10}
+value. \source{U1, S10}
 
 MOND with the Galactic external field predicts relative velocities about
 20\% above the Newtonian value at separations beyond a few kAU. Analyses
@@ -204,6 +205,35 @@ of Gaia DR3 disagree: Chae reports a low-acceleration boost, and Banik et
 al. find a strong preference for Newtonian gravity. The stock prediction coincides with general relativity
 and \LCDM, so a settled wide-binary result separates the stock model from
 MOND. \cite{chae23,banik24}
+
+The Newtonian outcome was registered on 9 November 2026, before Gaia Data
+Release 4 appeared on 2 December 2026. The registered rule is that a
+velocity enhancement of one percent or more at 10--30 kAU, found at three
+standard deviations by a DR4 analysis that models undetected companions
+and reproduced by a second independent analysis, rejects the
+parent-carrier rule. The full paper in the public repository has stated
+the prediction and the one percent threshold since its commit of
+8 November 2026. \source{G14}
+
+A first DR4 analysis by this project fixed its selection and likelihood
+on DR3 and on simulated pairs before any DR4 pair velocity was computed.
+It selects main-sequence pairs within 200 pc, removes stars with a
+non-single-star solution, a third comoving star, or a resolved close
+companion, and fits the
+distribution of scaled relative velocity in eight separation bins from
+0.6 to 30 kAU together with a population of hidden companions. The
+parameter $\alpha_{\rm grav}$ is 0 for Newtonian dynamics and 1 for MOND
+with the Galactic external field. For 5897 pairs with total mass of one
+to two solar masses it gives $\alpha_{\rm grav}=0.09\pm0.11$, a velocity change of
+$(1.8\pm2.2)\%$ at 10--30 kAU. Nine predeclared variants span $-0.11$ to
+$+0.11$, and the same code on DR3 gives $0.07\pm0.11$. Simulated samples
+return $-0.01\pm0.10$ for Newtonian input and $0.99\pm0.15$ for the MOND
+comparator. The constraint comes mainly from 2.5--10 kAU, where the
+comparator predicts a ten percent rise in the median scaled velocity and
+the data show $(2\pm2)\%$. In the 10--30 kAU range alone the median
+exceeds the Newtonian forward model by $(4.9\pm3.7)\%$. The analysis uses
+one hidden-companion family and a 200 pc volume. Published DR4 analyses
+decide the registered test. \source{G15}
 
 \subsection{Stock selection discriminants}
 \label{sec:stocklags}

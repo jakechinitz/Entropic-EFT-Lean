@@ -2,6 +2,31 @@
 
 Dated notes for the Lean library, newest first. They were the opening sections of the README until 2026-11-08.
 
+## Gaia DR4: wide binaries and the Antlia 2 orbit (2026-12-07; paper text and data only)
+
+Full paper (Section 16, the status table, Section 27) and the empirical-results paper (abstract, Table 1, Sections 5.8
+and 10.7, open items, interpretation, evidence register S10 and S14, source keys G14 to G17).
+
+Wide binaries. The Newtonian outcome at 10 to 30 kAU and its one percent rejection threshold have been in the full
+paper in this repository since commit `a90b8191ef` (pull request 23, opened 8 November 2026); the decision rule was
+registered on 9 November 2026 (`data/empirical/sources/Forward tests 2026-11-09`). Gaia DR4 appeared on 2 December
+2026. A first DR4 likelihood by this project (5,897 pairs within 200 pc, selection and likelihood fixed on DR3 and
+simulated pairs before any DR4 pair velocity was computed, one hidden-companion family) gives alpha_grav = 0.09 +- 0.11
+on a scale where 0 is Newtonian and 1 is MOND with the Galactic external field: a velocity change of (1.8 +- 2.2)% at
+10 to 30 kAU against about 19% for the comparator. The registered decision rests on published DR4 analyses that model
+undetected companions; the papers say so. The 10 to 30 kAU bins alone give (4.9 +- 3.7)% over the Newtonian forward
+model, so most of the constraint comes from 2.5 to 10 kAU.
+
+Antlia 2. The preregistered satellite comparison used the Gaia DR2 proper motion. Gaia DR4 gives
+(-0.091 +- 0.004, +0.097 +- 0.004) mas/yr (DR3 agrees with three times the error), which moves the last pericentre
+with the LMC from 26-28 kpc to 36-39 kpc. Rerun on that orbit, the stock/NFW evidence ratio is 0.56 to 2.1 (it was
+0.007 to 0.019, an NFW preference of 50 to 140). The best stock remnant has 3.73 km/s against the measured 6.0 km/s,
+so Antlia 2 stays an open item. Crater II was not rerun; its DR4 motion agrees with the adopted one.
+
+Also in this sync: the naming and readability fixes of 2026-11-29 to all four papers (no number changed), including
+the compact source renamed to `Entropic Scalar EFT Compact.tex`. No Lean file, ledger row or status total changed.
+Not synced: the Gaia DR4 vertical-force first look and the Euclid stream pilot, which no paper cites.
+
 ## Q.11 corner boost and the finite-capacity premise (2026-11-26)
 
 Full paper Q.11, new paragraph "Corner boosts of quantized general relativity". In Chandrasekaran's Lorentzian
