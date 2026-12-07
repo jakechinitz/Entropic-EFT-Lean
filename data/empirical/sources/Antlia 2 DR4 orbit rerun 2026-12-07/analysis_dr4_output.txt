@@ -1,0 +1,49 @@
+Antlia 2 on the Gaia DR4 orbit, with LMC (same likelihood and priors as RESULTS_with_LMC.md)
+stock: runs 27, surviving 7, sigma range 1.61-3.88
+  Z(scatter 0.3) = 1.657e-10
+   L=1.94e-09 Antlia2_stock_m4_b1.0_npc1.json          sigma=3.73 Rh=2.76 M*=6.49e+05 tail=0.36 fstar=0.184
+   L=6.08e-10 Antlia2_stock_m4_b0.7_npc1.json          sigma=3.88 Rh=2.36 M*=1.40e+06 tail=0.25 fstar=0.398
+   L=4.10e-14 Antlia2_stock_m2_b0.7_npc1.json          sigma=3.12 Rh=2.10 M*=4.36e+05 tail=0.29 fstar=0.247
+   L=1.37e-19 Antlia2_stock_m4_b1.5_npc1.json          sigma=2.51 Rh=3.42 M*=9.19e+04 tail=0.47 fstar=0.026
+lcdm: runs 108, surviving 75, sigma range 6.30-17.55
+  Z(scatter 0.3) = 7.873e-11
+   L=5.91e-08 Antlia2_lcdm_m2_b1.0_h-0.9_npc1.json     sigma=8.67 Rh=2.34 M*=7.46e+05 tail=0.29 fstar=0.424
+   L=5.82e-08 Antlia2_lcdm_m4_b1.0_h-0.9_npc2.json     sigma=7.71 Rh=2.04 M*=5.97e+05 tail=0.29 fstar=0.170
+   L=3.18e-08 Antlia2_lcdm_m2_b1.0_h-0.9_npc2.json     sigma=7.18 Rh=2.16 M*=2.51e+05 tail=0.31 fstar=0.143
+   L=1.73e-08 Antlia2_lcdm_m4_b1.0_h-0.6_npc3.json     sigma=8.69 Rh=2.29 M*=4.93e+05 tail=0.25 fstar=0.140
+sigma 6.0 +- 0.4: halo scatter 0.3: Z_stock 1.66e-10  Z_lcdm 7.87e-11  Bayes factor stock/LCDM = 2.1
+sigma 6.0 +- 0.4: halo scatter 0.5: Z_stock 1.66e-10  Z_lcdm 2.98e-10  Bayes factor stock/LCDM = 0.556
+sigma 5.71 +- 1.08: halo scatter 0.3: Z_stock 5.30e-08  Z_lcdm 4.35e-10  Bayes factor stock/LCDM = 122
+sigma 5.71 +- 1.08: halo scatter 0.5: Z_stock 5.30e-08  Z_lcdm 9.33e-10  Bayes factor stock/LCDM = 56.9
+  LCDM offset +0.0 dex: best L 8.20e-11  sigma=10.17 Rh=2.47 M*=1.76e+05 tail=0.23 fstar=0.200
+  LCDM offset -0.3 dex: best L 8.80e-10  sigma=10.40 Rh=2.37 M*=6.38e+05 tail=0.21 fstar=0.181
+  LCDM offset -0.6 dex: best L 1.73e-08  sigma=8.69 Rh=2.29 M*=4.93e+05 tail=0.25 fstar=0.140
+  LCDM offset -0.9 dex: best L 5.91e-08  sigma=8.67 Rh=2.34 M*=7.46e+05 tail=0.29 fstar=0.424
+stock states:
+   Antlia2_stock_m1_b0.7_npc1.json sigma=2.29 Rh=1.86 M*=1.10e+05 tail=0.32 fstar=0.125
+   Antlia2_stock_m1_b0.7_npc2.json destroyed
+   Antlia2_stock_m1_b0.7_npc3.json destroyed
+   Antlia2_stock_m1_b1.0_npc1.json sigma=1.61 Rh=2.15 M*=1.70e+04 tail=0.41 fstar=0.019
+   Antlia2_stock_m1_b1.0_npc2.json destroyed
+   Antlia2_stock_m1_b1.0_npc3.json destroyed
+   Antlia2_stock_m1_b1.5_npc1.json destroyed
+   Antlia2_stock_m1_b1.5_npc2.json destroyed
+   Antlia2_stock_m1_b1.5_npc3.json destroyed
+   Antlia2_stock_m2_b0.7_npc1.json sigma=3.12 Rh=2.10 M*=4.36e+05 tail=0.29 fstar=0.247
+   Antlia2_stock_m2_b0.7_npc2.json destroyed
+   Antlia2_stock_m2_b0.7_npc3.json destroyed
+   Antlia2_stock_m2_b1.0_npc1.json sigma=2.38 Rh=2.50 M*=1.15e+05 tail=0.38 fstar=0.066
+   Antlia2_stock_m2_b1.0_npc2.json destroyed
+   Antlia2_stock_m2_b1.0_npc3.json destroyed
+   Antlia2_stock_m2_b1.5_npc1.json destroyed
+   Antlia2_stock_m2_b1.5_npc2.json destroyed
+   Antlia2_stock_m2_b1.5_npc3.json destroyed
+   Antlia2_stock_m4_b0.7_npc1.json sigma=3.88 Rh=2.36 M*=1.40e+06 tail=0.25 fstar=0.398
+   Antlia2_stock_m4_b0.7_npc2.json destroyed
+   Antlia2_stock_m4_b0.7_npc3.json destroyed
+   Antlia2_stock_m4_b1.0_npc1.json sigma=3.73 Rh=2.76 M*=6.49e+05 tail=0.36 fstar=0.184
+   Antlia2_stock_m4_b1.0_npc2.json destroyed
+   Antlia2_stock_m4_b1.0_npc3.json destroyed
+   Antlia2_stock_m4_b1.5_npc1.json sigma=2.51 Rh=3.42 M*=9.19e+04 tail=0.47 fstar=0.026
+   Antlia2_stock_m4_b1.5_npc2.json destroyed
+   Antlia2_stock_m4_b1.5_npc3.json destroyed

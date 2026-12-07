@@ -1,0 +1,4 @@
+Antlia 2 Bayes factor stock/LCDM on the DR4 orbit with LMC, by model-error allowance (sigma 6.0 +- 0.4)
+model error 10%: halo scatter 0.3 dex 2.1, 0.5 dex 0.556
+model error 20%: halo scatter 0.3 dex 1.1, 0.5 dex 0.892
+model error 30%: halo scatter 0.3 dex 0.891, 0.5 dex 0.836
