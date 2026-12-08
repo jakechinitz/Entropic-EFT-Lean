@@ -1,0 +1,14 @@
+WNP sn=dovekie off=0
+WNPM sn=dovekie off=0
+WNP sn=none off=0
+WNPM sn=none off=0
+WNP sn=dovekie off=1
+WNPM sn=dovekie off=1
+LCDM sn=dovekie off=0 mnu=0
+CPL sn=dovekie off=0 mnu=0
+CPLA sn=dovekie off=0 mnu=0
+GEO sn=dovekie off=0 mnu=0
+LCDM sn=pantheon off=0
+CPL sn=pantheon off=0
+CPLA sn=pantheon off=0
+GEO sn=pantheon off=0

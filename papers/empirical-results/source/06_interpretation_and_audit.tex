@@ -259,6 +259,18 @@ C8 & \path{02 Research/Retention gate from feedback simulations 2026-10-31}: \pa
 \path{grid_mass.py}, \path{mixtures.py}, \path{renvar.py}, their JSON outputs, and \path{NOTE.md}.
 Release integral with the feedback-resolved occupation as the retention gate, and its uncertainty;
 \path{frozen_likelihood/} holds the frozen-history fits. \\
+C9 & \path{02 Research/New tests 2026-12-08}: \path{PLAN.md}, \path{NOTE.md},
+\path{dark_energy/}, \path{literature_tests.py}, and \path{eg_desi.py}.
+Tests fixed in advance on 8 December 2026: the dark-energy sign in the
+matched likelihood, published Hubble-constant, optical-depth and
+acceleration-scale values, tidal dwarfs, and the wide-binary sample to
+300 pc. \\
+C10 & \path{02 Research/Cosmology review 2026-12-08}: \path{REVIEW.md},
+\path{harness_rev.py}, \path{inverse_ladder.py}, their JSON outputs, and
+\path{fits.zip}. Node model of the dark-energy density, Pantheon+ and
+massless-neutrino variants, the low-redshift supernova offset, the
+BAO-only sound-horizon product, and curvature-matrix errors of the fitted
+$H_0$. \\
 C3 & \path{02 Research/Formation operator check/RESULTS.md}.
 Formation abundance and the $5.333$ mass convention. \\
 C4 & \path{02 Research/High leverage closure 2026-10-21/fit_comparison.json},
@@ -370,7 +382,7 @@ The register is exploratory, with the existing outcomes known.}\label{tab:fiftee
 \toprule ID & Test & Present result and limit & See\\\midrule
 \endhead
 \multicolumn{4}{@{}l}{\textbf{Families registered as distinctive tests}}\\[3pt]
-S01 & High-redshift kinematics & Reference line projection agrees; galaxy catalogue residuals retain a high-redshift tension. & \ref{sec:redshift}\\
+S01 & High-redshift kinematics & Reference line projection agrees; a power-law fit to the binned MUSE-DARK scales lies $2.1\sigma$ from Hubble tracking; low-redshift samples leave the slope untested; galaxy catalogue residuals retain a high-redshift tension. & \ref{sec:redshift}\\
 S02 & CMB--galaxy normalization & Exponential-fit $a_0=1.25883\times10^{-10}\,\mathrm{m\,s^{-2}}$; standard linear-depletion value $1.25005\times10^{-10}\,\mathrm{m\,s^{-2}}$; conditional mass and survival factors. & \ref{sec:crossnorm}\\
 S10 & Binaries and Solar System & Cassini null benchmark is compatible; the Newtonian wide-binary outcome was registered before Gaia DR4, and a first DR4 likelihood gives $\alpha_{\rm grav}=0.09\pm0.11$. & \ref{sec:binaries}\\
 S11 & $G$ and lepton masses & Close selected-formula values; finite routing tests leave discovery bias unquantified. & \ref{sec:constants}\\
@@ -383,7 +395,7 @@ S03 & Local RAR and BTFR & Broad SPARC diagnostic and small BTFR scatter; the sc
 S04 & Galaxy weak lensing & Fifteen-bin diagonal score 10.06; reduction sensitivity and joint covariance remain. & \ref{sec:galaxylensing}\\
 S05 & CMB acoustic peaks & Planck-based matched fit and ACT comparison recover similar quality to the reference cosmology. & \ref{sec:cmb}\\
 S06 & Growth and Weyl power & ACT lensing score 16.21 over ten bins; DESI full-shape and nonlinear growth tests remain open. & \ref{sec:cmb}\\
-S07 & Dark-energy history and distances & Matched BAO/SN fit with exponential allocation; the feedback-resolved retention occupation gives $\Omega_\Lambda=0.709\pm0.02$ against $0.707$ with no input adjusted to it, and the frozen history fits with four parameters at $\Delta\chi^2=+1.07$. & \ref{sec:distances}\\
+S07 & Dark-energy history and distances & Matched BAO/SN fit with exponential allocation; the feedback-resolved retention occupation gives $\Omega_\Lambda=0.709\pm0.02$ against $0.707$ with no input adjusted to it, and the frozen history fits with four parameters at $\Delta\chi^2=+1.07$. The DESI preference for an evolving density costs a never-decreasing history 12.1 in $\chi^2$, and 2.3 with a free low-redshift supernova offset; \LCDM\ shares the cost. The fitted $H_0=68.46\pm0.11$ lies $6.2\sigma$ below the distance-network value and agrees with the red-giant-branch ladder and time delays. & \ref{sec:distances}, \ref{sec:desisign}\\
 S08 & Relaxed and colliding clusters & Positive stock targets and conserved encounters; outlier mechanisms and lens-map fits remain conditional. & \ref{sec:clusters}\\
 S09 & Slip and $E_G$ & Transfer predictions are compatible with two published estimates; a joint window-convolved fit is needed. & \ref{sec:eg}\\
 S12 & Waves and Lorentz tests & Luminal tensor branch is compatible with the polarization benchmark; operator-level Lorentz tests remain open. & \ref{sec:tensor}\\

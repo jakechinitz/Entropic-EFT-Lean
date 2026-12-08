@@ -1,0 +1,9 @@
+WNP sn=none off=0 start=run/WNPM_snnone_off0_mnu0.06_taufp_calfree_AL0.979_acc0.json tag=fromM
+WNPM sn=dovekie off=0 e0=0.05 tag=r2
+WNPM sn=none off=0 e0=0.05 tag=r2
+WNPM sn=dovekie off=1 e0=0.05 tag=r2
+WNP sn=dovekie off=0 start=run/WNPM_sndovekie_off0_mnu0.06_taufp_calfree_AL0.979_acc0.json tag=fromM
+WNP sn=dovekie off=1 start=run/WNPM_sndovekie_off1_mnu0.06_taufp_calfree_AL0.979_acc0.json tag=fromM
+GEO sn=dovekie off=0 start=/home/claude/cos/run/GEO_sndovekie_off0_mnu0.06_taufp_calfree_AL0.979_acc0.json tag=fisher
+LCDM sn=dovekie off=0 start=/home/claude/cos/run/LCDM_sndovekie_off0_mnu0.06_taufp_calfree_AL0.979_acc0.json tag=fisher
+GEO sn=none off=0 start=/home/claude/cos/run/GEO_snnone_off0_mnu0.06_taufp_calfree_AL0.979_acc0.json tag=fisher
