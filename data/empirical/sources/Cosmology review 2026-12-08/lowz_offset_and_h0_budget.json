@@ -1,0 +1,32 @@
+{
+ "LCDM, Om 0.304 (CMB+BAO+SN best fit)": {
+  "offset_mag": 0.03298596505856979,
+  "err": 0.01196136919282919,
+  "chi2_one_offset": 1634.5169327259064,
+  "chi2_two": 1626.911978662014
+ },
+ "LCDM, Om 0.298 (BAO+SN with offset)": {
+  "offset_mag": 0.036304816931955745,
+  "err": 0.01196136919282919,
+  "chi2_one_offset": 1636.1339721530676,
+  "chi2_two": 1626.9217008799314
+ },
+ "CPL best fit (0.3136, -0.80, -0.71)": {
+  "offset_mag": 0.0018502707352519268,
+  "err": 0.01196136919282919,
+  "chi2_one_offset": 1629.7079129219055,
+  "chi2_two": 1629.6839848905802
+ },
+ "paper budget (kernels 2.5, occupation shape 3.2, z_re 5.5, post-reionization gate 4.3)": {
+  "dI": 8.076509146902517,
+  "dH0": 2.0776375783830585
+ },
+ "plus label definition 20 percent of 95.5": {
+  "dI": 20.73740581654321,
+  "dH0": 5.334583644860151
+ },
+ "plus label definition 9 percent (lookback change only)": {
+  "dI": 11.797881165700899,
+  "dH0": 3.0349400724146505
+ }
+}

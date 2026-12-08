@@ -399,9 +399,9 @@ $X=(\boldsymbol1,\boldsymbol1_{z<0.1})$, the minimized statistic is
 \chi^2_{\rm SN}=r^TWr-
 (X^TWr)^T(X^TWX)^{-1}(X^TWr).
 \end{equation}
-Both cosmologies receive the same freedom. The present best-fit record
-does not save the fitted low-redshift offset, so a numerical offset is
-not assigned to it here. Supernova calibration remains part of the joint
+Both cosmologies receive the same freedom. In the matched harness the
+offset is $+0.033\pm0.012$ mag at the \LCDM\ best fit
+(Section~\ref{sec:desisign}). Supernova calibration remains part of the joint
 inference. \cite{desrecal,desrepo}\source{C1}
 
 \subsection{Accumulation at high redshift and dominance at late time}
@@ -695,6 +695,77 @@ against $1.20\times10^{-10}\,\mathrm{m\,s^{-2}}$ from rotation curves
 \cite{lelli17}. Neither uses galactic data.
 \source{C2, C7, C8}
 
+\subsection{The Hubble constant, the sound horizon, and the distance ladder}
+\label{sec:h0ladder}
+
+Three values of $H_0$ appear in this paper, and they differ in kind.
+The retention-gate chain of Section~\ref{sec:coolinggate} uses no distance
+measurement and gives $69.3\pm2.1\,\kms\,\mathrm{Mpc}^{-1}$. Its error
+combines the kernels, the occupation shape, the reionization redshift and
+the post-reionization gate. The definition of the progenitor label is a
+further term: in the archived run it moves the release integral by $+9\%$
+for a longer label lookback and by $-14\%$ to $-25\%$ for grouped gas alone.
+A $20\%$ term in $I_{\rm rel}$ widens the uncertainty to $\pm5.3$.
+
+The second value is a fit. The release model with the fitted mixing time
+on Planck, DESI DR2 and DES-Dovekie gives $H_0=68.46\pm0.11$, with the
+error taken from the curvature of the likelihood at its minimum. \LCDM\ on
+the same likelihood gives $68.34\pm0.28$. The tied abundance removes the
+freedom in the matter density, and the fitted value is correspondingly
+tight. Massless neutrinos move it to $68.9$, which makes the neutrino mass
+its largest systematic.
+
+The third value adds one parameter. The full paper's joint fit carries the
+trace-coupled homogeneous mode of the capacity field as an early-energy
+component with one fitted amplitude. It gives a peak fraction
+$0.018\pm0.010$, $H_0=69.4\pm0.6$ and $r_d=146.4\,$Mpc, with $\chi^2$ lower
+by $1.9$ than the release fit. The tied abundance limits the amplitude: a
+fraction of $0.05$ raises $\chi^2$ by $13.5$ at $H_0=71.2$, and $0.07$
+raises it by $34$. The model holds $H_0$ below about $71$.
+
+Baryon acoustic oscillations measure distances in units of the sound
+horizon. The thirteen DESI values with a constant vacuum density and no CMB
+input give $h\,r_d=101.56\pm0.68\,$Mpc. The release model has
+$r_d=147.3\,$Mpc, which corresponds to $H_0=68.95\pm0.46$, and
+$146.4\,$Mpc with the mode gives $69.37$. A value of $73.5$ requires
+$r_d=138.2\pm0.9\,$Mpc. With the DES-Dovekie supernovae and a free
+$w_0,w_a$ history the product falls to $99.43\pm0.79\,$Mpc and the
+required sound horizon to $135.3\pm1.1\,$Mpc. The evolving histories of
+Section~\ref{sec:desisign} lower the inferred $H_0$. The difference from
+the distance ladder is a difference of $6\%$ in the sound horizon, or
+$0.15$ mag in the supernova absolute magnitude.
+
+Local measurements divide. The Distance Network combination of Cepheid,
+tip-of-the-red-giant-branch and other calibrators gives
+$73.50\pm0.81$ \cite{h0dn}. The Chicago--Carnegie program gives
+$70.39\pm1.22\pm1.33\pm0.70$ from the tip of the red giant branch, and
+$68.81\pm1.79\pm1.32$ and $67.80\pm2.17\pm1.64$ from JWST tip and
+carbon-star distances alone \cite{freedman25}. Time delays of eleven
+lensed quasars use neither the ladder nor the sound horizon and give
+$71.1^{+2.4}_{-2.3}$ \cite{tdcosmo26}.
+\begin{center}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Measurement & $H_0$ & Release fit & With the mode & \LCDM \\
+ & & $68.46\pm0.11$ & $69.4\pm0.6$ & $68.34\pm0.28$ \\
+\midrule
+Distance Network & $73.50\pm0.81$ & $6.2\sigma$ & $4.1\sigma$ & $6.0\sigma$ \\
+Red-giant-branch ladder & $70.39\pm1.94$ & $1.0\sigma$ & $0.5\sigma$ & $1.1\sigma$ \\
+Lensing time delays & $71.1^{+2.4}_{-2.3}$ & $1.1\sigma$ & $0.7\sigma$ & $1.2\sigma$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+The fitted values agree with the red-giant-branch ladder and with the
+time delays. They lie $6.2$ and $4.1$ standard deviations below the
+network value, where \LCDM\ lies at $6.0$. Red-giant-branch, carbon-star
+and time-delay values that converge at $72$ or above with a total error
+near $1.5$ exclude the mode together with the tied abundance. The
+relation $a_0=\epsilon cH_0$ supplies a measurement inside the model
+(Section~\ref{sec:h0galaxies}): $H_0=73.5$ requires
+$a_0=1.342\times10^{-10}\,\mathrm{m\,s^{-2}}$.
+\source{C6, C9, C10; T1, section 19}
+
 \subsection{Equation of state, vacuum energy, and decisive tests}
 
 The vacuum stress has intrinsic $w_\Lambda=p_\Lambda/\rho_\Lambda=-1$.
@@ -706,11 +777,11 @@ w_{\rm eff}=-1-\frac{1}{3}\frac{d\ln\rho_\Lambda}{d\ln a}
 =-1-\frac{Q}{3H\rho_\Lambda}\le-1.
 \end{equation}
 This effective phantom sign comes from energy transfer. A reconstructed
-decrease of the physical vacuum density would contradict the monotone
-release law, provided the matter transfer and observational systematics
-were modeled consistently. A fitted $w_0,w_a$ curve under conserved-CDM
-assumptions is a different inference problem; its crossing of $-1$
-cannot alone decide this interacting model.
+decrease of the physical vacuum density contradicts the monotone
+release law. A fit with separately conserved matter measures the
+anchored density of equation~\eqref{eq:anchored}, which the law also
+keeps from decreasing when the CMB fixes the matter density.
+Section~\ref{sec:desisign} applies that test to the DESI data.
 
 Normalized microscopic probabilities are unchanged by a common shift
 of their energy origin. Coupling to gravity also requires the absolute
@@ -736,6 +807,91 @@ its nonlinear spatial predictions require a separate test.
 The present result demonstrates near-equal fit quality with a
 microscopically tied abundance and a physically interpretable release
 parameter in the specified pipeline.
+
+\subsection{The one-signed law and the preference for an evolving density}
+\label{sec:desisign}
+
+DESI DR2 with the CMB and supernovae prefers a dark-energy density that
+changes with time \cite{desi,desrecal}. In the harness of
+Section~\ref{sec:distances}, a free $w(a)=w_0+w_a(1-a)$ lowers $\chi^2$ by
+$12.3$ relative to \LCDM\ with DES-Dovekie, at $w_0=-0.801$ and
+$w_a=-0.713$. The DES analysis of the same three data sets gives
+$-0.803\pm0.054$ and $-0.72\pm0.21$ \cite{desrecal}. The preferred density
+is about $9\%$ above its present value at $z=0.2$--$0.5$ and falls toward
+$z=2$. The release law allows the fall toward high redshift and forbids
+the excess at low redshift.
+
+A fit that includes the CMB anchors the matter density at its early value.
+Against that anchor the release model's remaining density is the fluid of
+the covariant description above with the reference dust set to the
+undepleted stock, $\rho_{\rm ref}=\rho_{c0}^{\rm wb}a^{-3}$:
+\begin{equation}
+\rho_D=\rho_\Lambda-(\rho_{\rm ref}-\rho_C),\qquad
+\frac{d\rho_D}{d\ln a}=3(\rho_{\rm ref}-\rho_C)\ge0.
+\label{eq:anchored}
+\end{equation}
+The density that a CMB-anchored analysis assigns to dark energy never
+decreases under the release law, and such an analysis tests the law
+directly. For the fitted release history $\rho_D$ is $0.995$, $0.988$,
+$0.975$, $0.951$ and $0.893$ of its present value at $z=0.2$, $0.4$, $0.7$,
+$1.1$ and $1.8$, and its equation of state runs from $-1.007$ today to
+$-1.14$ at $z=2.3$. An analysis without the CMB that anchors on the present
+matter density assigns the same history $w=-0.997$ at $z=0.5$ and $-0.985$
+at $z=1$. The sign depends on the anchor, and the size stays below $1.5\%$.
+
+Let $C$ be the $\chi^2$ of the best history whose density never decreases
+minus the $\chi^2$ of the best free history. Two forms are used: $w_0,w_a$
+restricted to $w(a)\le-1$ at every epoch, and the logarithm of the density
+at $z=0.2$, $0.4$, $0.7$, $1.1$ and $1.8$ with monotone interpolation and a
+constant density beyond.
+\begin{center}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Data & \LCDM & Release & Free $w_0,w_a$ & $C$, $w_0,w_a$ & $C$, nodes \\
+\midrule
+Planck, DESI & 603.741 & $+0.16$ & $-9.28$ & 7.0 & $\ge4.4$ \\
+with DES-Dovekie & 2239.026 & $+0.85$ & $-12.29$ & 12.1 & 11.4 \\
+with DES-Dovekie, low-$z$ offset & 2230.636 & $+0.16$ & $-4.16$ & 2.3 & 3.6 \\
+with Pantheon+ & 2009.660 & $+0.64$ & $-8.85$ & 8.5 & \\
+with DES-Dovekie, $\sum m_\nu=0$ & 2235.576 & $+1.15$ & $-10.60$ & 10.6 & \\
+\bottomrule
+\end{tabular}
+\end{center}
+The release and $w_0,w_a$ columns are differences from \LCDM. The release
+fits use the fitted mixing time. The release model lies within $1.2$ of
+\LCDM\ in every row, and both sit at the constant-density corner of the
+allowed region. The preference counts against both. The Pantheon+ row
+uses the supernovae of that sample above $z=0.01$ \cite{pantheonplus}.
+
+Its size depends on the low-redshift supernovae. The 201 supernovae below
+$z=0.1$ come from surveys other than DES. One free magnitude offset for
+them takes the value $+0.033\pm0.012$ mag at the \LCDM\ best fit and
+$+0.002$ at the best $w_0,w_a$ fit, and with it $C$ falls from $12.1$ to
+$2.3$. Baryon acoustic oscillations and supernovae without the CMB, with
+the offset free, prefer $w_0,w_a$ over a constant density by $0.5$ in
+$\chi^2$. Planck and DESI without supernovae give $C=7.0$ at
+$w_0=-0.29$, $w_a=-2.09$ and $H_0=62.5$.
+
+With DES-Dovekie as released the free nodes give densities
+$1.093\pm0.043$, $1.007\pm0.049$, $1.239\pm0.099$, $0.873$ and $0.712$ of
+the present value. The best never-decreasing history is constant to
+$z=0.7$ and falls to $0.93$ at $z=1.1$ and $0.55\pm0.21$ at $z=1.8$. It
+lies $6.2$ below \LCDM\ in $\chi^2$ with five added parameters, and the
+release history has $0.95$ and $0.89$ at those redshifts. The data above
+$z=1$ lean in the direction of the release law at low significance. The
+excess at $z=0.2$--$0.5$ is the feature the law forbids. A non-parametric
+reconstruction of vacuum energy exchanging with cold dark matter finds
+transfer from matter to vacuum at early times and the reverse at low
+redshift \cite{lizhang25}.
+
+A single-survey supernova sample at low redshift tests the $0.033$ mag
+offset, and the next DESI release tests the part carried by baryon
+acoustic oscillations and the CMB. A decline below $z=0.5$ that survives
+both rejects the one-signed law. The harness uses Planck 2018
+\texttt{plik\_lite} with a prior on the optical depth and has no CMB
+lensing reconstruction; the node fit without supernovae stopped at
+$\chi^2=594.95$ before convergence. \source{C6, C9, C10}
 
 \subsection{A self-limiting local completion and its coupling}
 The unit-clock action is exact above a selected depletion threshold.

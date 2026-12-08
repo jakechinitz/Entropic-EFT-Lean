@@ -9,12 +9,12 @@
    "sha256": "3c727739535d273c943a06b3bc31dd9053b40bc7050834b788e3e4f183154744"
   },
   "empirical-results/Empirical_Results.pdf": {
-   "bytes": 1381430,
-   "sha256": "3275ec3faebb9318215817518275fe744c0d7e77f38b17cadc6acdd9291d6f68"
+   "bytes": 1402264,
+   "sha256": "6dbabbfa5eae1568d6a0c6e87ac6c5bc354d30d0c21cee38a39e0a17f5056640"
   },
   "empirical-results/source/01_results_and_basis.tex": {
-   "bytes": 17719,
-   "sha256": "5d57fb3e188dd5b5be3431d4d67eb68a1b9abd6c9e57ba09abfaea6a24a1aedb"
+   "bytes": 18754,
+   "sha256": "78e14d3b468007c4926cdcb82f4a1f95437dd2ae0df7a1a2bb8745a7e4a15488"
   },
   "empirical-results/source/02_acceleration.tex": {
    "bytes": 14212,
@@ -29,8 +29,8 @@
    "sha256": "c0485c87e6920312ab9a8b1fe7c0c6ae94d000ae113534131391ca2f89a6190a"
   },
   "empirical-results/source/05_cosmology.tex": {
-   "bytes": 40566,
-   "sha256": "582c8468750a04b4a520876c8dd782989e501476134611821d63ae6fa5a559f3"
+   "bytes": 49086,
+   "sha256": "46281fbd8c33cbe3635c31ab25bb46e8cf63012406ab96b79c376361edee4952"
   },
   "empirical-results/source/05b_clusters.tex": {
    "bytes": 16040,
@@ -45,24 +45,24 @@
    "sha256": "8fda747185e026f1f5793b6bb8f9057c49d5c0c05b66a8cd4a5a366523d17172"
   },
   "empirical-results/source/05e_predictions.tex": {
-   "bytes": 15041,
-   "sha256": "ae2426ac5ff38a4229fcf86ecedf9e185d2d9bf8a93ef4624c00a52113630359"
+   "bytes": 16274,
+   "sha256": "ad52921aa439773de3dd3f9702b388a1a1845c9ffa5459304e8db38cdf4f4770"
   },
   "empirical-results/source/05f_open.tex": {
-   "bytes": 6674,
-   "sha256": "7b6c7c8280ea229e80e59dc5c64c5eba97edb01b458584495f2de7b7c1082ab5"
+   "bytes": 7734,
+   "sha256": "3719ac7d1686c8680775e835ec052e5315a12bf9da5fc87170cbdc614ef74e9c"
   },
   "empirical-results/source/06_interpretation_and_audit.tex": {
-   "bytes": 26046,
-   "sha256": "f913f4fe5bec70017974ac9a201395ea56631d3cb92d605e36a9598ff7cfb9f0"
+   "bytes": 27244,
+   "sha256": "16a28a3b783b3fb45649d2be5c9d59ac6871494acdebfd879fe7822064441d81"
   },
   "empirical-results/source/07_references.tex": {
-   "bytes": 10940,
-   "sha256": "00b985efe5c573740c7f02943658af6d952850d542e0003b879648efbc05f4b4"
+   "bytes": 12584,
+   "sha256": "19eab759db7a208769a465d142eaf5cfa899d1d4405f2678e494edbbe760cbb4"
   },
   "empirical-results/source/Empirical_Results.tex": {
    "bytes": 4114,
-   "sha256": "3a869ef3088d5dd56b6bf7f6e1290c21abda484641e4356363340e697b403b07"
+   "sha256": "dc0e642582b84f69afbe0bcd154737ea4e60188609f44850f9973bcff4ae4df7"
   },
   "empirical-results/source/figures/a0z_three.pdf": {
    "bytes": 19955,
@@ -189,12 +189,12 @@
    "sha256": "1920f96ba15cb6747e8c69c3c1f4965ce00792e2f7cf40b8c813605950158633"
   },
   "full/Entropic_Scalar_EFT.pdf": {
-   "bytes": 2603540,
-   "sha256": "169dc849420b4d08a4d0a847e3104220ab16290061b19fbaf2396cb439981f0c"
+   "bytes": 2604646,
+   "sha256": "d5d0356e28922a729458a8810ce1a675f69c7bfc5d57aa3d9878563022fa7b3d"
   },
   "full/source/Entropic Scalar EFT.tex": {
-   "bytes": 1560617,
-   "sha256": "7c5387702557e8c81f9d4c5e1fbd40f3716557f7dc0ac983d784233a1cf06929"
+   "bytes": 1561472,
+   "sha256": "5e1c761d68c43f3de1f225d969c14df66d8f8030818315e9acf3316c767893ac"
   },
   "microstructure-cdt/Microstructure_CDT.pdf": {
    "bytes": 572940,
@@ -245,5 +245,5 @@
    "sha256": "7b0b92dcec7b31b367b3318e193c90be929beec4909694d551ee3b57ae5d2596"
   }
  },
- "synced": "2026-12-07"
+ "synced": "2026-12-08"
 }

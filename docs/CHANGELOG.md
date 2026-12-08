@@ -2,6 +2,35 @@
 
 Dated notes for the Lean library, newest first. They were the opening sections of the README until 2026-11-08.
 
+## Hubble constant and dark-energy evolution stated against current data (2026-12-08; paper text and data only)
+
+Empirical-results paper: new Sections 8.11 (Hubble constant, sound horizon, distance ladder) and 8.13 (the one-signed
+release law against the DESI preference for an evolving density); two rows in Table 1 and two sentences under "Where
+the stock model trails"; the acceleration-scale section; open items (nine); evidence register S01 and S07; source keys
+C9 and C10; seven references. Full paper: Section 27 and Appendix O, the statement on conserved-matter w0, wa fits.
+No abstract changed.
+
+Hubble constant. Three values are separated by status: the retention-gate chain 69.3 +- 2.1 (+- 5.3 once the
+label-definition range of the archived run is included); the release model fitted to Planck 2018, DESI DR2 and
+DES-Dovekie, 68.46 +- 0.11 (LCDM on the same likelihood 68.34 +- 0.28); and 69.4 +- 0.6 with the fitted early mode,
+which the tied abundance caps near 71. Against the Distance Network value 73.50 +- 0.81 the fits stand at 6.2 and
+4.1 sigma (LCDM 6.0); they agree with the Chicago red-giant-branch ladder (1.0 and 0.5 sigma) and with TDCOSMO time
+delays (1.1 and 0.7). DESI BAO alone give h r_d = 101.56 +- 0.68 Mpc, so 73.5 needs r_d = 138.2 +- 0.9 Mpc against
+the model's 147.3 (146.4 with the mode). The H0 rule in the October registrations ("local H0 >= 73 with 1 km/s/Mpc
+uncertainty") was already met by published values when it was written and is not a forward test; the registered
+files are unchanged.
+
+Dark energy. With the CMB anchoring the matter density, the density a conserved-matter fit assigns to dark energy
+never decreases under the release law, so the w0, wa sign test applies to it. The best never-decreasing history is
+worse than the best free history by 12.1 in chi-squared with DES-Dovekie as released (11.4 with a five-node density
+model), 7.0 with no supernovae, 8.5 with Pantheon+, and 2.3 when the 201 supernovae below z = 0.1 carry a free
+offset, which takes the value 0.033 +- 0.012 mag. The release model is within 1.2 of LCDM in every combination; LCDM
+sits at the same constant-density corner. The harness has no CMB lensing reconstruction, ACT or SPT data.
+
+Data: `data/empirical/sources/New tests 2026-12-08` (plan fixed before the runs; also the wide-binary sample to
+300 pc, alpha_grav = 0.174 +- 0.096 on 12,715 pairs, which no paper cites yet) and
+`data/empirical/sources/Cosmology review 2026-12-08`. No Lean file, ledger row or status total changed.
+
 ## Gaia DR4: wide binaries and the Antlia 2 orbit (2026-12-07; paper text and data only)
 
 Full paper (Section 16, the status table, Section 27) and the empirical-results paper (abstract, Table 1, Sections 5.8
