@@ -1,0 +1,54 @@
+{
+ "before": {
+  "vertices": 6,
+  "simplices": 2,
+  "interior_area": 0.0,
+  "max_interior_deficit": 0.0,
+  "volume": 0.15166895602667743
+ },
+ "centroid": {
+  "vertices": 7,
+  "simplices": 8,
+  "interior_area": 17.009709521344217,
+  "max_interior_deficit": 8.881784197001252e-16,
+  "volume": 0.15166895602667743
+ },
+ "generic_point": {
+  "vertices": 7,
+  "simplices": 8,
+  "interior_area": 17.434263882865967,
+  "max_interior_deficit": 8.881784197001252e-16,
+  "volume": 0.15166895602667746
+ },
+ "triangle_split": {
+  "vertices": 8,
+  "simplices": 16,
+  "interior_area": 35.82301607354137,
+  "max_interior_deficit": 8.881784197001252e-16,
+  "volume": 0.1516689560266774
+ },
+ "rows_dV_dP_dA": [
+  [
+   1.0,
+   6.0,
+   17.009709521344217
+  ],
+  [
+   1.0,
+   6.0,
+   17.434263882865967
+  ],
+  [
+   1.0,
+   8.0,
+   18.81330655219715
+  ]
+ ],
+ "determinant": -0.8491087230434999,
+ "volume_changes": [
+  0.0,
+  2.7755575615628914e-17,
+  -2.7755575615628914e-17
+ ],
+ "max_interior_deficit": 8.881784197001252e-16
+}

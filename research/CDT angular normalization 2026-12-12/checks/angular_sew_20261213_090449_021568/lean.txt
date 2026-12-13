@@ -1,0 +1,9 @@
+Lean 4.35.0, source SHA256 b6e777aa0c9e7e74eb066a22ccff08430631e8d7dc89fb516cc07b6bff87765e, exit 0
+AngularSewing.lean:2:0: warning: 
+'Mathlib.Data.Real.Archimedean' has been deprecated: please replace this import by
+
+import Mathlib.Algebra.Order.Archimedean.Real.Basic
+'AngularSewing.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularSewing.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularSewing.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularSewing.gram' depends on axioms: [propext, Classical.choice, Quot.sound]

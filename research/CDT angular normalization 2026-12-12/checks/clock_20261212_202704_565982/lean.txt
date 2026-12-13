@@ -1,0 +1,4 @@
+Lean 4.35.0, source SHA256 0970978beb18cf243753795765d678bc33f2492fc820fc8b6d0ffd3f33131e2f, exit 0
+'ClockMixture.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockMixture.mixture_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockMixture.scale' depends on axioms: [propext, Classical.choice, Quot.sound]

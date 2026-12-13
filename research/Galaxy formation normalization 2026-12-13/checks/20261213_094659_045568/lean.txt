@@ -1,0 +1,6 @@
+Lean 4.35.0, SHA256 b09256fc451e5d95a17801a44a523a8b95e67e9b3ad49520808975005dde663b, exit 0
+'SourceCount.click_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceCount.count_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceCount.one_per_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceCount.no_common_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceCount.count_varies' depends on axioms: [propext, Classical.choice, Quot.sound]

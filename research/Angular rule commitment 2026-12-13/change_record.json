@@ -1,0 +1,76 @@
+{
+ "label": "20261213_pre_angular_commitment",
+ "script_sha256": "0bab8c2c6a25419b57bdcba28f811550ee18cf5f47b6127dc58ae9bc25e0e8f6",
+ "files": [
+  {
+   "path": "01 Current Papers/Full/Entropic Scalar EFT.tex",
+   "backup": "01 Current Papers/Full/Previous Versions/Entropic Scalar EFT_20261213_pre_angular_commitment.tex",
+   "sha256_before": "5e1c761d68c43f3de1f225d969c14df66d8f8030818315e9acf3316c767893ac",
+   "sha256_after": "b16b493745424b190fb84f57c924127f2e546497776ad939cd2d5ccfa1f51387",
+   "changes": [
+    "Section 1.1: second commitment, added sentence",
+    "Section 23: status of the gluing tensor and measure",
+    "Section 23.1: origin of the full-turn rule",
+    "Section 23.1: host measure",
+    "Section 26 table: connected covariant history weight",
+    "Section 26 table: microstructure Hamiltonian, status",
+    "Section 26 table: microstructure Hamiltonian, description",
+    "H.9a: closure status",
+    "H.10: native measure",
+    "H.10: end of the underdetermination theorem",
+    "H.10: host status before the candidate selection principle",
+    "Appendix Q opening",
+    "Q.10: underdetermination result",
+    "Q.11: absolute angular transfer",
+    "Q.11: flat subdivision and the fixed-length host",
+    "Q.11b: causal history sum",
+    "Q.12: completion data",
+    "Q.13 ledger: geometric host",
+    "J.12: no flat hinge and the count form of the normalization"
+   ]
+  },
+  {
+   "path": "01 Current Papers/Compact/Entropic Scalar EFT Compact.tex",
+   "backup": "01 Current Papers/Compact/Previous Versions/Entropic Scalar EFT Compact_20261213_pre_angular_commitment.tex",
+   "sha256_before": "3c727739535d273c943a06b3bc31dd9053b40bc7050834b788e3e4f183154744",
+   "sha256_after": "d9fd0e091dd956899acd942c93ee5da3066908c8efea16c9db4ca749860503b4",
+   "changes": [
+    "Section 1: second input, added sentence",
+    "Section 1: what the spatial completion adds",
+    "Section 14.1: gluing tensor and measure",
+    "Section 14.2: angular transfer",
+    "Section 14.2: full-turn normalization",
+    "Section 14: host sum",
+    "Status table: coherent bonds and angular action"
+   ]
+  },
+  {
+   "path": "01 Current Papers/Microstructure CDT/chapters/01_capacity.tex",
+   "backup": "01 Current Papers/Microstructure CDT/Previous PDFs/20261213_pre_angular_commitment_sources/chapters/01_capacity.tex",
+   "sha256_before": "1441347e6f5aeb47d972badaabf2ce7b2bcf1ceb6888df190afdf82b5d41dd46",
+   "sha256_after": "e55ca43258e5a937ca03500b054966f00b25ef61e731a2307f8d931ad74409b6",
+   "changes": [
+    "Chapter 1: inherited commitments",
+    "Chapter 1: what the continuation supplies"
+   ]
+  },
+  {
+   "path": "01 Current Papers/Microstructure CDT/chapters/02_bonds_scale.tex",
+   "backup": "01 Current Papers/Microstructure CDT/Previous PDFs/20261213_pre_angular_commitment_sources/chapters/02_bonds_scale.tex",
+   "sha256_before": "c298a01216ce1e99047d62cfd8846295820772cfd91b65756ede4aba488605fa",
+   "sha256_after": "415825ea905a78b42ce5cd500dc7d3f586d51a7948eb1c2947623d4d058e9ac0",
+   "changes": [
+    "Chapter 2: absolute angular transfer"
+   ]
+  },
+  {
+   "path": "01 Current Papers/Microstructure CDT/chapters/07_comparison.tex",
+   "backup": "01 Current Papers/Microstructure CDT/Previous PDFs/20261213_pre_angular_commitment_sources/chapters/07_comparison.tex",
+   "sha256_before": "1604454e44790460979c62542c23b9285814d6d566a65ac86ee983d31bb382eb",
+   "sha256_after": "52924376ba583ad47034882ea52687b6636e465297bdf8382bca46ed72f888fa",
+   "changes": [
+    "Chapter 7: comparison table, H.10 row"
+   ]
+  }
+ ]
+}

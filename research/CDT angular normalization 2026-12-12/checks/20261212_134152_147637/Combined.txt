@@ -1,0 +1,4 @@
+'Entropic.AngularReconnection.reading_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.AngularReconnection.switch_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.AngularReconnection.compensator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.AngularReconnection.bulk' depends on axioms: [propext, Classical.choice, Quot.sound]

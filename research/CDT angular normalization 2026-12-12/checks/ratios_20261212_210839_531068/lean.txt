@@ -1,0 +1,9 @@
+Lean 4.35.0, source SHA256 9f8a0ded0cc45e72ce47cb548f34e7db89f66f1a2cbe9c231f1c615835c11c40, exit 0
+LocalRatios.lean:4:0: warning: 
+'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+'LocalRatios.order_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRatios.count_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRatios.two_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalRatios.loop_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

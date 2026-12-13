@@ -86,11 +86,13 @@ with the cited data; E (interpretive) is not formalized.
 | `Entropic/Extensions20261119/` | angular rule from flat-subdivision invariance (Q.11), count content of the host couplings (J.12), cavity ensemble and boundary weight (F.5), response-cell density, the tilt polarizations, equipartition over them and the response ladders (O.3, N.8, Section 20) |
 | `Entropic/Extensions20261126/` | the Q.11 angular rule as the per-channel corner boost weight of quantized GR; replica saturation of each area level and its unit contribution to the corner trace (Q.11) |
 | `Entropic/Extensions20261120/` | the O.3 cell count as a register state count and one-cell means at fixed marginals (O.3, N.8) |
+| `Entropic/Extensions20261213/` | one weight per history (second commitment), finite angular sewing, vertex and slice factors, count form of the host normalization (1.1, H.10, Q.11, Q.11b, J.12); the count of the galactic response in native units and the export test; algebra of the research notes of 12 and 13 December ([map](ledger/SINGLE_WEIGHT_SEWING_EXPORT_20261213.md)) |
 | `Entropic/RetainedRelaxation.lean` | retained angular-marginal update of O.3 |
 | `Entropic/Pass2` | second pass on the open claims: ladder Schur lemma and commutants (frame lock up to phase, block phases, V₀⊕V₁⊕V₂ commutant, spin-3/2 pair commutant via an integer coupled basis, H_mark → Q intertwiner and its uniqueness, SU(3) invariant form, real forms); first variation on ℝⁿ (integration by parts, fundamental lemma, Euler–Lagrange theorem) and the field equations of the two-potential, Newton, scalar and carrier actions; weak maximum principle and vanishing of decaying harmonic functions; curvature of conformally flat 3-metrics and the static weak-field expansion; tensor-product Lie generation (𝔰𝔩(mn)), 𝔰𝔩(16) from the spin-3/2 bilinears, 𝔰𝔩(64) and the 𝔰𝔩(81) bridge closure (complex forms) |
 | `Entropic/EFT/` | v0.8 library, ported to Lean 4.35.0 (namespace `Entropic.EFT`) |
 | `papers/` | current PDF and LaTeX source of the four papers, with hashes ([papers/README.md](papers/README.md)) |
 | `data/` | reproduction package and cited research outputs of the empirical paper ([data/README.md](data/README.md)) |
+| `research/` | theory research notes behind changes to the full paper that the empirical paper does not cite ([research/README.md](research/README.md)) |
 | `registered/` | registered predictions with SHA-256 files |
 | `docs/CHANGELOG.md` | dated release notes for the Lean library |
 

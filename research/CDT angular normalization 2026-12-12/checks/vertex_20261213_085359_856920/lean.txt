@@ -1,0 +1,4 @@
+Lean 4.35.0, source SHA256 2b2951b25c1ece5e7ced50c82610d7e4671575ec55684da6fbccd3dad17c7c6a, exit 1
+VertexProbe.lean:28:58: error(lean.unknownIdentifier): Unknown constant `Finset.mul_sum`
+'VertexProbe.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexProbe.trace_test' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

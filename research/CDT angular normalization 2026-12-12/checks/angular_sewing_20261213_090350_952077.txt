@@ -1,0 +1,16 @@
+source SHA256 3551072faee35fa5b715139e217152bf7bd2ef41a2a088fbf588b7bc3a398409
+X, angular Gram determinant, predicted, min eigenvalue 0.6931471805599453 -4.790680539215193e-06 -4.7906805392249105e-06 -3.794160534100715e-05
+X, angular Gram determinant, predicted, min eigenvalue -0.6931471805599453 -4.769777868486819e-06 -4.7697778684960354e-06 -0.03971540955864862
+exact residual rank certificate size 3 diagonal offset 7/1200 max below diagonal 1/240
+exact residual rank certificate size 10 diagonal offset 21/4000 max below diagonal 19/4000
+exact residual rank certificate size 66 diagonal offset 133/26400 max below diagonal 131/26400
+exact residual rank certificate size 258 diagonal offset 517/103200 max below diagonal 103/20640
+exact residual rank certificate size 4098 diagonal offset 8197/1639200 max below diagonal 1639/327840
+analytic fourth-order control, min eigenvalue -0.00016019643193796061
+boundary 00 slabs unchanged 1920 slice inventories [(5, 5), (5, 5)]
+boundary 01 slabs unchanged 1992 slice inventories [(5, 5), (6, 8)]
+boundary 10 slabs unchanged 1992 slice inventories [(6, 8), (5, 5)]
+boundary 11 slabs unchanged 2064 slice inventories [(6, 8), (6, 8)]
+middle slices (vertices,tetrahedra) [(11, 27), (10, 27)] relative change 1.9999999999999996
+independent boundary constraint determinant 4
+PASS

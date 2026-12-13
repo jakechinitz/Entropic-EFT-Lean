@@ -1,0 +1,19 @@
+connected_patch.npz b15d278f8dc795430594828702836007edd096e2e6495d58d19e209abc6caa56
+cycle_patch.npz ab0e97ce718b604eadc3755750f9eb5d77419a05a3daeaf5798057e389287d25
+packet 0 dim 7 norm squared 1.0
+packet 1 dim 169 norm squared 1.000000000000001
+packet 2 dim 2197 norm squared 1.0
+packet 3 dim 169 norm squared 1.0000000000000009
+profile [20, 15, 6, 3, 0, 0, 3] previous tangent numerator 180
+profile [20, 14, 8, 2, 0, 0, 2] previous tangent numerator -240
+{'V': 10, 'edges': 36, 'oriented': Counter({3: 6, 2: 6, 4: 5, 1: 5}), 'internal': Counter({2: 18, 3: 16, 1: 16}), 'loops': Counter({'mixed': 44})}
+{'V': 10, 'edges': 36, 'oriented': Counter({3: 6, 2: 6, 4: 5, 1: 5}), 'internal': Counter({2: 18, 3: 16, 1: 16}), 'loops': Counter({'mixed': 44})}
+inner packet factors [np.float64(1.000000000000032), np.float64(1.000000000000032)]
+ordinary binary loops [132, 132] conditional amplitude ratio 1
+with separate vertex factor 2 1
+{'V': 31, 'edges': 196, 'oriented': Counter({1: 51, 4: 51, 3: 48, 2: 48}), 'internal': Counter({1: 150, 3: 150, 2: 144, 0: 27}), 'loops': Counter({'mixed': 336, 'spatial': 54})}
+{'V': 30, 'edges': 193, 'oriented': Counter({1: 51, 4: 51, 3: 48, 2: 48}), 'internal': Counter({1: 150, 3: 150, 2: 144, 0: 27}), 'loops': Counter({'mixed': 334, 'spatial': 54})}
+inner packet factors [np.float64(1.0000000000002998), np.float64(1.0000000000002998)]
+ordinary binary loops [1062, 1056] conditional amplitude ratio 64
+with separate vertex factor 2 128
+PASS

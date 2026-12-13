@@ -1,0 +1,47 @@
+{
+  "version": "4.35.0",
+  "results": {
+    "CapacityFilter.lean": {
+      "file": "CDT angular normalization 2026-12-12/checks/capacity_20261213_091135_910010/Combined.lean",
+      "sha256": "763ffa80b7de20b184a0dfbb0fd8472c8ff8a89a15debf8cd9fad5b81e6cb796",
+      "exit": 0,
+      "log": "'AngularSewing.extend' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AngularSewing.grid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AngularSewing.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AngularSewing.finite_seam' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AngularSewing.gram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CapacityFilter.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CapacityFilter.pick' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CapacityFilter.extract' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CapacityFilter.rigidity_from_filter_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ClockMixture.lean": {
+      "file": "CDT angular normalization 2026-12-12/ClockMixture.lean",
+      "sha256": "0970978beb18cf243753795765d678bc33f2492fc820fc8b6d0ffd3f33131e2f",
+      "exit": 0,
+      "log": "'ClockMixture.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ClockMixture.mixture_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ClockMixture.scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "LocalRatios.lean": {
+      "file": "CDT angular normalization 2026-12-12/LocalRatios.lean",
+      "sha256": "1500791b7982c8491a5f90f3ddb6114ad33ae653299803eff82b979b73fd00f8",
+      "exit": 0,
+      "log": "'LocalRatios.edge_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalRatios.order_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalRatios.count_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalRatios.two_targets' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalRatios.loop_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "MatchedHistories.lean": {
+      "file": "CDT angular normalization 2026-12-12/MatchedHistories.lean",
+      "sha256": "8577a11ece5555df7a382ae0f4bd5930a42743ce195c8d2887e3edf0c3eeea32",
+      "exit": 0,
+      "log": "'Entropic.MatchedHistories.pair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Entropic.MatchedHistories.rate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Entropic.MatchedHistories.one_volume' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Entropic.MatchedHistories.two_fugacities' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Entropic.MatchedHistories.spacelike' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Reconnection.lean": {
+      "file": "CDT angular normalization 2026-12-12/checks/20261212_134152_147637/Combined.lean",
+      "sha256": "412bf8454cf356807c73512f3d5a41ecbef78d5fbad346a44380683f6fb66791",
+      "exit": 0,
+      "log": "'Entropic.AngularReconnection.reading_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Entropic.AngularReconnection.switch_rule' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Entropic.AngularReconnection.compensator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Entropic.AngularReconnection.bulk' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "SlabMeasure.lean": {
+      "file": "CDT angular normalization 2026-12-12/SlabMeasure.lean",
+      "sha256": "5c055fa287ed5045974cdecd6aab6c6959ad2a806042e434323f65db478088b7",
+      "exit": 0,
+      "log": "'SlabMeasure.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SlabMeasure.seed_cone' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SlabMeasure.no_hinge_direction' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "VertexProbe.lean": {
+      "file": "CDT angular normalization 2026-12-12/VertexProbe.lean",
+      "sha256": "ab29fe01e5af94975db9cfa6d8b70d2e51cc4841d7a4f0d8647f0559d11c83fe",
+      "exit": 0,
+      "log": "'VertexProbe.flat' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VertexProbe.trace_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}

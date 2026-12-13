@@ -1,0 +1,510 @@
+{
+  "H": {
+    "name": "Relative weights of geometries",
+    "kind": "Physical input",
+    "stop": "Declare the measure. Reopen for an independent amplitude or normalization.",
+    "full": [
+      3119,
+      3154
+    ],
+    "compact": [
+      2134,
+      2136
+    ],
+    "empirical": [],
+    "cdt": [
+      "03:1",
+      "04:1",
+      "09:1"
+    ],
+    "ids": [
+      "C03-46",
+      "C03-51",
+      "C03-110",
+      "C07-128",
+      "C08-79",
+      "C10-82",
+      "C15-76"
+    ]
+  },
+  "P": {
+    "name": "Large-volume phase and tensor modes",
+    "kind": "Test",
+    "stop": "Read Rule 31 under its amendment. Qualify the tensor instrument separately.",
+    "full": [
+      3117,
+      3288,
+      3290,
+      3292,
+      3296,
+      3298,
+      3300,
+      3302
+    ],
+    "compact": [
+      2137
+    ],
+    "empirical": [
+      "S12"
+    ],
+    "cdt": [
+      "04:203"
+    ],
+    "ids": [
+      "C03-50",
+      "C03-88",
+      "C03-90",
+      "C03-99",
+      "C08-13",
+      "C08-59",
+      "C08-69",
+      "C08-95",
+      "C10-91"
+    ]
+  },
+  "G": {
+    "name": "Interacting gravity and common propagation",
+    "kind": "Derivation candidate",
+    "stop": "Calibrate held sources and the common metric before an infrared measurement.",
+    "full": [
+      3123,
+      3148,
+      3150,
+      3152,
+      3156,
+      3158
+    ],
+    "compact": [
+      2138,
+      2139,
+      2140
+    ],
+    "empirical": [],
+    "cdt": [
+      "05:122",
+      "06:1",
+      "06:105",
+      "07:87",
+      "09:135",
+      "09:298"
+    ],
+    "ids": [
+      "C02-31",
+      "C08-72",
+      "C09-61",
+      "C09-62"
+    ]
+  },
+  "A": {
+    "name": "Thermal response and the changing acceleration scale",
+    "kind": "Derivation candidate",
+    "stop": "Derive the physical mode, energy allocation and bath from a specified contact. Test redshift separately.",
+    "full": [
+      3170,
+      3181,
+      3183,
+      3185,
+      3187,
+      3191,
+      3193,
+      3222
+    ],
+    "compact": [
+      2124,
+      2125
+    ],
+    "empirical": [
+      "S01",
+      "S02",
+      "S03",
+      "S09",
+      "S10",
+      "S15"
+    ],
+    "cdt": [],
+    "ids": [
+      "C02-04",
+      "C02-26",
+      "C02-42",
+      "C02-44",
+      "C03-126",
+      "C03-129",
+      "C11-32",
+      "C11-97",
+      "C11-107",
+      "C12-03",
+      "C12-06",
+      "C12-11",
+      "C12-21",
+      "C12-32",
+      "C13-67"
+    ]
+  },
+  "C": {
+    "name": "Formation and abundance",
+    "kind": "Derivation candidate",
+    "stop": "Construct a conservative formation event with a definite source and filling fraction.",
+    "full": [
+      3212,
+      3214,
+      3216,
+      3220
+    ],
+    "compact": [
+      2129
+    ],
+    "empirical": [
+      "S05"
+    ],
+    "cdt": [],
+    "ids": [
+      "C01-15",
+      "C02-67",
+      "C02-72",
+      "C02-74",
+      "C03-57",
+      "C03-65",
+      "C03-69",
+      "C03-142",
+      "C03-143",
+      "C03-144",
+      "C11-41",
+      "C13-09",
+      "C13-60",
+      "C13-66",
+      "C13-94"
+    ]
+  },
+  "R": {
+    "name": "Release, vacuum and expansion",
+    "kind": "Test",
+    "stop": "Fix the label and retention history independently. Freeze the integration constant.",
+    "full": [
+      3199,
+      3201,
+      3203,
+      3224
+    ],
+    "compact": [
+      2130,
+      2131,
+      2143
+    ],
+    "empirical": [
+      "S06",
+      "S07"
+    ],
+    "cdt": [],
+    "ids": [
+      "C02-78",
+      "C03-95",
+      "C03-117",
+      "C03-118",
+      "C03-119",
+      "C03-120",
+      "C03-138",
+      "C03-167",
+      "C08-26",
+      "C13-02",
+      "C13-08",
+      "C13-20",
+      "C13-59",
+      "C13-71",
+      "C13-73",
+      "C15-22"
+    ]
+  },
+  "D": {
+    "name": "Carriers, stock, transport and clusters",
+    "kind": "Physical input",
+    "stop": "Specify the carrier map and contact once. Test conserving predictions across systems.",
+    "full": [
+      3172,
+      3174,
+      3176,
+      3178,
+      3195,
+      3197,
+      3226,
+      3228,
+      3230,
+      3232,
+      3234
+    ],
+    "compact": [
+      2126,
+      2127,
+      2128
+    ],
+    "empirical": [
+      "S04",
+      "S08",
+      "S13",
+      "S14"
+    ],
+    "cdt": [],
+    "ids": [
+      "C02-61",
+      "C02-66",
+      "C03-127",
+      "C03-136",
+      "C03-150",
+      "C12-31",
+      "C12-40",
+      "C12-43"
+    ]
+  },
+  "U": {
+    "name": "Finite capacity and renewal",
+    "kind": "Derived within model",
+    "stop": "Hold the vertex and renewal assumptions fixed. Reopen on a counterexample.",
+    "full": [
+      3104,
+      3106,
+      3108,
+      3110,
+      3294
+    ],
+    "compact": [
+      2115,
+      2116
+    ],
+    "empirical": [],
+    "cdt": [
+      "01:1",
+      "01:60"
+    ],
+    "ids": [
+      "C03-22",
+      "C03-25",
+      "C03-33",
+      "C04-11",
+      "C04-68",
+      "C04-75",
+      "C04-76",
+      "C04-91",
+      "C15-27",
+      "C15-46"
+    ]
+  },
+  "S": {
+    "name": "Electron scale, event volume and bare coupling",
+    "kind": "Physical input",
+    "stop": "Separate the electron anchor from dynamical choice of the volume state.",
+    "full": [
+      3115,
+      3121,
+      3139,
+      3141,
+      3164,
+      3166
+    ],
+    "compact": [
+      2118,
+      2119,
+      2121,
+      2135
+    ],
+    "empirical": [
+      "S11"
+    ],
+    "cdt": [
+      "02:87",
+      "09:238"
+    ],
+    "ids": [
+      "C03-34",
+      "C03-35",
+      "C03-36",
+      "C03-37",
+      "C03-40",
+      "C03-45",
+      "C03-124",
+      "C07-26",
+      "C15-36"
+    ]
+  },
+  "W": {
+    "name": "Static matching and stiffness",
+    "kind": "Derived within model",
+    "stop": "Use the matched ratio. Audit the return operator only for an absolute observable.",
+    "full": [
+      3125,
+      3127,
+      3129,
+      3131,
+      3133,
+      3135,
+      3137,
+      3162,
+      3189,
+      3286
+    ],
+    "compact": [
+      2122,
+      2123
+    ],
+    "empirical": [],
+    "cdt": [
+      "04:95"
+    ],
+    "ids": [
+      "C01-26",
+      "C01-49",
+      "C01-61",
+      "C01-62",
+      "C03-48",
+      "C03-122",
+      "C03-123",
+      "C04-03",
+      "C04-09",
+      "C05-26",
+      "C05-50",
+      "C07-22",
+      "C07-116",
+      "C07-125",
+      "C11-53",
+      "C11-77",
+      "C11-81"
+    ]
+  },
+  "Q": {
+    "name": "Quantum records, renewal and the arrow",
+    "kind": "Physical input",
+    "stop": "Keep the record interpretation explicit. Require a coherent export map for geometry.",
+    "full": [
+      3112,
+      3146,
+      3210,
+      3254,
+      3256,
+      3258,
+      3260,
+      3262,
+      3264,
+      3266
+    ],
+    "compact": [
+      2117,
+      2133,
+      2141
+    ],
+    "empirical": [],
+    "cdt": [
+      "02:1",
+      "05:1"
+    ],
+    "ids": [
+      "C03-139",
+      "C03-141",
+      "C03-151",
+      "C06-50",
+      "C09-22",
+      "C09-35",
+      "C09-46",
+      "C09-77",
+      "C10-70",
+      "C14-51",
+      "C14-55",
+      "C14-76",
+      "C14-85"
+    ]
+  },
+  "B": {
+    "name": "Strong fields and horizons",
+    "kind": "Physical input",
+    "stop": "Require a boundary evolution or independent exterior observable before extending.",
+    "full": [
+      3236,
+      3238,
+      3240,
+      3242,
+      3244,
+      3246,
+      3248,
+      3250,
+      3252
+    ],
+    "compact": [
+      2132
+    ],
+    "empirical": [],
+    "cdt": [],
+    "ids": [
+      "C03-10",
+      "C11-75",
+      "C11-76"
+    ]
+  },
+  "M": {
+    "name": "Leptons, charge and color",
+    "kind": "Derivation candidate",
+    "stop": "Require species selection and radiative stability before promoting the spectrum.",
+    "full": [
+      3168,
+      3205,
+      3207,
+      3208,
+      3218,
+      3268,
+      3270,
+      3272,
+      3274,
+      3276,
+      3278,
+      3280,
+      3282,
+      3284
+    ],
+    "compact": [
+      2120,
+      2142
+    ],
+    "empirical": [],
+    "cdt": [],
+    "ids": [
+      "C01-63",
+      "C03-125",
+      "C03-140",
+      "C03-156",
+      "C03-157",
+      "C03-174",
+      "C10-21",
+      "C10-51",
+      "C10-109",
+      "C10-110"
+    ]
+  },
+  "X": {
+    "name": "Cross-checks, cited inputs and provenance",
+    "kind": "Audit only",
+    "stop": "Retain versions and domain restrictions. Exclude bookkeeping from premise totals.",
+    "full": [
+      3304,
+      3306
+    ],
+    "compact": [],
+    "empirical": [],
+    "cdt": [
+      "07:1",
+      "08:1"
+    ],
+    "ids": [
+      "C02-80",
+      "C02-81",
+      "C03-27",
+      "C03-158",
+      "C03-170",
+      "C03-171",
+      "C04-59",
+      "C04-62",
+      "C04-63",
+      "C08-11",
+      "C08-28",
+      "C08-36",
+      "C08-42",
+      "C08-83",
+      "C13-55"
+    ]
+  }
+}

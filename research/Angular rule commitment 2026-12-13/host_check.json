@@ -1,0 +1,50 @@
+{
+ "simplex_41": {
+  "hinges": 10,
+  "spatial": 4,
+  "mixed": 6,
+  "channel_weighted_angle_in_turns": 4.501339464190723
+ },
+ "simplex_32": {
+  "hinges": 10,
+  "spatial": 1,
+  "mixed": 9,
+  "channel_weighted_angle_in_turns": 6.030821315692526
+ },
+ "U": 4.501339464190723,
+ "V": 6.030821315692526,
+ "Delta": 0.32613832803381093,
+ "kappa0": 2.202053115156806,
+ "kappa0_plus_6Delta_over_ln2": 6.0,
+ "dDelta_dlnb": -1.0601560330860795,
+ "angles": {
+  "spatial": [
+   0.389760732797,
+   1.491656801832
+  ],
+  "mixed": [
+   1.069264556233,
+   1.239784598706,
+   1.548868119005
+  ]
+ },
+ "no_flat_hinge": {
+  "spatial": {
+   "min_abs_deficit_rad": 0.04701358242758591,
+   "counts": [
+    16,
+    0
+   ]
+  },
+  "mixed": {
+   "min_abs_deficit_rad": 0.022344599529414033,
+   "counts": [
+    3,
+    0,
+    2
+   ]
+  }
+ },
+ "rank_bound_check_scaled_det_max": 6.310852783085656e-18,
+ "trace_test_identity": "sum y (y-1)^2 = p3 - 2 p2 + p1 = 0 when p1 = p2 = p3"
+}

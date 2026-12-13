@@ -1,0 +1,20 @@
+Source SHA256 3e5f1541fbf6a6ffa7e8bfd1cd25a64e4334097fc9a940b10cb6230dbb4eb764
+P,Q (10, 10) histogram of sum(q^2) [(594, 120)]
+P,Q (10, 12) histogram of sum(q^2) [(668, 120), (672, 240), (676, 240), (678, 720), (680, 240), (682, 240)]
+half reference interval 6.974233064867264 electron gap 4.185458795583485e-23
+length_E range of label-symmetric means [6.70352318 6.70330118] [6.75647606 6.76187589]
+22 class mean derivative length_E 0 0.001222726273235217 exact decimal input 794772077602891/650000000000000000
+22 class mean derivative length_E 1 0.0015990622604038394 exact decimal input 63402818625012231/39650000000000000000
+length_E parameter -0.1 means [6.72545459 6.74418968] mixed covariance -0.001708372887935621
+connected native log -2.9927387858e-48; same-path scalar semigroup log gap 1.2569654146e-47
+length_E parameter 0 means [6.72557455 6.74433514] mixed covariance -0.0017152159310570216
+connected native log -3.0047264735e-48; same-path scalar semigroup log gap 1.2582276562e-47
+length_E parameter 0.1 means [6.72566622 6.74449365] mixed covariance -0.0017248161891699678
+connected native log -3.0215442683e-48; same-path scalar semigroup log gap 1.2578456997e-47
+tau_L range of label-symmetric means [6.81458237 6.80559411] [6.87861981 6.87791672]
+22 class mean derivative tau_L 0 -0.0013350974061973793 exact decimal input -317619672934356529/237900000000000000000
+22 class mean derivative tau_L 1 -0.0018004876521423472 exact decimal input -14277867081488813/7930000000000000000
+tau_L parameter -0.1 means [6.8540486  6.83373057] mixed covariance -0.0015635412198484757
+tau_L parameter 0 means [6.85391531 6.83356277] mixed covariance -0.0015722496475332245
+tau_L parameter 0.1 means [6.85382305 6.83339777] mixed covariance -0.0015835976612209772
+PASS

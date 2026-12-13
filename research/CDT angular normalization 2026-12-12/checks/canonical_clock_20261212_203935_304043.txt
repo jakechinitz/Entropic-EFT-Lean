@@ -1,0 +1,14 @@
+metric_measure 63f2df7bb6dfb2bb3cba09928d629376cae6f8920747efd645f5c5cb9a5237dd
+clocked_reconnection_step b607dd3c1828b413bfd87dc2ffcfb3591b1502a4263e5ba3beba91e1c4391f09
+corner_model 12950bb3c99dc181fad4d4a088bf40022f364fe7730d6ab3fc6bd66b9471f284
+area_metric_dynamics 644d981bca6a142e0e1311dbfe3048cb84d5315bda0abfe52423e55ed7d4a456
+clock_volume_matching 0bb97d0aa151450d47ac2a6908685af89ec2c4e9fc02f77356420e81ba2664f7
+half H15 reference time, alternative volume time, unit 6.974233064867264 8.085483813951416 129436.25415271487
+microscopic lift error 6.397821334799342e-17
+H two lowest inverse ticks [-66061.87068579 -57118.7663121 ]
+inertia negative count at -66061 1 reconstruction residual 7.878250503421591e-09
+Traceback (most recent call last):
+  File "C:\Users\jakef\OneDrive\Documents\Sol and Fable\02 Research\CDT angular normalization 2026-12-12\canonical_clock.py", line 45, in <module>
+    assert err<1e-6 and inertia==expected and min(abs(eig0-shift))>.5
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

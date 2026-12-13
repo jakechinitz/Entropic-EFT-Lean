@@ -1,0 +1,129 @@
+{
+ "eps": 0.18794573019438954,
+ "a0": 1.2500849200164748e-10,
+ "point_source": [
+  {
+   "source": "proton",
+   "R over MOND radius": 3.0,
+   "displaced nats / (2 pi M c R / hbar)": 1.0,
+   "ladders (count eps) / (g R / lambda_C)": 1.0,
+   "ladders (count eps C_E) / (g R / lambda_C)": 0.8425754910523763
+  },
+  {
+   "source": "proton",
+   "R over MOND radius": 30.0,
+   "displaced nats / (2 pi M c R / hbar)": 0.9999999999999999,
+   "ladders (count eps) / (g R / lambda_C)": 1.0,
+   "ladders (count eps C_E) / (g R / lambda_C)": 0.9834259242112937
+  },
+  {
+   "source": "1e6 Msun",
+   "R over MOND radius": 3.0,
+   "displaced nats / (2 pi M c R / hbar)": 1.0,
+   "ladders (count eps) / (g R / lambda_C)": 1.0,
+   "ladders (count eps C_E) / (g R / lambda_C)": 0.8425754910523764
+  },
+  {
+   "source": "1e6 Msun",
+   "R over MOND radius": 30.0,
+   "displaced nats / (2 pi M c R / hbar)": 1.0,
+   "ladders (count eps) / (g R / lambda_C)": 1.0000000000000002,
+   "ladders (count eps C_E) / (g R / lambda_C)": 0.9834259242112937
+  },
+  {
+   "source": "6e10 Msun",
+   "R over MOND radius": 3.0,
+   "displaced nats / (2 pi M c R / hbar)": 1.0,
+   "ladders (count eps) / (g R / lambda_C)": 1.0,
+   "ladders (count eps C_E) / (g R / lambda_C)": 0.8425754910523764
+  },
+  {
+   "source": "6e10 Msun",
+   "R over MOND radius": 30.0,
+   "displaced nats / (2 pi M c R / hbar)": 1.0000000000000002,
+   "ladders (count eps) / (g R / lambda_C)": 1.0,
+   "ladders (count eps C_E) / (g R / lambda_C)": 0.9834259242112935
+  }
+ ],
+ "per_layer_per_committed_bit": {
+  "Compton phase per tick, radians": 1.0000000000000002,
+  "displaced nats": 6.283185307179585,
+  "polarization ladders": 1.1808978505045273,
+  "g / 2 pi": 1.1808978505045271,
+  "two-ladder cells": 0.5904489252522637,
+  "pi eps (Codex, 20 November)": 0.5904489252522636
+ },
+ "angular_form": {
+  "register rate g / 2 pi (nats per radian, Q.11 rule with entropy g)": 1.1808978505045271,
+  "Unruh rate (nats per radian of source phase)": 6.283185307179586,
+  "ratio": 0.18794573019438954,
+  "minus eps": 0.0,
+  "ladders per full turn": 7.41980002357,
+  "cost of a full turn of one binary channel, bits": 1.0
+ },
+ "laws_from_count": [
+  {
+   "g_b/a0": 0.001,
+   "g_R g_obs / (a0 g_b), count eps": 1.0,
+   "nu simple law": 32.126729201736936,
+   "closed form": 32.126729201736936,
+   "exponential law: g_R g_obs / (8 pi G) over (n_L Theta / 2)": 0.9999999999999998,
+   "nu exponential law": 32.12541178914779
+  },
+  {
+   "g_b/a0": 0.01,
+   "g_R g_obs / (a0 g_b), count eps": 1.0000000000000002,
+   "nu simple law": 10.512492197250392,
+   "closed form": 10.512492197250394,
+   "exponential law: g_R g_obs / (8 pi G) over (n_L Theta / 2)": 0.9999999999999986,
+   "nu exponential law": 10.508331944775044
+  },
+  {
+   "g_b/a0": 0.1,
+   "g_R g_obs / (a0 g_b), count eps": 1.0000000000000002,
+   "nu simple law": 3.7015621187164243,
+   "closed form": 3.7015621187164243,
+   "exponential law: g_R g_obs / (8 pi G) over (n_L Theta / 2)": 1.0000000000000007,
+   "nu exponential law": 3.688586157791959
+  },
+  {
+   "g_b/a0": 1.0,
+   "g_R g_obs / (a0 g_b), count eps": 1.0000000000000002,
+   "nu simple law": 1.618033988749895,
+   "closed form": 1.618033988749895,
+   "exponential law: g_R g_obs / (8 pi G) over (n_L Theta / 2)": 1.0,
+   "nu exponential law": 1.5819767068693265
+  },
+  {
+   "g_b/a0": 10.0,
+   "g_R g_obs / (a0 g_b), count eps": 1.0000000000000002,
+   "nu simple law": 1.0916079783099617,
+   "closed form": 1.0916079783099617,
+   "exponential law: g_R g_obs / (8 pi G) over (n_L Theta / 2)": 1.0000000000000009,
+   "nu exponential law": 1.0442001786945516
+  }
+ ],
+ "flux_form": {
+  "ladders leaving per second / (g M c^2 / h)": 1.0000000000000002,
+  "mutual field energy flux": [
+   {
+    "R over MOND radius": 30.0,
+    "half Theta per ladder, through the sphere at c, over a0 M c": 0.5,
+    "g_R g_obs / (8 pi G) of the exponential law, through the sphere at c, over a0 M c": 0.4999537062756067
+   },
+   {
+    "R over MOND radius": 300.0,
+    "half Theta per ladder, through the sphere at c, over a0 M c": 0.5,
+    "g_R g_obs / (8 pi G) of the exponential law, through the sphere at c, over a0 M c": 0.49999953703728
+   }
+  ],
+  "a0 M c / 2 in watts for 6e10 Msun": 2.235633028274679e+39,
+  "eps M c^2 H / 2 in watts": 2.2356330282746787e+39,
+  "mutual field energy inside the horizon radius over M c^2 (count eps)": 0.09397286509719477
+ },
+ "caps": {
+  "count eps: 1/eps": 5.3206848538975295,
+  "times 1.0024": 5.333454497546883,
+  "(2 pi)^2 / g": 5.3206848538975295
+ }
+}

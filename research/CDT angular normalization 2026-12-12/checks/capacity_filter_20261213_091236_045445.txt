@@ -1,0 +1,11 @@
+uniform product-control bound: norm, bits 2.3426678616899475 2.4563048531231066
+N 17 raw pure-state bits 0.06417191573556688 success probability 0.004893344035759285 success bits 4.0 average bits 0.01957337614303714
+successful filter, normalized Schmidt coefficients [2.50000000e-01 2.50000000e-01 2.50000000e-01 2.50000000e-01
+ 2.50000000e-01 2.50000000e-01 2.50000000e-01 2.50000000e-01
+ 2.50000000e-01 2.50000000e-01 2.50000000e-01 2.50000000e-01
+ 2.50000000e-01 2.50000000e-01 2.50000000e-01 2.50000000e-01
+ 1.41163297e-15]
+fully recorded: same diagonal readings, projection probability 0.9411764705882358 separable after filter
+general two-filter construction probability 0.00028784376680936956 bits 4.0
+source SHA256 d5822f8fe73aca8189639f1cbf8542c34fbd3ab1f6464cb3bf4a0f3b7a3eca5e
+PASS
