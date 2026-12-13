@@ -2,6 +2,14 @@
 
 Dated notes for the Lean library, newest first. They were the opening sections of the README until 2026-11-08.
 
+## Label-definition uncertainty in the full paper (2026-12-13; papers and research only)
+
+The full paper now carries the label-definition uncertainty of the empirical paper (Section 5, H0 = 69.3 ± 5.3)
+wherever it quotes 69.3 ± 2.1: Introduction, Section 27 and Appendix O.12 (with ±0.10 × 10⁻¹⁰ m s⁻² on a₀ in the
+Introduction). Prediction, falsifiers and all other numbers are unchanged. New research folder
+`research/Release label rule 2026-12-13`: the timing of the progenitor label as a sensitivity analysis, reviewed and
+not adopted. No Lean module or ledger row changed.
+
 ## Repository tidy (2026-12-13; documentation only)
 
 README status table refreshed from the CI run on `main` at 2bbf25f: 250 modules, 5,349 theorems (727 in
