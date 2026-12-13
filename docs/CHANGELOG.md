@@ -2,6 +2,16 @@
 
 Dated notes for the Lean library, newest first. They were the opening sections of the README until 2026-11-08.
 
+## Repository tidy (2026-12-13; documentation only)
+
+README status table refreshed from the CI run on `main` at 2bbf25f: 250 modules, 5,349 theorems (727 in
+`Entropic.EFT`), none with a nonstandard axiom; 1,473 ledger statements; 1,151 cited Lean names, 0 unresolved. The
+audit logs are saved as `verification/axiom_audit_2026-12-13.log` and `verification/citecheck_2026-12-13.log`. The
+layout table now lists every module folder. New `ledger/README.md` indexes the ledger and its dated maps. The
+October planning files `CLAIMS.md`, `OPEN_TRIAGE.md`, `PLAN.md` and `RETIREMENT.md` moved unchanged to
+`ledger/archive/`, with a note that their totals are not maintained. `research/README.md` gains a reading guide. No
+Lean source, ledger row or paper changed.
+
 ## The angular rule as part of the second commitment; finite angular sewing; export test (2026-12-13)
 
 Manuscript. The second commitment of the full paper gains one sentence: a history of the substrate has one weight,

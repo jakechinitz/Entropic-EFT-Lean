@@ -28,25 +28,25 @@ bash verify.sh
 
 The Lean project stays at the repository root; `papers/`, `data/` and `docs/` hold no Lean code and are ignored by the build.
 
-## Status (2026-10-29)
+## Status (2026-12-13)
 
 | Item | Value |
 |---|---|
-| Library | one Lean library, `Entropic`: 222 modules, 5,038 theorems (the v0.8 library is its submodule `Entropic.EFT`, 727 theorems) |
-| Axioms | every theorem depends only on `propext`, `Classical.choice`, `Quot.sound` (`scripts/AxiomAudit.lean`, log in `verification/axiom_audit_2026-10-29.log`) |
+| Library | one Lean library, `Entropic`: 250 modules, 5,349 theorems (the v0.8 library is its submodule `Entropic.EFT`, 727 theorems) |
+| Axioms | every theorem depends only on `propext`, `Classical.choice`, `Quot.sound` (`scripts/AxiomAudit.lean`; log of the CI run on `main` at 2bbf25f in `verification/axiom_audit_2026-12-13.log`) |
 | Proof hygiene | no `sorry`, no custom axioms, no `native_decide`; finite enumerations and integer matrix identities are checked by kernel `decide` |
-| Claim ledger | `ledger/LEDGER.md`: all 1,437 statements of the manuscript with kind and status |
-| Ledger totals | proved 874, proved in part 90, numerical enclosures 59, data comparisons 64, physical premises 153, not formalized 143, simulation outputs 19, other 35 (interpretive, definitions, corrections, cited results) |
-| Citation check | `scripts/CiteCheck.lean`: 1,028 Lean names cited in the ledger, 0 unresolved |
+| Claim ledger | `ledger/LEDGER.md`: 1,473 statements of the manuscript with kind and status |
+| Ledger totals | proved 911, proved in part 89, numerical enclosures 61, data comparisons 64, physical premises 151, not formalized 136, simulation outputs 19, other 42 (interpretive, definitions, corrections, cited results, withdrawn) |
+| Citation check | `scripts/CiteCheck.lean`: 1,151 Lean names cited in the ledger, 0 unresolved (`verification/citecheck_2026-12-13.log`) |
+
+The ledger totals group each row by the first word of its status; the per-row wording is in `ledger/LEDGER.md`.
 
 Supporting files:
 
-- `ledger/CLAIMS.md`: kind × status table and the reverse index from Lean names to claims.
-- `ledger/RETIREMENT.md`: the 114 structures of the v0.8 library (`Entropic.EFT`) classified as instantiated certificates, mathematical packages with their proving theorems, physical premises, or data carriers.
-- `ledger/PLAN.md`: the 14 work chunks and what each module group covers.
+- [`ledger/README.md`](ledger/README.md): the ledger, its dated maps from manuscript updates to modules, and the archived planning files.
 - `ledger/extraction/`: the per-section claim extraction (C01 to C15) from which the ledger was built.
 - `tools/`: an independent Python re-derivation of the finite ensemble and closure numbers of `Entropic.EFT` (not the Lean kernel), run in CI.
-- `verification/`: the axiom-audit and citation-check logs of the release build. Version 0.8 (Lean 4.33, library `EntropicEFT`) is in the git history of `main` before this release.
+- `verification/`: axiom-audit and citation-check logs. Version 0.8 (Lean 4.33, library `EntropicEFT`) is in the git history of `main` before the 4.35 release.
 
 ## Read this distinction first
 
@@ -81,11 +81,18 @@ with the cited data; E (interpretive) is not formalized.
 | `Entropic/AppB` to `Entropic/AppQ` | one module group per appendix (B, C to E, F and G, H.1 to H.9a, H.10, H.11 to H.15, I and J, K to N, O, P, Q) |
 | `Entropic/Main` | main-text Parts IV to VIII (galactic, core, cosmological statements) |
 | `Entropic/Sweep` | final sweep: spin-3/2 pair projectors and transfer semigroup, Gaussian and Fourier integrals, S₇ orbit count, staggered constraint complex, Dirac frame flips, fused-label information cap, Hermite Gram matrix, v0.8 certificate instances |
+| `Entropic/RAR/` | the response-cell gap as a horizon-thermal tilt mode and the pendulum length; the redshift dependence of a₀ (Section 15, N.8) |
+| `Entropic/DiamondGreen/` | the source-side lattice constant of C.5: diamond-lattice walks, Fourier and series forms, transience, certified value (C.5, C11) |
+| `Entropic/ReggeGraviton/` | the graviton step of H.10: linearized Einstein–Hilbert kernel, Regge symbol and its moments, Schur reduction, two-helicity continuum limit |
+| `Entropic/Electromagnetism/` | the electromagnetic extension of Appendix S: gauge algebra, spectrum, coupling trials, stiffness and native selection |
+| `Entropic/Compatibility/`, `Entropic/Completion/` | existence of effective models that share the native closure parameter, positive stock budgets and release fields (built separately as the `Compatibility` target) |
+| `Entropic/FourItems/` | underdetermination certificates for omitted selection data; the selected multistream exchange of O.3 |
 | `Entropic/InversionGluing/` | the diamond graph as the cell complex developed by point inversions through face centres (H.9a, C.5, I.5) |
+| `Entropic/Extensions20261023/` | empirical certificates, MUSE projection, connected closure, effective contact, merger contact and cluster outliers (Sections 16 to 18, 27) |
 | `Entropic/Extensions20261115/` | direction records and the Wilson operator, clock attachment and the strong-coupling comparison (I.8, I.9), scale-chain coefficient fits and forward tests (13.5, 27), chain-constant calibration (C.8), labels on the inversion complex (J.4) |
 | `Entropic/Extensions20261119/` | angular rule from flat-subdivision invariance (Q.11), count content of the host couplings (J.12), cavity ensemble and boundary weight (F.5), response-cell density, the tilt polarizations, equipartition over them and the response ladders (O.3, N.8, Section 20) |
-| `Entropic/Extensions20261126/` | the Q.11 angular rule as the per-channel corner boost weight of quantized GR; replica saturation of each area level and its unit contribution to the corner trace (Q.11) |
 | `Entropic/Extensions20261120/` | the O.3 cell count as a register state count and one-cell means at fixed marginals (O.3, N.8) |
+| `Entropic/Extensions20261126/` | the Q.11 angular rule as the per-channel corner boost weight of quantized GR; replica saturation of each area level and its unit contribution to the corner trace (Q.11) |
 | `Entropic/Extensions20261213/` | one weight per history (second commitment), finite angular sewing, vertex and slice factors, count form of the host normalization (1.1, H.10, Q.11, Q.11b, J.12); the count of the galactic response in native units and the export test; algebra of the research notes of 12 and 13 December ([map](ledger/SINGLE_WEIGHT_SEWING_EXPORT_20261213.md)) |
 | `Entropic/RetainedRelaxation.lean` | retained angular-marginal update of O.3 |
 | `Entropic/Pass2` | second pass on the open claims: ladder Schur lemma and commutants (frame lock up to phase, block phases, V₀⊕V₁⊕V₂ commutant, spin-3/2 pair commutant via an integer coupled basis, H_mark → Q intertwiner and its uniqueness, SU(3) invariant form, real forms); first variation on ℝⁿ (integration by parts, fundamental lemma, Euler–Lagrange theorem) and the field equations of the two-potential, Newton, scalar and carrier actions; weak maximum principle and vanishing of decaying harmonic functions; curvature of conformally flat 3-metrics and the static weak-field expansion; tensor-product Lie generation (𝔰𝔩(mn)), 𝔰𝔩(16) from the spin-3/2 bilinears, 𝔰𝔩(64) and the 𝔰𝔩(81) bridge closure (complex forms) |
@@ -95,6 +102,8 @@ with the cited data; E (interpretive) is not formalized.
 | `research/` | theory research notes behind changes to the full paper that the empirical paper does not cite ([research/README.md](research/README.md)) |
 | `registered/` | registered predictions with SHA-256 files |
 | `docs/CHANGELOG.md` | dated release notes for the Lean library |
+
+The `Extensions` folders are named by the date of the manuscript update they formalize. Each has a dated map in [`ledger/`](ledger/README.md) that links its modules to the paper's sections and ledger rows.
 
 ## Reproduce the check
 
