@@ -1,0 +1,24 @@
+{
+ "file": "01 Current Papers/Full/Entropic Scalar EFT.tex",
+ "backup": "01 Current Papers/Full/Previous Versions/Entropic Scalar EFT_20261213_pre_label_qualifier.tex",
+ "sha256_before": "b16b493745424b190fb84f57c924127f2e546497776ad939cd2d5ccfa1f51387",
+ "sha256_after": "77689c1abc26d8fb8edef5f68aaac81194b666fef683641596516ddb274c5606",
+ "source": "Empirical Results/05_cosmology.tex lines 705-708",
+ "edits": [
+  {
+   "edit": "intro",
+   "old": "$a_0=(1.27\\pm0.04)\\times10^{-10}\\,\\mathrm{m\\,s^{-2}}$ with no fitted dark-sector parameter (Appendix~O.12).",
+   "new": "$a_0=(1.27\\pm0.04)\\times10^{-10}\\,\\mathrm{m\\,s^{-2}}$ with no fitted dark-sector parameter (Appendix~O.12). The definition of the progenitor label adds a further term that widens these uncertainties to $\\pm5.3\\,\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$ and $\\pm0.10\\times10^{-10}\\,\\mathrm{m\\,s^{-2}}$."
+  },
+  {
+   "edit": "sec27",
+   "old": "(Appendix~O.12), between the Planck-$\\Lambda$CDM and Cepheid-calibrated values.",
+   "new": "(Appendix~O.12), between the Planck-$\\Lambda$CDM and Cepheid-calibrated values. The definition of the progenitor label adds a further term that widens the uncertainty to $\\pm5.3\\,\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$ (Appendix~O.12)."
+  },
+  {
+   "edit": "O12",
+   "old": "The reionization redshift and the post-reionization gate dominate the error. Each trajectory",
+   "new": "The reionization redshift and the post-reionization gate dominate the error. The definition of the progenitor label is a further term: in the archived run a longer label lookback moves $I_{\\rm rel}$ by $+9\\%$, and labelling grouped gas alone moves it by $-14\\%$ to $-25\\%$. A $20\\%$ term in $I_{\\rm rel}$ widens the uncertainty on $H_0$ to $\\pm5.3\\,\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$. Each trajectory"
+  }
+ ]
+}
