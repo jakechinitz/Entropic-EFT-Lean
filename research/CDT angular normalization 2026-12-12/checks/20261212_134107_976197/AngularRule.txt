@@ -1,0 +1,1 @@
+Entropic\Extensions20261119\AngularRule.lean:1:0: error: object file 'C:\Users\jakef\OneDrive\Documents\Sol and Fable\02 Research\CDT angular normalization 2026-12-12\checks\20261212_134107_976197\Entropic\BlackHole.olean' of module Entropic.BlackHole does not exist

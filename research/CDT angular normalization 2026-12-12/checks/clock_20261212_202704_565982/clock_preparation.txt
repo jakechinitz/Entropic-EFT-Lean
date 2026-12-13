@@ -1,0 +1,52 @@
+Source SHA256 3e5f1541fbf6a6ffa7e8bfd1cd25a64e4334097fc9a940b10cb6230dbb4eb764
+P,Q (10, 10) histogram of sum(q^2) [(594, 120)]
+P,Q (10, 12) histogram of sum(q^2) [(668, 120), (672, 240), (676, 240), (678, 720), (680, 240), (682, 240)]
+physical seed traces 3840
+direct spot checks: all five starting tetrahedra for both profiles on five slabs
+archived check length_E 3.552713678800501e-15
+alternate (4,2) exact-on-input extrema 0.0008519515635763877 0.0016118429237097524
+length_E labels same all starts and mixtures range -0.0024523490485961474 0.0006708561196918912 strict neg 0 strict pos 0 of 5
+length_E labels distinct all starts and mixtures range -0.00351624378610893 0.002944465221560784 strict neg 2 strict pos 0 of 20
+positive/negative examples [(0, 2, np.float64(-0.0028794917), np.float64(-5.411961e-05)), (4, 0, np.float64(-0.00267014187), np.float64(0.00294446522)), (4, 1, np.float64(-0.00078380896), np.float64(0.00227632995)), (4, 2, np.float64(-7.621848e-05), np.float64(0.00201187568))]
+independent corner permutations distinct range -0.00012554256518626516 0.0007211144563582797
+independent corner permutations independent range -6.714336931858764e-06 0.0007372121468326504
+independent corner permutations same range 5.07931643056736e-05 0.0008016631758160578
+length_E labels+reflection same all starts and mixtures range -0.0024523490485961474 -0.0007913950429119439 strict neg 5 strict pos 0 of 5
+length_E labels+reflection distinct all starts and mixtures range -0.00351624378610893 0.002737227350813498 strict neg 17 strict pos 2 of 20
+positive/negative examples [(0, 2, np.float64(-0.00257986787), np.float64(-0.00114678664)), (4, 0, np.float64(-0.00061767478), np.float64(0.00273722735)), (4, 1, np.float64(0.00032688067), np.float64(0.00227632995)), (4, 2, np.float64(0.00085195156), np.float64(0.00161184292))]
+independent corner permutations distinct range -7.4650738625337e-05 0.00037049337758210957
+independent corner permutations independent range -1.867239126438974e-19 0.0004243614037707951
+independent corner permutations same range 0.0002481992513381215 0.0006406147292102027
+original weights by starting tetrahedra, rows and columns 0..4
+[[-0.00138431 -0.00092345 -0.00171522 -0.00181829 -0.00165079]
+ [-0.00092345 -0.00138431 -0.00108111 -0.00128931 -0.00138488]
+ [-0.0009908  -0.00108111 -0.00138431 -0.00118074 -0.00154926]
+ [-0.0012503  -0.00138247 -0.00118074 -0.00138431 -0.0015673 ]
+ [ 0.00094786  0.00110171  0.00133795 -0.0015673  -0.00138431]]
+average of conditional covariances -0.0013843126606628432 -0.0009574502446314271
+random starts: independent, same, distinct -0.0010428227278377108 -0.0013843126606631303 -0.000957450244631356
+within-history contribution to distinct-case 8.537248320635486e-05
+archived check tau_L 3.552713678800501e-15
+alternate (4,2) exact-on-input extrema 0.000970182828143348 0.0017041809772325128
+tau_L labels same all starts and mixtures range -0.002488727012107006 0.0010697445771423982 strict neg 0 strict pos 0 of 5
+tau_L labels distinct all starts and mixtures range -0.004574901511418261 0.0032846408676987073 strict neg 1 strict pos 0 of 20
+positive/negative examples [(0, 2, np.float64(-0.00291313647), np.float64(0.00062540101)), (4, 0, np.float64(-0.0040626842), np.float64(0.00328464087)), (4, 1, np.float64(-0.00140570734), np.float64(0.00241303815)), (4, 2, np.float64(-0.00024262396), np.float64(0.00215458899))]
+independent corner permutations distinct range -0.00012795833743695084 0.0011046514484200467
+independent corner permutations independent range -4.767531746946775e-06 0.0011227039331247683
+independent corner permutations same range 5.0029968363674016e-05 0.0011950511436889864
+tau_L labels+reflection same all starts and mixtures range -0.002488727012107006 -0.0005705668953424408 strict neg 5 strict pos 0 of 5
+tau_L labels+reflection distinct all starts and mixtures range -0.0036990576412208043 0.0029418139582698816 strict neg 15 strict pos 2 of 20
+positive/negative examples [(0, 2, np.float64(-0.00264443639), np.float64(-0.00079138572)), (4, 0, np.float64(-0.00110379554), np.float64(0.00294181396)), (4, 1, np.float64(0.00022780871), np.float64(0.00240117683)), (4, 2, np.float64(0.00097018283), np.float64(0.00170418098))]
+independent corner permutations distinct range -7.668464586901372e-05 0.0006176168815754008
+independent corner permutations independent range -5.82685591633201e-07 0.0006720502308964962
+independent corner permutations same range 0.00024098318540666241 0.000890033901327967
+original weights by starting tetrahedra, rows and columns 0..4
+[[-0.00125227 -0.00065437 -0.00157225 -0.00165507 -0.00151939]
+ [-0.00065437 -0.00125227 -0.00108772 -0.00130417 -0.00136863]
+ [-0.00095891 -0.00108772 -0.00125227 -0.00109068 -0.00155678]
+ [-0.00125606 -0.00139753 -0.00109068 -0.00125227 -0.00148559]
+ [ 0.00092435  0.00119176  0.00150854 -0.00148559 -0.00125227]]
+average of conditional covariances -0.0012522723031928476 -0.0008800441524198617
+random starts: independent, same, distinct -0.0009544897825744551 -0.0012522723031930445 -0.0008800441524198078
+within-history contribution to distinct-case 7.444563015464734e-05
+PASS

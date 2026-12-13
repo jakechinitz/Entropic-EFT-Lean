@@ -1,0 +1,23 @@
+polygon 4 degrees (one shared vertex / two) [8] [8, 8]
+polygon 5 degrees (one shared vertex / two) [10] [10, 10]
+polygon 6 degrees (one shared vertex / two) [12] [12, 12]
+polygon 7 degrees (one shared vertex / two) [14] [14, 14]
+polygon 8 degrees (one shared vertex / two) [16] [16, 16]
+polygon 9 degrees (one shared vertex / two) [18] [18, 18]
+polygon 10 degrees (one shared vertex / two) [20] [20, 20]
+polygon 11 degrees (one shared vertex / two) [22] [22, 22]
+polygon 12 degrees (one shared vertex / two) [24] [24, 24]
+polygon 13 degrees (one shared vertex / two) [26] [26, 26]
+polygon 14 degrees (one shared vertex / two) [28] [28, 28]
+polygon 15 degrees (one shared vertex / two) [30] [30, 30]
+polygon 16 degrees (one shared vertex / two) [32] [32, 32]
+polygon 24 degrees (one shared vertex / two) [48] [48, 48]
+polygon 32 degrees (one shared vertex / two) [64] [64, 64]
+polygon 48 degrees (one shared vertex / two) [96] [96, 96]
+polygon 64 degrees (one shared vertex / two) [128] [128, 128]
+polygon 97 degrees (one shared vertex / two) [194] [194, 194]
+residual (triangle3,edge4,edge6) (0, 0, 1) boundary, order, removed faces, difference ((0, 0), (0, 1, 2, 3, 4), ((0, 2, 9, 10), (0, 1, 8, 9)), (0, 1, -2, 1, 0, 0, 0, 1, -2, 1, 0, 0, 0))
+residual (triangle3,edge4,edge6) (0, 1, -2) boundary, order, removed faces, difference ((0, 1), (0, 1, 2, 3, 4), ((0, 8, 9, 10), (1, 8, 9, 10)), (0, -2, 4, -2, 0, 0, 1, -2, 1, 0, 0, 0, 0))
+residual (triangle3,edge4,edge6) (1, 0, 0) boundary, order, removed faces, difference ((0, 1), (0, 1, 2, 3, 4), ((0, 7, 8, 10), (0, 8, 9, 10)), (1, 0, -2, 0, 1, 0, 0, 0, 1, -2, 1, 0, 0))
+seeds 480 insertions 7488 rank 9 nullity 4
+PASS

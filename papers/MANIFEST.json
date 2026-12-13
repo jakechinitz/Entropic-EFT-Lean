@@ -1,12 +1,12 @@
 {
  "files": {
   "compact/Entropic_Scalar_EFT_Compact.pdf": {
-   "bytes": 622560,
-   "sha256": "d93b15a0eff6d8150384e7b1484eb5798fcdea8d0ec092b37e278e5b90de33e3"
+   "bytes": 622757,
+   "sha256": "dbcc7b7abce245b908bad876e069c072dde2e14cd0dcd59ee12da76ef7ccf9b8"
   },
   "compact/source/Entropic Scalar EFT Compact.tex": {
-   "bytes": 170784,
-   "sha256": "3c727739535d273c943a06b3bc31dd9053b40bc7050834b788e3e4f183154744"
+   "bytes": 171169,
+   "sha256": "d9fd0e091dd956899acd942c93ee5da3066908c8efea16c9db4ca749860503b4"
   },
   "empirical-results/Empirical_Results.pdf": {
    "bytes": 1402264,
@@ -189,28 +189,28 @@
    "sha256": "1920f96ba15cb6747e8c69c3c1f4965ce00792e2f7cf40b8c813605950158633"
   },
   "full/Entropic_Scalar_EFT.pdf": {
-   "bytes": 2604646,
-   "sha256": "d5d0356e28922a729458a8810ce1a675f69c7bfc5d57aa3d9878563022fa7b3d"
+   "bytes": 2611401,
+   "sha256": "2f63a306d930b26dd08672d95156abba59baf0206efcd407142e33b3090fac13"
   },
   "full/source/Entropic Scalar EFT.tex": {
-   "bytes": 1561472,
-   "sha256": "5e1c761d68c43f3de1f225d969c14df66d8f8030818315e9acf3316c767893ac"
+   "bytes": 1566603,
+   "sha256": "b16b493745424b190fb84f57c924127f2e546497776ad939cd2d5ccfa1f51387"
   },
   "microstructure-cdt/Microstructure_CDT.pdf": {
-   "bytes": 572940,
-   "sha256": "da40c69e32cec824281c4c584a91a5c3b88e0c0eaecb0dd664929113b2ccb601"
+   "bytes": 573066,
+   "sha256": "91a9337780a53090ca1bfa78393318dd3f4793f35fd937c94d926483dd35be30"
   },
   "microstructure-cdt/source/MICROSTRUCTURE_CDT.tex": {
    "bytes": 9372,
    "sha256": "a5ca8f37b3f02269129d1366d4137240b3a60b910932907efc9372932f893d2c"
   },
   "microstructure-cdt/source/chapters/01_capacity.tex": {
-   "bytes": 12431,
-   "sha256": "1441347e6f5aeb47d972badaabf2ce7b2bcf1ceb6888df190afdf82b5d41dd46"
+   "bytes": 12519,
+   "sha256": "e55ca43258e5a937ca03500b054966f00b25ef61e731a2307f8d931ad74409b6"
   },
   "microstructure-cdt/source/chapters/02_bonds_scale.tex": {
-   "bytes": 11444,
-   "sha256": "c298a01216ce1e99047d62cfd8846295820772cfd91b65756ede4aba488605fa"
+   "bytes": 11490,
+   "sha256": "415825ea905a78b42ce5cd500dc7d3f586d51a7948eb1c2947623d4d058e9ac0"
   },
   "microstructure-cdt/source/chapters/03_geometry.tex": {
    "bytes": 9603,
@@ -233,8 +233,8 @@
    "sha256": "fe277e6d0b0e7bae549b9f46f284ef5f5ecfb2f5db6ea03f3f9b0f4977a08e2c"
   },
   "microstructure-cdt/source/chapters/07_comparison.tex": {
-   "bytes": 11236,
-   "sha256": "1604454e44790460979c62542c23b9285814d6d566a65ac86ee983d31bb382eb"
+   "bytes": 11257,
+   "sha256": "52924376ba583ad47034882ea52687b6636e465297bdf8382bca46ed72f888fa"
   },
   "microstructure-cdt/source/chapters/08_replication.tex": {
    "bytes": 12435,
@@ -245,5 +245,5 @@
    "sha256": "7b0b92dcec7b31b367b3318e193c90be929beec4909694d551ee3b57ae5d2596"
   }
  },
- "synced": "2026-12-08"
+ "synced": "2026-12-13"
 }

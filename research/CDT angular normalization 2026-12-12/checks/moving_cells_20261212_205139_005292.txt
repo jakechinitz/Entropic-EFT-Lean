@@ -1,0 +1,17 @@
+interacting_clock_source.py 594bfa3e0afca82be1638611766bf50f412650a7acbb35819fa20d0daa1347b7
+interacting_clock_source_results.json 1bd86ac0e7c8894a0c89b48a552186f56f76f615caf1a19edac495de80f7b16b
+step, states, gap bound 0.02 262144 26.71396635818727
+ground residual scaled 3.9661106292193862e-25 site means [0.68433999 0.68433999 0.68433999] static chi row [5.88209892e-04 1.34544665e-10 1.34544665e-10] finite boundary correction B row [1.09756498e-05 3.76961870e-12 3.76961870e-12]
+best instantaneous diagonal choice, max mean rate 0.8660575520566998
+negative covariance magnitude ceiling for arbitrary prescribed routes with T <=10 7.245492068648518e-07
+time 6.974233064867264 prescribed mean 4.7727465569323275 adaptive ceiling 6.0400872156318375 tail bound 1.5187437537951966e-30
+stationary, cyclic, uniform self 0.004080361580325533 0.004036458996181279 0.0013601211473129207
+two fixed cells, cyclic offset, intersecting routes cross 9.308066150278459e-10 2.1952222878741798e-05 0.0013564625986342332
+Traceback (most recent call last):
+  File "C:\Users\jakef\OneDrive\Documents\Sol and Fable\02 Research\CDT angular normalization 2026-12-12\moving_cells.py", line 98, in <module>
+    for row in saved['runs']:check(row)
+                             ~~~~~^^^^^
+  File "C:\Users\jakef\OneDrive\Documents\Sol and Fable\02 Research\CDT angular normalization 2026-12-12\moving_cells.py", line 97, in check
+    assert abs(response(cycle,shift))<neg10
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,3 @@
+Lean 4.35.0, source SHA256 ab29fe01e5af94975db9cfa6d8b70d2e51cc4841d7a4f0d8647f0559d11c83fe, exit 0
+'VertexProbe.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VertexProbe.trace_test' depends on axioms: [propext, Classical.choice, Quot.sound]

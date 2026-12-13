@@ -1,0 +1,9 @@
+Lean 4.35.0, source SHA256 9d3dce6dc5d3b9d10dbfce7ce235cdce99ac69bd34bcbfdaabd1b6ab9496f4ea, exit 1
+SlabMeasure.lean:1:0: warning: 
+'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+SlabMeasure.lean:19:2: error: `dsimp` made no progress
+'SlabMeasure.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlabMeasure.seed_cone' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'SlabMeasure.no_hinge_direction' depends on axioms: [propext, Classical.choice, Quot.sound]

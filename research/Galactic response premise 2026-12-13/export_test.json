@@ -1,0 +1,78 @@
+{
+ "states": 1680,
+ "g": 7.419800023570913,
+ "eta_K2": 1.499999999998887,
+ "lnZ": 5.919800023572026,
+ "target_per_radian": 1.1808978505046723,
+ "tolerance": 0.012,
+ "exclusion": {
+  "D_min": 0.14932760371481033,
+  "D_max": 0.15818875744408498,
+  "D_mean": 0.1541564151298759,
+  "ln_7_6": 0.15415067982725836,
+  "E1_min": 0.6931471805599453,
+  "E1_max": 0.6931471805599453,
+  "E2_min": 0.6751704615458667,
+  "E2_max": 0.7147533836376546,
+  "E3_min": 31.8367068030233,
+  "E3_max": 33.726390374880374,
+  "FS_angle_min": 0.3816390146373547,
+  "FS_angle_max": 0.3925077923999877
+ },
+ "one_bit": {
+  "E1": 0.6931471805599453,
+  "E3_whole_register": 7.419800023570913,
+  "bits_per_cell_for_S": 6.283185307179586,
+  "nats_per_cell_for_S": 4.355172180607204
+ },
+ "cell_inventory_nats": {
+  "g": 7.419800023570913,
+  "bond_part_4ln2": 2.772588722239781,
+  "S_sigma": 4.647211301331131,
+  "closure_energy": 1.5,
+  "lnZ": 5.919800023572026,
+  "four_face_bits": 2.772588722239781,
+  "ln_1680": 7.426549072397305,
+  "needed": 4.355172180607204
+ },
+ "electron": {
+  "ln_r": -51.93860016499639,
+  "recurrences_per_radian": 0.6631464968540802,
+  "recurrences_per_turn": 4.16667232554117,
+  "E4_one_register_each": 4.920414392988873,
+  "E4_seven_registers_each": 34.44290075092211,
+  "Ze_needed_for_one_register_per_turn": 4.1887902047863905
+ },
+ "marked_dilation_stable_source": 0.0,
+ "register_one_radian": {
+  "mean_modular_cost": 1.1808978505046723,
+  "renyi_form_minus_ln_tr_rho_1plus": 1.1807195849537095,
+  "full_turn_cost": 7.419800023570913
+ },
+ "ratios_to_target": {
+  "E1": 0.5869662479813302,
+  "E2_mean": 0.5872034115413971,
+  "E3_one_bit": 6.283185307179586,
+  "E3_exclusion_mean": 27.67820179416532,
+  "E4_one": 4.16667232554117,
+  "E4_seven": 29.166706278788194,
+  "E5": 0.0
+ },
+ "pass": {
+  "E1": false,
+  "E2_mean": false,
+  "E3_one_bit": false,
+  "E3_exclusion_mean": false,
+  "E4_one": false,
+  "E4_seven": false,
+  "E5": false
+ },
+ "per_radian_summary": {
+  "stein_record_ln2": 0.6931471805599453,
+  "ladders_needed_g_over_2pi": 1.1808978505046723,
+  "displaced_nats_2pi": 6.283185307179586,
+  "ladders_per_record_nat": 1.7036754727195274,
+  "epsilon": 0.18794573019441266,
+  "b_angular": 0.1103178000763258
+ }
+}

@@ -1,0 +1,4 @@
+Lean 4.35.0, source SHA256 5c055fa287ed5045974cdecd6aab6c6959ad2a806042e434323f65db478088b7, exit 0
+'SlabMeasure.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlabMeasure.seed_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlabMeasure.no_hinge_direction' depends on axioms: [propext, Classical.choice, Quot.sound]

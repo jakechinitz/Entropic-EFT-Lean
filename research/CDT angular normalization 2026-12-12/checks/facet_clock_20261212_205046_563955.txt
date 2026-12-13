@@ -1,0 +1,12 @@
+rays (1920, 2) segments 26796 largest local Wick identity error 1.7763568394002505e-14
+ranges over both seeds for L, E, L normal, E normal [6.5368566  6.59323032 6.98517586 6.5179689 ] [6.9896608  6.95766581 7.06026376 6.59838598]
+local extrema E normal max, L normal min 6.610105415559401 6.974233064867264
+least finite correction E, L 0.022181159228702896 0.021056533568139635
+Traceback (most recent call last):
+  File "C:\Users\jakef\OneDrive\Documents\Sol and Fable\02 Research\CDT angular normalization 2026-12-12\facet_clock.py", line 125, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\jakef\OneDrive\Documents\Sol and Fable\02 Research\CDT angular normalization 2026-12-12\facet_clock.py", line 103, in main
+    assert error<1e-10 and np.min(Y[:,:,1])>a*frames[4][3]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

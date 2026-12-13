@@ -2,6 +2,42 @@
 
 Dated notes for the Lean library, newest first. They were the opening sections of the README until 2026-11-08.
 
+## The angular rule as part of the second commitment; finite angular sewing; export test (2026-12-13)
+
+Manuscript. The second commitment of the full paper gains one sentence: a history of the substrate has one weight,
+the trace of the angular transfer carried by its entanglement bonds, and one full turn of that transfer is the state
+of the bond. The count of commitments stays at five. H.10 keeps its underdetermination theorem for the capacity
+premises taken alone and names the commitment as the selection of the Euclidean weight. Q.11 states the full-turn
+equality as the commitment for one bond and gains the paragraph "Flat subdivision and the fixed-length host": flat
+subdivision is a statement about regulators with free edge lengths; no hinge of the alpha = 7 host is flat; a factor
+per vertex is excluded by three flat refinements; a correction to the hinge weight that passes through a cut of
+bounded dimension and vanishes near the flat turn vanishes at every angle; a constant factor on a mixed hinge is
+excluded by the first three trace powers of a positive transfer; a factor on spatial slices is left free by sewing
+and positivity and is set to one by the commitment. Q.11b, Q.12, Q.13, Section 23, the status table, H.9a and J.12
+agree with this. The compact paper (second input) and the Microstructure CDT paper carry the matching statements. No
+abstract changed. The wedge depending on its angle alone, the volume treatment, the configuration space and the
+Lorentzian continuation remain requirements or host data.
+
+Lean. `Entropic/Extensions20261213/` adds eleven modules. `SingleWeight`, `AngularSewing`, `VertexProbe` and
+`Reconnection` prove the statements of the manuscript (ledger rows C15-80 to C15-83 and C10-117; C15-50 extended;
+twenty names added to the citation check). `CapacityFilter`, `SlabMeasure`, `MatchedHistories`, `LocalRatios`,
+`ClockMixture` and `SourceCount` hold the algebra of the research notes of 12 and 13 December, ported from the
+standalone files that accompany those notes. `ExportCount` proves the count of the galactic response in native units
+and the outcome of the export test: the renewal the paper specifies writes ln 2 nats of source record per radian of
+Compton phase, between 0.586 and 0.588 of the g/(2 pi) the response needs, and one whole register per update, 2 pi
+times the count for a one-bit cell. The galactic response stays the postulate of N.8. Map:
+`ledger/SINGLE_WEIGHT_SEWING_EXPORT_20261213.md`.
+
+Verification: Lean 4.35.0 with the pinned Mathlib; each new module built; axiom audit on the new namespace, 73
+theorems, none with a nonstandard axiom; source scan and delimiter check passed; cited names resolve. Not formalized:
+the host geometry (wedge angles, the 0.022 rad bound, refinement areas), the slab enumeration, the two sequences of
+closed histories, and every physical identification named in the module headers. Status totals in the README are
+unchanged.
+
+Papers: full, compact and Microstructure CDT replaced by the 13 December versions; the empirical-results paper and
+`data/` are unchanged. Research notes: new folder `research/` with the five research folders of 12 and 13 December
+(Lean copies left out).
+
 ## Hubble constant and dark-energy evolution stated against current data (2026-12-08; paper text and data only)
 
 Empirical-results paper: new Sections 8.11 (Hubble constant, sound horizon, distance ladder) and 8.13 (the one-signed

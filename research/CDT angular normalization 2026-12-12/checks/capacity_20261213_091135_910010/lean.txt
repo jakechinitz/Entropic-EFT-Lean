@@ -1,0 +1,10 @@
+Lean 4.35.0, source SHA256 763ffa80b7de20b184a0dfbb0fd8472c8ff8a89a15debf8cd9fad5b81e6cb796, exit 0
+'AngularSewing.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularSewing.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularSewing.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularSewing.finite_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularSewing.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapacityFilter.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapacityFilter.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapacityFilter.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapacityFilter.rigidity_from_filter_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

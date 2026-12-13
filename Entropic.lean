@@ -174,3 +174,16 @@ import Entropic.Extensions20261119.Ladders
 import Entropic.Extensions20261120.CellCount
 -- The angular rule as the corner boost weight of quantized GR, 2026-11-26.
 import Entropic.Extensions20261126.CornerBoost
+-- One weight per history (second commitment), finite angular sewing, vertex and slice factors, host normalization,
+-- the export test of the galactic count, and the algebra of the research notes of 12 and 13 December, 2026-12-13.
+import Entropic.Extensions20261213.AngularSewing
+import Entropic.Extensions20261213.VertexProbe
+import Entropic.Extensions20261213.CapacityFilter
+import Entropic.Extensions20261213.SlabMeasure
+import Entropic.Extensions20261213.MatchedHistories
+import Entropic.Extensions20261213.LocalRatios
+import Entropic.Extensions20261213.Reconnection
+import Entropic.Extensions20261213.ClockMixture
+import Entropic.Extensions20261213.SourceCount
+import Entropic.Extensions20261213.SingleWeight
+import Entropic.Extensions20261213.ExportCount

@@ -1,0 +1,21 @@
+flat rows (added vertices, added 41 incl reverse, added interior area/channel) [[1.0, 6.0, 17.009709521344217], [1.0, 6.0, 17.434263882865963], [1.0, 8.0, 18.813306552197172]]
+determinant -0.8491087230434928
+matched disjoint copies (4 x first vs 3 x third), delta V, delta P 1 0
+mixed fan 3 deficit 2.5638315110627796
+spatial midpoint, valence 3 P increment 6 mask change 0.0 curvature change -5.684341886080802e-14
+mixed fan 4 deficit 1.3240469123571774
+spatial midpoint, valence 4 P increment 8 mask change 0.0 curvature change 0.0
+mixed fan 5 deficit 0.08426231365157477
+spatial midpoint, valence 5 P increment 10 mask change 0.0 curvature change 0.0
+mixed fan 6 deficit -1.155522285054027
+spatial midpoint, valence 6 P increment 12 mask change 0.0 curvature change -5.684341886080802e-14
+mixed fan 8 deficit -3.6350914824652314
+spatial midpoint, valence 8 P increment 16 mask change 0.0 curvature change 0.0
+mixed fan 9 deficit -4.874876081170834
+spatial midpoint, valence 9 P increment 18 mask change 0.0 curvature change -5.684341886080802e-14
+counterterm on matched pair: mask A B / effective vertex difference 1062.0000000000002 1056.0000000000002 1.0
+relative multiplier for X=ln 2 2.0
+X, residual trace multiplicity, normalized second moment -0.6931471805599453 5.656854249492381 0.17677669529663687
+X, residual trace multiplicity, normalized second moment 0.0 8.0 0.125
+X, residual trace multiplicity, normalized second moment 0.6931471805599453 11.31370849898476 0.08838834764831845
+PASS

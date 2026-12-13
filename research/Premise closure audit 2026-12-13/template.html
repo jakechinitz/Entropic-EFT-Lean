@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premise audit · Entropic EFT</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f5ef;color:#182f3d;font:16px/1.52 system-ui;margin:0}
+main{max-width:1120px;margin:auto;padding:26px 4vw}h1,h2,h3{font:normal 2.45rem Georgia;margin:.33em 0;line-height:1.15}h2{font-size:1.7rem;margin-top:1.4em}h3{font-size:1.28rem;margin-top:1.4em}a{color:#006655}small,.label{color:#46616b;font-size:.85rem}.label{font-weight:700;letter-spacing:.14em}
+nav,.fields,footer{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0}button,select,input{background:white;color:#183d45;font:inherit;font-size:.92rem;padding:.56em .78em;border:1px solid #b5c6c2;border-radius:6px;max-width:100%}button{cursor:pointer}button:hover{border-color:#126858}button.on{background:#12584f;color:white}input{flex:1;min-width:170px}#box{border-top:1px solid #b5c6c2}article{background:white;border:1px solid #d5ddda;margin:10px 0;padding:14px 18px;border-radius:8px;overflow-wrap:anywhere}
+article p{margin:.35em 0}article strong{font-size:1.05rem}article span{font-size:.84rem;color:#74500c}article button{border:0;background:#e8f4ee;padding:3px 7px;margin-left:6px;font-size:.82rem}#report{max-width:800px}#report p{margin:.8em 0}li{margin:.45em 0}#hint{margin:.45em 0}#more{margin:6px 0 24px}footer{font-size:.88rem;border-top:1px solid #b5c6c2;padding-top:15px} [hidden]{display:none!important}@media print{nav,footer,#tools,#more{display:none}article{break-inside:avoid}}
+</style><main>
+<div class="label">ENTROPIC EFT &nbsp; / &nbsp; 13 DEC 2026</div>
+<h1>Where the assumptions enter</h1>
+<nav id="tabs"></nav>
+<div id="report">@@REPORT@@</div>
+<section id="box" hidden><div id="tools">
+<div class="fields"><input type="search" id="search" placeholder="Search title, text or ID" aria-label="Search">
+<select id="family" aria-label="Decision family"></select><select id="grade" aria-label="Status"></select><select id="diff" aria-label="Ledger changes"></select><button id="clear">Clear</button></div>
+<div id="hint"></div><small id="total" role="status"></small></div>
+<div id="rows"></div><button id="more">Show 60 more</button></section>
+<footer><a href="AUDIT.md">Reading copy</a> · <a href="sources/LEDGER.md">Ledger snapshot</a> · <a href="changes.csv">36 changes</a> · <a href="lean_checks.json">Lean checks</a> · <a href="inventory.json">Source inventory</a></footer></main>
+<script>
+const data=@@DATA@@, topics=@@TOPICS@@;
+const el=id=>document.getElementById(id), opts=(id,names)=>{let s=el(id);s.replaceChildren();for(let [v,n] of names)s.add(new Option(n,v))};
+const tabs=['Report','Decisions','Full','Compact','Empirical','CDT','Ledger'];
+let view='Report',limit=60;
+const all=[['','All families'],...Object.entries(topics).map(([k,v])=>[k,k+' · '+v.name])];
+opts('family',all);opts('diff',[['','All versions'],['Added','Added'],['Edited','Edited'],['Same','Unchanged']]);
+function go(v,g=''){
+view=v;limit=60;
+el('report').hidden=v!=='Report';el('box').hidden=v==='Report';
+el('tabs').replaceChildren();
+for(let name of tabs){let b=document.createElement('button');b.textContent=name+(name==='Report'?'':' '+data.filter(x=>x.view===name).length);b.className=name===view?'on':'';b.onclick=()=>go(name);el('tabs').append(b)}
+el('family').value=g;el('search').value='';el('diff').value='';el('diff').hidden=view!=='Ledger';
+let stats=Array.from(new Set(data.filter(r=>r.view===v).map(r=>r.status))).sort();
+opts('grade',[['','All statuses'],...stats.map(s=>[s,s])]);
+el('hint').textContent=v==='Ledger'?'Status follows the original prefix. Only the 151 premise labels have a family. Changes compare the local ledger with December 8.':v==='Decisions'?'Choose a family to see its paper entries and premise labels together.':'The status gives the main remaining decision for a family. Source wording and line numbers follow. CDT entries show the audit recommendation.';
+render()
+}
+function render(){
+const q=el('search').value.toLowerCase().trim(),g=el('family').value,s=el('grade').value,d=el('diff').value;
+const out=data.filter(r=>(r.view===view||(view==='Decisions'&&g&&r.topic===g))&&(!g||g===r.topic)&&(!s||s===r.status)&&(!d||r.delta===d)&&(!q||Object.values(r).join(' ').toLowerCase().includes(q)));
+if(view==='Decisions'&&g)out.sort((a,b)=>Number(b.view==='Decisions')-Number(a.view==='Decisions'));
+el('rows').replaceChildren();el('total').textContent=out.length+' matches · '+Math.min(limit,out.length)+' shown';el('more').hidden=out.length<=limit;
+for(let r of out.slice(0,limit)){
+let a=document.createElement('article');function sub(tag,txt){let n=document.createElement(tag);n.textContent=txt;a.append(n);return n}
+sub('small',r.view+' · '+r.id+'   ');sub('span','  /  '+r.status+(r.delta?'  /  '+r.delta:''));
+if(r.topic){let b=sub('button',r.topic+' · '+topics[r.topic].name);b.onclick=()=>{go('Decisions',r.topic);window.scrollTo(0,0)}}
+sub('br','');sub('strong',r.title);sub('p',r.detail);let l=sub('a',r.src);l.href=r.url;if(r.view==='Decisions')l.onclick=e=>{e.preventDefault();go('Ledger',r.topic);window.scrollTo(0,0)};el('rows').append(a)
+}}
+for(let id of ['search','family','grade','diff'])el(id).oninput=()=>{limit=60;render()};
+el('clear').onclick=()=>go(view);el('more').onclick=()=>{limit+=60;render()};go('Report')
+</script></html>

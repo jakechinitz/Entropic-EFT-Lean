@@ -1,0 +1,8 @@
+Lean 4.35.0, SHA256 83b441b1c0592a5d39afb702d58ad4af4be23714138ab4048ba0645316fdf1d7, exit 0
+'PairedRecords.silent_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairedRecords.polygon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairedRecords.count_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairedRecords.pair_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairedRecords.single_mark_shortfall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairedRecords.zero_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairedRecords.batch_needed' depends on axioms: [propext, Classical.choice, Quot.sound]

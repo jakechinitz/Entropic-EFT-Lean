@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\jakef\OneDrive\Documents\Sol and Fable\02 Research\CDT angular normalization 2026-12-12\vertex_probe.py", line 130, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\jakef\OneDrive\Documents\Sol and Fable\02 Research\CDT angular normalization 2026-12-12\vertex_probe.py", line 113, in main
+    flat_controls()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\jakef\OneDrive\Documents\Sol and Fable\02 Research\CDT angular normalization 2026-12-12\vertex_probe.py", line 72, in flat_controls
+    hinge=tuple(e+[(2,m+3)])
+                ^
+NameError: name 'e' is not defined

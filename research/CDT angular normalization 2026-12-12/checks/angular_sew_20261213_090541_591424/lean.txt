@@ -1,0 +1,6 @@
+Lean 4.35.0, source SHA256 7f19048b30feb42aab873e6cfaf09db74f111eed5224ff71cc28b08329209555, exit 0
+'AngularSewing.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularSewing.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularSewing.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularSewing.finite_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AngularSewing.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
