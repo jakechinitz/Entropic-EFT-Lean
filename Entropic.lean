@@ -187,3 +187,9 @@ import Entropic.Extensions20261213.ClockMixture
 import Entropic.Extensions20261213.SourceCount
 import Entropic.Extensions20261213.SingleWeight
 import Entropic.Extensions20261213.ExportCount
+-- Native response and ring matching: CP⁸ product mean field (S.9), the full diamond scalar determinant (S.7),
+-- direction records and the diamond spinor response (I.9, S.7), ring curvature and the slot count (I.7a), 2026-12-14.
+import Entropic.Extensions20261214.CP8MeanField
+import Entropic.Extensions20261214.DiamondPhoton
+import Entropic.Extensions20261214.FermionRecord
+import Entropic.Extensions20261214.RingMatching

@@ -11993,7 +11993,7 @@ covariant. A profile with a uniform spectral bound follows from the
 scalar six-cycle matrix
 \[
 M_\vartheta(\phi)=2I-S_\phi-S_\phi^\dagger
- +\vartheta(I-|0\rangle\langle0|),\qquad \vartheta>2,
+ +\vartheta(I-|0\rangle\langle0|),\qquad \vartheta>0,
 \]
 where $S_\phi$ is the unitary shift with total phase $\phi$.
 Let $e_\vartheta(0)$ and $v$ be its lowest eigenvalue and normalized
@@ -12004,20 +12004,22 @@ the eight-dimensional anchor projector. The weighted interaction is
 h_p(U)=J\left[2I-S_R-S_R^\dagger
  +\vartheta(I-P_{\rm anc})-e_\vartheta(0)I\right].
 \]
-The cycle Laplacian is positive. For the pinned matrix before the
-scalar shift, the min--max principle bounds the ninth eigenvalue
-below by $J\vartheta$. Trial vectors on the anchor bound its eighth
-above by $2J$. The lowest eight orbitals
-therefore have separation
+In each adjoint eigenphase $\phi$, the lowest free cycle eigenvalue
+$b(\phi)$ satisfies $b(\phi)\le 2-\sqrt3$. A free plane wave has
+anchor probability $1/6$, so
+$e_\vartheta(\phi)\le b(\phi)+5\vartheta/6$. The ground state therefore
+has anchor probability at least $1/6$. Deleting the anchor leaves a
+five-site path with lowest eigenvalue $2+\vartheta-\sqrt3$.
+Interlacing places the second eigenvalue of every phase sector above
+or at this value. Trial states confined to the anchor also give
+$e_\vartheta(\phi)\le2$. The lowest eight orbitals thus have a uniform
+separation of at least
 \[
-\gamma=J(\vartheta-2)>0
+\gamma=J\max\{\vartheta/6,\vartheta-2\}.
 \]
-for every link configuration. Filling these orbitals gives a unique
-Slater state in the specified $N=8$ sector.
-
-Let $P_p(U)$ project onto those orbitals and let $S$ include the
-anchor modes. The bound
-$S^\dagger P_pS\succeq(1-2/\vartheta)I$ gives a global real frame
+Filling them gives a unique Slater state in the $N=8$ sector.
+For the orbital projector $P_p(U)$ and anchor inclusion $S$, the
+bound $S^\dagger P_pS\succeq I/6$ gives a global real frame
 \[
 W_p=P_pS(S^\dagger P_pS)^{-1/2}.
 \]
@@ -12083,43 +12085,85 @@ are the finite-volume spectral gaps, then
 Thus the auxiliary bound leaves the low-energy gauge gap as the
 spectral problem of $H_g$.
 
-\paragraph{Fixed-graph Wilson limit.}
-For one occupied copy per hexagon, keep $\kappa_E,\kappa_M>0$ fixed
-and choose $J=\kappa_M\vartheta^5/16$. Eliminating the five
-unanchored sites gives, for the lowest scalar eigenvalue $e=2-s$,
-\[
-s=\frac{2[D_4(\vartheta+s)+\cos\phi]}{D_5(\vartheta+s)},
-\qquad D_4(x)=x^4-3x^2+1,\quad D_5(x)=x^5-4x^3+3x.
-\]
-For $\vartheta\ge4$, $0<s\le2/(\vartheta-2)$.
-Differentiation of this resolvent identity and integration in
-$\cos\phi$ give the uniform bounds
+\paragraph{Ring curvature and the Wilson limit.}
+Put $u=\cos\phi$ and $s(u)=2-e_\vartheta(\phi)$. Eliminating the five
+unanchored sites gives
 \[
 \begin{gathered}
-m_\vartheta\kappa_M\delta(U)
-\le E_\vartheta(U)\le M_\vartheta\kappa_M\delta(U),
-\qquad \delta(U)=1-\frac{\chi_8(U)}8,\\
-m_\vartheta=
-\frac{[\vartheta/(\vartheta+2/(\vartheta-2))]^5}
- {1+2/(\vartheta-2)^2},\qquad
-M_\vartheta=\frac1{1-4/\vartheta^2+3/\vartheta^4}.
+ F(s)=sD_5(\vartheta+s)-2D_4(\vartheta+s)=2u,\\
+ D_4(x)=x^4-3x^2+1,\qquad D_5(x)=x^5-4x^3+3x.
 \end{gathered}
 \]
-Both coefficients approach one at order $\vartheta^{-2}$. Since
-$0\le\delta\le9/8$, on a graph with $N_p$ hexagons,
+Write $s_\pm=s(\pm1)$, $A=F'(s_+)$ and $B=F''(s_+)$ at fixed
+$\vartheta$. The occupied eigenvalue lies below the Dirichlet path
+spectrum, so the Schur complement gives $F'(s)>0$ on this branch.
+For $y=1-u$,
 \[
-\left\|\sum_pE_\vartheta(U_p)
- -\kappa_M\sum_p\delta(U_p)\right\|
-\le\frac98N_p\kappa_M
-\max(1-m_\vartheta,M_\vartheta-1).
+ s_+-s(u)=\frac{2}{A}\left(y+\frac{B}{A^2}y^2+O(y^3)\right).
 \]
-The reduced Hamiltonian therefore converges in norm resolvent to
-the adjoint Wilson Hamiltonian
-$H_W=\kappa_E\sum_eC_2(e)+\kappa_M\sum_p\delta(U_p)$.
-The auxiliary separation grows as
-$\gamma=\kappa_M\vartheta^5(\vartheta-2)/16$.
-This limit holds at fixed spatial graph. A spatial continuum limit
-requires estimates uniform in the growing graph and physical scale.
+One copy per hexagon with $J=\kappa_M A/16$ matches the curvature of
+$\kappa_M\delta(U)$ at the identity, where $\delta(U)=1-\chi_8(U)/8$.
+For six copies each takes one sixth of this $J$.
+
+For $\vartheta\ge4$, $0<s\le2/(\vartheta-2)$ and
+$F'(s)\ge D_5(\vartheta)$. With $x=\vartheta+s$,
+$F''(s)=10x^4-48x^2+18+s(20x^3-24x)>0$.
+The derivative $s'(u)=2/F'(s)$ therefore decreases with $u$.
+Its average on $[u,1]$, divided by $s'(1)$, lies between one and
+$A(s_+-s_-)/4$. Summation over the eight phases gives
+\[
+ \kappa_M\delta(U)\le E_\vartheta(U)
+ \le (1+\epsilon_\vartheta)\kappa_M\delta(U),\qquad
+ \epsilon_\vartheta=\frac{A(s_+-s_-)}4-1
+ \sim\frac{20}{\vartheta^6}.
+\]
+The asymptotic follows by Taylor expansion of $F$ between $s_-$ and
+$s_+$, with $F'\sim\vartheta^5$ and $F''\sim10\vartheta^4$.
+The representative $\operatorname{diag}(-1,-1,1)$ attains the upper
+ratio. At $\vartheta=4,8$ the relative excess is at most $0.296\%$
+and $0.00668\%$, respectively. The leading choice
+$J=\kappa_M\vartheta^5/16$ leaves a relative error of order
+$\vartheta^{-2}$ in the curvature.
+
+For $H_W=\kappa_E\sum_e C_2(e)+\kappa_M\sum_p\delta(U_p)$ on a graph
+with $N_p$ hexagons, $0\le H_g-H_W\le(9/8)N_p\kappa_M
+\epsilon_\vartheta I$. The min--max principle bounds the absolute
+error in each excitation energy by the same upper bound. At fixed
+couplings, $N_p/\vartheta^6\to0$ suffices for this error to vanish
+along a sequence of graphs.
+
+\paragraph{Ordinary electric energy at strong pinning.}
+Replace $\nabla_{ea}$ in $H_\parallel$ by $X_{ea}$ and denote the
+result by $H_0$. The occupied compression is
+$H_g+\kappa_E G(U)$ with $G=\sum_{e,a}\|X_{ea}\Psi\|^2$.
+The real determinant frames give
+$G=\tfrac12\sum_{p,e,a}\operatorname{Tr}[(X_{ea}P_p)^2]$.
+Expanding the orbital resolvent about the anchor in
+$\vartheta^{-1}$ gives closed walks with the same edge differentiated
+in both segments of the trace. A walk missing an edge of the hexagon
+lies on a tree and its contracted trace is independent of the links.
+A six-step winding visits each edge once. The first possible
+flux-dependent term thus has length eight, giving
+$G(U)-G(I)=O(N_p\vartheta^{-8})$. The expansion and its first two
+link derivatives converge uniformly for $\vartheta>4$ by the
+resolvent series on a circle of radius $1/2$ about the rescaled
+anchor eigenvalue, since the adjacency norm is at most two.
+
+On a fixed graph put $Q=I-\mathcal V\mathcal V^\dagger$.
+The first two link derivatives of $\Psi$ are $O(\vartheta^{-1})$,
+so $\|QH_0\mathcal V f\|\le C\vartheta^{-1}(\|Xf\|+\|f\|)$.
+On the orthogonal complement the form is bounded below by
+$\gamma$ of order $\vartheta^6$. Eliminating that block in the
+resolvent gives an occupied form correction of order
+$\vartheta^{-8}$ relative to $H_W+\mu$ for fixed $\mu>0$.
+The complementary resolvent is $O(\vartheta^{-6})$ and the mixed
+blocks are $O(\vartheta^{-7})$. Consequently
+\[
+\left\|(H_0-\kappa_E G(I)+\mu)^{-1}
+ -\mathcal V(H_W+\mu)^{-1}\mathcal V^\dagger\right\|
+ =O(\vartheta^{-6}).
+\]
+The scalar subtraction fixes the energy origin on this graph.
 
 \paragraph{Primitive encoding and physical parameters.}
 Each occupied ring has dimension $\binom{48}{8}=377{,}348{,}994$.
@@ -12157,14 +12201,79 @@ polarizations. This statement concerns the quadratic gauge field;
 the fermion species and interacting spectrum require their own
 analysis.
 
-The electric and magnetic coefficients remain supplied parameters.
 For $H_W$ at bond length $d$, the leading diamond cone obeys
-$c^2=4d^2\kappa_E\kappa_M$; at $c=1$ the continuum-coordinate
-coupling is $g^2=8d\kappa_E/\sqrt3$. A common cone fixes their
-product. The physical coupling requires a further microscopic
-relation and regulator matching. The finite-step heat-kernel
-action of I.4 has its own matching calculation. Continuum gauge
-convergence and a nonzero physical Yang--Mills mass gap remain open.
+$c^2=4d^2\kappa_E\kappa_M$. At $c=1$ the continuum-coordinate coupling
+is $g^2=8d\kappa_E/\sqrt3$. Identifying the isolated electric step
+with $K_{4h}$ gives $a_t\kappa_E=2h$. With $r=a_t/d=4\sqrt2/3$ the
+common speed then fixes
+\[
+ d\kappa_E=\frac{2h}{r}=0.05240225,\qquad
+ d\kappa_M=\frac{r}{8h}=4.770788,\qquad
+ g^2=\frac{16h}{\sqrt3 r}=2\sqrt6h .
+\]
+These Hamiltonian coefficients depend on the clock and on the electric
+step identification.
+
+\paragraph{Finite-step matching to the return records.}
+At finite $a_t$ take a symmetric product with half an auxiliary
+potential step on each side of the covariant electric step.
+Each factor preserves the occupied sector by the projector identity.
+The reduced transfer has the form of I.4 with temporal kernel $K_{4h}$
+and spatial weight $\exp[-a_t E_\vartheta(U_p)]$. At the clock of I.2,
+the heat curvature and the common quadratic cone of I.6 give
+\[
+ \beta_E=\tfrac83\kappa_{4h},\qquad
+ \beta_M=\tfrac{3r^2}{16}\beta_E=8.7736610450,\qquad
+ g_{\rm quad}^2=\frac8{3\sqrt{\beta_E\beta_M}}=0.2481659828 .
+\]
+For one ring set $a_tJ=\beta_M A/16$. With $U=e^{iX}$ and
+$T=\operatorname{Tr}_{\mathbf3}X^2$, the adjoint phases satisfy
+$\sum_a\phi_a^2=6T$ and $\sum_a\phi_a^4=9T^2$ near the identity.
+The ring expansion gives
+\[
+ a_t E_\vartheta(U)=\frac{3\beta_M}{8}T
+ -\frac{3\beta_M}{64}(1-\eta)T^2+O(X^6),\qquad
+ \eta=\frac{6B}{A^2}.
+\]
+The $M$-slot action $-M\ln(1-\beta_M\delta/M)$ has the same expansion
+through fourth order when $\eta=3\beta_M/(2M)$.
+
+At zero flux, $x=\vartheta+s_+>2$ gives
+\[
+\begin{aligned}
+ \vartheta&=x-\frac{2(x^2-2)}{x(x^2-3)},\\
+ \eta&=\frac{12x^2(x^2-3)(5x^6-19x^4+17x^2+21)}
+ {(x^2-1)^2(x^6-4x^4+3x^2+12)^2}.
+\end{aligned}
+\]
+After cancellation, the numerators and denominators of
+$d\vartheta/dx$ and $-d\eta/dx$ have nonnegative coefficients in
+$x-2$ and are positive for $x>2$. Thus $\eta$ decreases from
+$35/36$ to zero as $\vartheta$ increases from zero to infinity.
+A unique positive pinning exists at each count satisfying
+\[
+ M>\frac{54\beta_M}{35}=13.5365 .
+\]
+The return probability in I.6 requires $M\ge\beta_M/c_R=13.8693$.
+At the same magnetic curvature both conditions give a minimum of
+fourteen slots. Choosing that minimum fixes
+$\vartheta=0.3326154$ and $a_tJ=20.30131$.
+The finite-pinning transfer uses the electric connection of the exact
+reduction.
+
+The common quadratic, cubic and quartic vertices give the same
+pure-gauge two-point matching through one loop under the action
+scaling of I.5. At fixed clock the magnetic counterterm
+$\Delta\beta_M=-0.04542296$ gives
+$\alpha_{\overline{\rm MS}}^{-1}(1/d)=47.5945$.
+Matching at the corrected $\beta_M=8.72823808$ gives
+$\vartheta=0.3552034$ and $a_tJ=20.28300$.
+The two actions first differ at sixth order. Along
+$X=\epsilon\operatorname{diag}(1,-1,0)/2$ the ring action exceeds
+the count action by $0.001088\,\epsilon^6+O(\epsilon^8)$ at the
+tree coefficients. The choice of the occupied sector and minimum
+allocation remains a physical input. Continuum gauge convergence
+and a nonzero physical Yang--Mills mass gap remain open.
 
 \subsection*{I.8 Selection of the joint color action}
 
@@ -12810,12 +12919,14 @@ $\lambda s\sum_bD_b$. In bond units its coefficient of $W$ is
 \gamma_W=\frac{\lambda d}{2c}s
         =\frac{d}{4L_*}s\simeq0.2683s.
 \]
-This coefficient is fixed for the specified complete-record rule
-$s=1$. The native color channel and occupation flag leave this
-direction record unspecified. Identifying its amplitude damping with
-the Hermitian, opposite-sublattice mass term $r_WW$ requires a
-many-body realization, including the filled vacuum and retained
-histories. The five-edge improvement of $Q_{\rm imp}$ also needs its
+The complete direction record ($s=1$) fixes the one-particle damping.
+The native color channel and occupation flag leave $s$ unspecified.
+For two modes sharing one Poisson renewal, the joint return amplitude
+$(1-s)^2$ gives a decay rate $\lambda(2s-s^2)$, short of the additive
+rate by $\lambda s^2$. Identifying $\gamma_W$ with the Hermitian Wilson
+coefficient $r_W$ requires a many-body realization of the opposite
+sublattice signs in the filled vacuum, including the retained histories.
+The five-edge improvement of $Q_{\rm imp}$ also needs its
 own record assignment. Under this additional identification,
 $r_W=0.2683$ gives $\alpha_s^{-1}(\mu_*)=51.15$ in the layered
 completion, compared with $51.04$ at the dispersion value $0.2905$.
@@ -13029,8 +13140,11 @@ The closed-memory completion specifies its finite
 count, vacuum transfer and loop spectrum. The coherent occupied-ring
 Hamiltonian has an exact finite-graph gauge sector, a uniform
 auxiliary excitation separation and a controlled adjoint Wilson
-limit at fixed graph. Its interaction, electric connection and
-block allocation are supplied data. A local shape interaction
+limit at fixed graph. The finite-step ring and return actions share
+a minimum count of fourteen under quartic matching at the specified
+magnetic curvature. The exact finite-pinning construction uses a
+supplied electric connection. The ordinary electric energy recovers
+the Wilson limit at strong pinning. A local shape interaction
 has an exactly resolved singlet and octet under its frame average
 and energy penalty. The full empty--occupied native channel supports
 continuous fundamental color transport, and the positive vector-like
@@ -13080,7 +13194,10 @@ transfer identities.
 The occupied-ring reduction follows from exact projector identities
 and the min--max bound. Independent finite-matrix controls check its
 gauge covariance and invariant sector, and the cycle resolvent gives
-the uniform Wilson-potential bounds. Rational channel matrices verify
+the uniform Wilson-potential bounds. Direct diagonalization of the
+twisted six-site ring checks the orbital separation and the sixth-order
+difference of the actions along two diagonal generators.
+Rational channel matrices verify
 the unaveraged spectrum and its mean $13/14$. The finite-cylinder
 reflection sign follows from strict decrease of the compact-group
 heat kernel at the identity.
@@ -21002,45 +21119,59 @@ theory gives
  +2\sum_{\substack{a\,{\rm occ}\\b\,{\rm empty}}}
  \frac{|\langle a|h'|b\rangle|^2}{\epsilon_a-\epsilon_b}.}
 \]
-The dimensionless background-energy curvatures are:
+At $N=4$, $m/t=0.3$ and $r_W/t=0.2$, the contact and current terms give
+$E_0''(0)=5.622040-5.268218=0.353822$. On the $N=3,4$ controls, finite
+differences reproduce the curvatures within $4\times10^{-7}$ and the
+pure-gauge response cancels to $1.5\times10^{-14}$. Doubling the charge
+multiplies the curvature by four.
+
+For a spatially uniform probe in continuous Hamiltonian time, the
+coefficient of $\omega^2$ in the Euclidean response per unit volume is
+\[
+Z_E^{(N)}=\frac1V\sum_{a\,{\rm occ},\,b\,{\rm empty}}
+\frac{2|\langle a|h'|b\rangle|^2}{(\epsilon_b-\epsilon_a)^3},
+\qquad V=N^3/4 .
+\]
+At the zone center the interband strength is $2v^2$ and the gap is $2m$,
+with Dirac speed $v=1/\sqrt3$ in these units. This point contributes
+$v^2/(2m^3V)$, accounting for $97\%$ and $90\%$ of the electric responses
+$0.94478$ and $0.42975$ at $N=3$ and 4 for the same mass and Wilson coefficient.
+
+\paragraph{Long-wavelength response of the filled bands.}
+At fixed $m>0$ take the infinite-volume limit first. For the static
+transverse probe let $\Pi_T(q)=2E_0''(0)/V$ at $q=|\mathbf q|>0$.
+The coefficient $Z_B$ is the limit of $[\Pi_T(q)-\Pi_T(0)]/q^2$,
+where $\Pi_T(0)$ is the uniform static response per unit volume.
+Integration over the Brillouin zone with bands at $\mathbf k\pm\mathbf q/2$
+and quadratic extrapolation in $q^2$ from $q/m=0.24,0.12,0.06$ give,
+at $r_W/t=0.2$ and zero bare gauge stiffness,
 \begin{center}
-\begin{tabular}{rrrrrr}
+\begin{tabular}{rrrr}
 \hline
-$N$ & $m/t$ & $r_W/t$ & Contact & Current response & $E_0''(0)$\\
+$m/t$ & $Z_E$ & $Z_B$ & $\sqrt{Z_B/Z_E}/v$\\
 \hline
-3 & 0.3 & 0.2 & 2.319569 & $-2.058025$ & 0.261544\\
-4 & 0.3 & 0.2 & 5.622040 & $-5.268218$ & 0.353822\\
-4 & 0.6 & 0.2 & 5.212003 & $-4.937010$ & 0.274993\\
-4 & 0.3 & 0.1 & 6.237258 & $-5.976798$ & 0.260460\\
+0.3    & 0.07634 & 0.01600 & 0.793\\
+0.03   & 0.16739 & 0.04384 & 0.886\\
+0.003  & 0.23982 & 0.06786 & 0.921\\
+0.0003 & 0.30790 & 0.09056 & 0.939\\
 \hline
 \end{tabular}
 \end{center}
-The real-space spectra agree with the Bloch operator to $2.2\times10^{-14}$;
-finite differences agree with the curvatures to $4\times10^{-7}$; pure-gauge
-curvatures cancel to $1.5\times10^{-14}$; local gauge covariance holds to
-$5.2\times10^{-16}$; and doubling the probe charge multiplies the curvature
-by four. The filled native-spinor control thus has a positive magnetic
-response. Its filling, mass, Wilson coefficient, charged lift, and fixed
-geometry are inputs, and the physical vacuum and electron mass ratio remain
-to be selected.
-
-A time-dependent uniform background has a positive quadratic frequency
-response. With $\Delta_{ba}=\epsilon_b-\epsilon_a>0$, its coefficient after
-subtracting the static response is
+The Wilson term gaps the additional nodes. In the shell $m/v\ll k\ll1$
+the Dirac projectors $(1\pm\tau_x\otimes\boldsymbol\sigma\cdot\hat{\mathbf k})/2$
+give angular averages $1/(3vk^3)$ for the electric integrand and
+$v/(3k^3)$ for the coefficient of $q^2$ in the transverse current response.
+The contact term is regular. Integration with measure $k^2\,dk/(2\pi^2)$
+gives, for fixed energy scale $\Lambda$ and $m\to0^+$,
 \[
-K(\omega)-K(0)
-=\omega^2\sum_{a,b}
- \frac{2|\langle a|h'|b\rangle|^2}
- {\Delta_{ba}(\Delta_{ba}^2+\omega^2)},\qquad
-Z_E^{(N)}=\frac1V\sum_{a,b}
- \frac{2|\langle a|h'|b\rangle|^2}{\Delta_{ba}^3},
+ Z_E=\frac{\ln(\Lambda/m)}{6\pi^2v}+O(1),\qquad
+ Z_B=\frac{v\ln(\Lambda/m)}{6\pi^2}+O(1).
 \]
-in continuous Hamiltonian time. At $m/t=0.3$, $r_W/t=0.2$, $Z_E^{(N)}$ is
-$0.94478$ for $N=3$ and $0.42975$ for $N=4$, while the magnetic
-finite-momentum estimator $2E_0''/(V|\mathbf q|^2)$ is $0.005889$ and
-$0.005975$. The strong finite-volume dependence of the electric response
-leaves the common cone and the continuum coupling to an extrapolation on
-larger regulators once the physical charged theory and state are selected.
+The induced speed approaches the fermion speed with corrections of order
+$1/\ln(\Lambda/m)$. The calculation assumes the charged lift, filling and
+fixed geometry above. A propagating photon requires a dynamical gauge
+field in the Coulomb phase. Matching $v$ to the gravitational clock
+requires a physical choice of the hopping scale.
 
 \paragraph{Geometric matching.}
 For local electric and magnetic plaquette coefficients $\kappa_E$ and
@@ -21070,8 +21201,10 @@ $\cosh\gamma=1/(2r)$ for an isolated cycle; the strict bound is
 $4(1-x)^2-9x=(4-x)(1-4x)>0$. At $t/m=0.14$, assigning these cycle
 coefficients directly to the native plaquettes gives
 $c_\gamma^2=0.0305873$, which excludes that assignment with the fixed
-clock. A full graph determinant, different matter, temporal dynamics, or
-derived geometric weights change the coefficients and remain open.
+clock. On the full diamond lattice times discrete time, weighting the
+squared spatial and mixed areas of closed walks of length $n$ by
+$(t/m)^n/n$ gives $c_\gamma^2<0.9$ for common hopping $0<t/m<1/6$
+and $c_\gamma=0.242757$ at $t/m=0.14$ in the same clock.
 
 A global flat holonomy can have zero curvature and a nonzero finite-volume
 matter response, so the continuum target is the low-momentum transverse
@@ -21186,10 +21319,42 @@ $\delta\langle P\rangle=H/[N(N+1)]+O(H^2)$ for a small traceless Hermitian
 field $H$. With each undirected bond counted once, the mean field is
 $H=\kappa z_c Q$, where $Q=\langle P\rangle-I/N$. The disordered mean-field
 spinodal is therefore $\kappa_{\rm sp}=N(N+1)/z_c=45/4=11.25$ for $N=9$ on a
-four-dimensional Euclidean cubic lattice ($z_c=8$). The order parameter
-admits the cubic invariant $\operatorname{Tr}Q^3$ for $N\ge3$, permitting a
-first-order mean-field transition. Its coexistence coupling requires a
-nonlinear free-energy comparison. Three-dimensional lattice studies of
+four-dimensional Euclidean cubic lattice ($z_c=8$).
+
+For product measures the bond energy contains the nonnegative term
+$\frac{\kappa}{2}\sum_{\langle xy\rangle}\operatorname{Tr}(Q_x-Q_y)^2$,
+so a uniform minimizer of the local free energy minimizes the full
+product functional. With $K=\kappa z_c$ the single-site variational
+free energy relative to disorder is
+\[
+ F(H)=\frac{\operatorname{Tr}H^2}{2K}
+       -\ln\int dz\,e^{z^\dagger H z}.
+\]
+In the eigenbasis of $H$, the variables $x_i=|z_i|^2$ have uniform
+simplex measure before weighting. Integration at fixed $x_i+x_j$ gives
+$\langle x_i-x_j\rangle=(h_i-h_j)\langle x_ix_j\rangle$ for eigenvalues
+$h_i,h_j$. At stationarity every unequal pair has
+$\langle x_ix_j\rangle=1/K$. For $h_i\ge h_j>h_k$, the same identity
+weighted by $x_i$ gives
+$\langle x_ix_j\rangle-\langle x_ix_k\rangle
+=(h_j-h_k)\langle x_ix_jx_k\rangle>0$ for distinct indices.
+This excludes three distinct eigenvalues. Splitting a repeated upper
+eigenvalue by $\pm\epsilon$ gives curvature
+$2/K-2\langle x_ix_j\rangle<0$ by uniform splitting of $x_i+x_j$.
+
+Every ordered minimum thus selects one complex line, with projector
+$P_1$ and $H=t(P_1-I/N)$, $t>0$. Writing
+$M(t)=(N-1)\int_0^1(1-x)^{N-2}e^{tx}\,dx$, the free energy becomes
+\[
+ F(t)=\frac{N-1}{2NK}t^2+\frac tN-\ln M(t).
+\]
+For $N=9$ and $z_c=8$, equality of the two minima,
+$F(t)=F(0)$ and $F'(t)=0$, gives $t=25.2811$ and
+$\kappa_{\rm coex}=4.90691$. The normalized order parameter
+$N\operatorname{Tr}Q^2/(N-1)$ jumps from zero to $(t/K)^2=0.41476$
+in product mean field.
+
+Three-dimensional lattice studies of
 $\mathbb{CP}^{N-1}$ models without a gauge kinetic term find first-order
 transitions for every $N>2$ up to $N=100$, with gauge correlations of one
 lattice spacing on the disordered side

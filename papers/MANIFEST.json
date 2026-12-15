@@ -189,12 +189,12 @@
    "sha256": "1920f96ba15cb6747e8c69c3c1f4965ce00792e2f7cf40b8c813605950158633"
   },
   "full/Entropic_Scalar_EFT.pdf": {
-   "bytes": 2611927,
-   "sha256": "a4557b00d3c6164a79fde589f19488d66bd6192c42c1dd36d7769cca4b8132f0"
+   "bytes": 3069997,
+   "sha256": "310fc7fe4fb22199515503f05cf3b294c24c16da8c0c65909514b041110077ed"
   },
   "full/source/Entropic Scalar EFT.tex": {
-   "bytes": 1567237,
-   "sha256": "77689c1abc26d8fb8edef5f68aaac81194b666fef683641596516ddb274c5606"
+   "bytes": 1575224,
+   "sha256": "4c008a8200853b56f3182da427bb9fb96b68d2499f02db80dd7cc1b6fd11e1ab"
   },
   "microstructure-cdt/Microstructure_CDT.pdf": {
    "bytes": 573066,
@@ -245,5 +245,5 @@
    "sha256": "7b0b92dcec7b31b367b3318e193c90be929beec4909694d551ee3b57ae5d2596"
   }
  },
- "synced": "2026-12-13"
+ "synced": "2026-12-14"
 }
