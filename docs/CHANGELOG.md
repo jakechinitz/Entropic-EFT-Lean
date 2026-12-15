@@ -2,6 +2,26 @@
 
 Dated notes for the Lean library, newest first. They were the opening sections of the README until 2026-11-08.
 
+## Native response, direction records and ring matching (2026-12-14)
+
+New folder `Entropic/Extensions20261214/` with four modules (map: `ledger/NATIVE_RESPONSE_RING_20261214.md`).
+`RingMatching` (I.7a): the separation `max(ϑ/6, ϑ − 2)` at every positive pinning from the plane-wave and path
+bounds, the curvature function and its second derivative, the adjoint phase moments, the ring and count actions to
+fourth order, `η(2) = 35/36`, the slot condition `M > 54β/35` and the minimum of fourteen slots, and the clock
+normalization `4(dκ_E)(dκ_M) = 1`, `g² = 2√6 h`. `CP8MeanField` (S.9): the algebra of the one-line minimizer, the
+unimodal series coefficients and the coexistence value. `DiamondPhoton` (S.7): the tetrahedral covariance identities
+and the order-by-order bound `B < 0.9E`. `FermionRecord` (I.9, S.7): the shared two-mode deficit, the shared-renewal
+rate bound `s ≤ 2/g` and its sharpness, the extra-branch phases with `W = 8`, the rank-one and variance lemmas, the
+filled-sea arithmetic, the zone-center share and the shell averages.
+
+Ledger: new rows C10-118 to C10-123 (I.7a); C10-109 updated with the proved two-mode deficit. The S.7 and S.9
+statements are mapped in the dated file, as for the October electromagnetic modules. Verified by `lake build`, the
+axiom audit (standard axioms only) and CiteCheck. Not formalized: spectral interlacing, the band and walk
+numerics, the strong-pinning resolvent estimate, and the decimal values of the matched ring.
+
+Papers: the full paper of 14 December (S.7, S.9, I.9, I.7a revised by Astra). Research folders added for the four
+notes of the day.
+
 ## Label-definition uncertainty in the full paper (2026-12-13; papers and research only)
 
 The full paper now carries the label-definition uncertainty of the empirical paper (Section 5, H0 = 69.3 ± 5.3)
