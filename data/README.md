@@ -21,6 +21,10 @@ Everything here supports the paper in [`../papers/empirical-results/`](../papers
 
 Those stay in the author's archive.
 
+## Supplementary analyses
+
+[18 December 2026 · Standard sirens and cosmic voids](empirical/supplements/2026-12-18) includes two exploratory calculations, the fitted inputs, numerical tables and an offline reproduction check. These analyses are separate from the paper’s source index and registered predictions.
+
 ## Source keys
 
 | Key | Folder under `empirical/sources/` | What it supports |

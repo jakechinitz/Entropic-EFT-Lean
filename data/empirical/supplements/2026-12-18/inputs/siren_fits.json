@@ -1,0 +1,27 @@
+[
+  {
+    "model": "LCDM",
+    "source": "LCDM_sndovekie_off0_mnu0.06_taufp_calfree_AL0.979_acc0_fisher.json",
+    "params": {
+      "H0": 68.33798663388012
+    },
+    "info": {
+      "rdrag": 147.52807157472577,
+      "Om": 0.30177577067273925
+    }
+  },
+  {
+    "model": "GEO",
+    "source": "GEO_sndovekie_off0_mnu0.06_taufp_calfree_AL0.979_acc0_fisher.json",
+    "params": {
+      "ombh2": 0.022354179788067783,
+      "f": 0.35772295304688495
+    },
+    "info": {
+      "H0_geo": 68.45836695406287,
+      "f": 0.35772295304688495,
+      "rdrag": 147.32628476992556,
+      "Om": 0.30346412371918363
+    }
+  }
+]

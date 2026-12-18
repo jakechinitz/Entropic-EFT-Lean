@@ -1,0 +1,13 @@
+{
+  "doi": "10.5281/zenodo.24369472",
+  "files": [
+    {
+      "key": "results.tar.gz",
+      "links": {
+        "self": "https://zenodo.org/api/records/24369472/files/results.tar.gz/content"
+      },
+      "size": 431428486,
+      "checksum": "md5:50c4996b7db4432e2c6d607dc72cc32c"
+    }
+  ]
+}
