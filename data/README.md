@@ -23,7 +23,7 @@ Those stay in the author's archive.
 
 ## Supplementary analyses
 
-[18 December 2026 · Standard sirens and cosmic voids](empirical/supplements/2026-12-18) includes two exploratory calculations, the fitted inputs, numerical tables and an offline reproduction check. These analyses are separate from the paper’s source index and registered predictions.
+[18 December 2026 · GWTC-6 standard sirens](empirical/supplements/2026-12-18) includes the fitted inputs, posterior samples, two numerical tables and an offline reproduction check. This exploratory comparison is separate from the paper’s source index and registered predictions.
 
 ## Source keys
 

@@ -1,4 +1,4 @@
-"""Run isolated copies of both studies and compare all eight numeric tables."""
+"""Reproduce both standard siren tables in an isolated directory."""
 import csv
 import hashlib
 import math
@@ -34,21 +34,15 @@ def main():
     stage = Path(tempfile.mkdtemp(prefix="eft-check-"))
     print("Verified input and table checksums. Reproduction directory", stage, flush=True)
     shutil.copytree(ROOT/"inputs", stage/"inputs")
-    count = 0
-    for folder, scripts in [("sirens", ["compare"]), ("voids", ["voids", "check", "bounds", "lens"])]:
-        dst = stage/folder
-        dst.mkdir()
-        for file in (ROOT/folder).iterdir():
-            if file.suffix in (".npz", ".py", ".json"):
-                shutil.copyfile(file, dst/file.name)
-        for script in scripts:
-            subprocess.run([sys.executable, "-B", script+".py"], cwd=dst, check=True)
-        for file in sorted((ROOT/folder).glob("*.csv")):
-            compare(file, dst/file.name)
-            count += 1
-    if count != 8:
-        raise ValueError(f"Expected 8 tables, got {count}")
-    print("All eight tables reproduced.")
+    dst = stage/"sirens"
+    dst.mkdir()
+    for file in (ROOT/"sirens").iterdir():
+        if file.suffix in (".npz", ".py", ".json"):
+            shutil.copyfile(file, dst/file.name)
+    subprocess.run([sys.executable, "-B", "compare.py"], cwd=dst, check=True)
+    for name in ("distances.csv", "ratios.csv"):
+        compare(ROOT/"sirens"/name, dst/name)
+    print("Both tables reproduced.")
 
 if __name__ == "__main__":
     main()
