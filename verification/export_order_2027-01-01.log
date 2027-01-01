@@ -1,0 +1,42 @@
+Focused verification on 2027-01-01 against 720e15c
+The module imports only Init. The full project build is deferred during the 64k runs.
+lean -j1 -DwarningAsError=true -o <build>/Entropic/Clock/ExportOrder.olean Entropic/Clock/ExportOrder.lean
+A separate file imported that module and ran #print axioms for all 29 named theorems.
+python tools/scan_sources.py
+
+Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Standalone compile passed
+'Entropic.Clock.ExportOrder.fresh' depends on axioms: [propext]
+'Entropic.Clock.ExportOrder.retained' depends on axioms: [propext]
+'Entropic.Clock.ExportOrder.depth_injective' depends on axioms: [propext, Quot.sound]
+'Entropic.Clock.ExportOrder.recover' depends on axioms: [propext]
+'Entropic.Clock.ExportOrder.archiveLocal_of_ordered' depends on axioms: [propext, Quot.sound]
+'Entropic.Clock.ExportOrder.oldLocal_of_archiveLocal' depends on axioms: [propext]
+'Entropic.Clock.ExportOrder.ordered_of_oldLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.Clock.ExportOrder.locality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.Clock.ExportOrder.archive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.Clock.ExportOrder.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.Clock.ExportOrder.zigzag_injective' depends on axioms: [propext, Quot.sound]
+'Entropic.Clock.ExportOrder.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.Clock.ExportOrder.returns' depends on axioms: [propext, Quot.sound]
+'Entropic.Clock.ExportOrder.forward' depends on axioms: [propext]
+'Entropic.Clock.ExportOrder.backward' depends on axioms: [propext, Quot.sound]
+'Entropic.Clock.ExportOrder.copy_iff' depends on axioms: [propext]
+'Entropic.Clock.ExportOrder.separated_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.Clock.ExportOrder.agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.Clock.ExportOrder.replay_eq' does not depend on any axioms
+'Entropic.Clock.ExportOrder.counterexample' depends on axioms: [propext, Quot.sound]
+'Entropic.Clock.ExportOrder.uniform_cover' depends on axioms: [propext]
+'Entropic.Clock.ExportOrder.no_orientation' depends on axioms: [propext]
+'Entropic.Clock.ExportOrder.coherent' depends on axioms: [propext, Quot.sound]
+'Entropic.Clock.ExportOrder.rigid' depends on axioms: [propext, Quot.sound]
+'Entropic.Clock.ExportOrder.ordered_visits' depends on axioms: [propext, Quot.sound]
+'Entropic.Clock.ExportOrder.ray_rank' depends on axioms: [propext, Quot.sound]
+'Entropic.Clock.ExportOrder.ray_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.Clock.ExportOrder.one_visit' depends on axioms: [propext, Quot.sound]
+'Entropic.Clock.ExportOrder.rooted_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+source scan passed: no sorry, admit, native_decide or axiom declarations
+
+Isolated CiteCheck test with Lean.Elab.BuiltinEvalCommand and only the new Entropic module loaded.
+All four new ledger names resolved. Each of the 1,354 unrelated entries remained unresolved,
+in the same order as the empty-library control. The full integrated audit remains to be run.

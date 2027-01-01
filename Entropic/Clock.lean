@@ -1,6 +1,7 @@
 import Entropic.Clock.Angular
 import Entropic.Clock.Readout
 import Entropic.Clock.Arrow
+import Entropic.Clock.ExportOrder
 import Entropic.Clock.Quantum
 import Entropic.Clock.WickLimit
 
