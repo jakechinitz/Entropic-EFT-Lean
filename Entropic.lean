@@ -208,3 +208,5 @@ import Entropic.SeedLimits
 import Entropic.ExpandingWave
 import Entropic.TipReadout
 import Entropic.TipPrecision
+-- Regular lattice to the free Lorentzian sector.
+import Entropic.Propagation

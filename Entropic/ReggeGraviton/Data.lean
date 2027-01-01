@@ -1,4 +1,9 @@
-import Mathlib
+import Mathlib.LinearAlgebra.Matrix.Notation
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Basic.Real.Basic
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.FinCases
 
 /-!
 # Linearized Regge calculus on the Freudenthal–Kuhn triangulation: lattice data

@@ -1,0 +1,10 @@
+Focused local verification on 2027-01-01, Lean 4.35.0 on Windows
+The Entropic.Propagation import graph was compiled with direct Lean invocations using the pinned Mathlib cache. The existing Lorentzian.Symbol and the source-matched MomentsA4, MomentsA5 and MomentsB binaries were reused. MomentsA0 through MomentsA3, Identify, Schur and all new modules were compiled here.
+lean -DwarningAsError=true -o <build>/Entropic/Propagation.olean Entropic/Propagation.lean
+Exit 0
+lean -DwarningAsError=true scripts/PropagationAudit.lean
+Entropic.Propagation: 122 theorems; 0 with nonstandard axioms
+Propagation ledger citations: 23 names; unresolved 0
+python tools/scan_sources.py
+source scan passed: no sorry, admit, native_decide or axiom declarations
+The full project build and project-wide citation audit were not run.

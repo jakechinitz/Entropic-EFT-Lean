@@ -28,6 +28,10 @@ bash verify.sh
 
 The Lean project stays at the repository root; `papers/`, `data/` and `docs/` hold no Lean code and are ignored by the build.
 
+## Free graviton sector on the regular lattice
+
+[Derivation and scope](ledger/REGGE_PROPAGATION.md) covers the straight-edge response, quadratic continuation, physical gauge quotient, spin-two rotations, positive continuum mode covariance and retarded poles. The time choice and flat simplex Hessian are inputs.
+
 ## Lorentzian gravity proofs (2027-01-01)
 
 The [proof map](ledger/LORENTZIAN_20270101.md) covers the gravity and conservation claims, the scope of the static reduction, and the focused axiom audit. [Emad Mostaque’s geometric proofs](third_party/emad-physics/LICENSE) are integrated under the MIT license. The table below records the earlier release.
