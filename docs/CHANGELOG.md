@@ -2,6 +2,20 @@
 
 Dated notes for the Lean library, newest first. They were the opening sections of the README until 2026-11-08.
 
+## Time slices from triangle channels, and a finite transfer test (2027-01-01)
+
+`Entropic/Clock/` (map: `ledger/NATIVE_CLOCK.md`). The one-channel and three-channel triangles of Q.11b store which
+vertices share a slice: given compatible charts the slices are recovered up to direction, and on the regular lattice the
+clock is a difference of two coordinates. The channels are assigned from the slices, so this is recovery of stored
+information. `Arrow.lean` adds that one uniform record direction removes both the no-fold condition and the free sign;
+that slices follow the record order is its premise. For the smallest two-boundary transfer, the correlations, reflection
+positivity and a positive gap at all weights are proved from the counted histories. That model has one yes/no observable
+and does not bear on gravitons. A three-time test for a spin-two limit is stated and proved; no native ensemble has been
+put through it. C03-46, C08-69 to C08-71 and C15-68 are updated.
+
+Developed by GPT. Checked by Claude, who recounted the 7,968 histories with separate code and added `Arrow.lean`. No
+manuscript text changed.
+
 ## Graviton foundations on the regular lattice (2027-01-01)
 
 `Entropic/Foundations/` (map: `ledger/GRAVITON_FOUNDATIONS.md`). Two hard mathematical gaps are closed. C09-59: all 100

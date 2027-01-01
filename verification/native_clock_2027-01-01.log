@@ -1,0 +1,36 @@
+Focused local verification on 2027-01-01
+Lean 4.35.0, x86_64-w64-windows-gnu, eb6cafb7290e8bd5f2937522d8d804f58f02bafc
+
+The 21 modules in Entropic.Clock, including the umbrella, were compiled with direct Lean invocations. Pinned Mathlib and the existing Foundations, Propagation, Lorentzian and ReggeGraviton dependencies were reused. See foundations_2027-01-01.log and propagation_2027-01-01.log.
+
+lean -DwarningAsError=true -o <build>/Entropic/Clock.olean Entropic/Clock.lean
+Exit 0
+
+lean -DwarningAsError=true scripts/ClockAudit.lean
+Entropic.Clock: 262 theorems; 0 with nonstandard axioms
+Clock ledger citations: 31 names; unresolved 0
+Exit 0
+
+python tools/scan_sources.py
+source scan passed: no sorry, admit, native_decide or axiom declarations
+Exit 0
+
+lean -DwarningAsError=true scripts/ClockReplay.lean
+Clock kernel replay passed for 21 modules
+Exit 0
+
+Checked import reachability and build artifact timestamps, existing ledger IDs and new CiteCheck registrations. The whole-project build and project-wide citation audit were not run.
+
+Separate external enumeration. Counts and orbit masses are inputs to the Lean calculation. Numerical logarithms below test the angular prescription at alpha=7, unit fugacities and zero cosmological cost. The marked log entries are compared against the project's causal_boundary_transfer_results.json values. No simulations were run.
+
+python tools/clock_slabs.py
+0 0 [((10, 10, 20, 40), 120), ((10, 12, 20, 44), 1800)] [((20, 1), 1), ((22, 1), 12), ((22, 2), 3)] [(20, Fraction(1, 1)), (22, Fraction(27, 2))]
+0 1 [((13, 10, 26, 44), 120), ((13, 12, 26, 48), 1872)] [((23, 1), 4), ((23, 2), 1), ((25, 1), 56), ((25, 2), 12), ((25, 4), 2)] [(23, Fraction(9, 2)), (25, Fraction(125, 2))]
+1 0 [((13, 10, 26, 44), 120), ((13, 12, 26, 48), 1872)] [((23, 1), 4), ((23, 2), 1), ((25, 1), 56), ((25, 2), 12), ((25, 4), 2)] [(23, Fraction(9, 2)), (25, Fraction(125, 2))]
+1 1 [((16, 10, 32, 48), 120), ((16, 12, 32, 52), 1944)] [((26, 1), 5), ((28, 1), 75), ((28, 2), 6)] [(26, Fraction(5, 1)), (28, Fraction(78, 1))]
+All 7968 marked histories passed decoding, connectivity, counts and reflection checks.
+marked log entries [24.62583564452808, 25.69948669994668, 26.771837323716472] mean 0.8951981529480035 variance 0.0938184199064864 one-step ratio -0.00012195488819318501 two-step ratio 1.4872994754212256e-08 gap per pair 18.023718701041435
+quotient log entries [24.527677005789702, 26.636932641640897, 27.42956931386475] mean 0.8610710024287351 variance 0.11962773120510835 one-step ratio -0.10737667243596812 two-step ratio 0.011529749783421195 gap per pair 4.462824646287801
+Exit 0
+
+GitHub branch, checked by Claude on Linux with Lean 4.35.0: Arrow.lean added. 22 modules compiled with warnings as errors, 266 theorems with 0 nonstandard axioms, 33 Clock ledger names with 0 unresolved, kernel replay passed for 22 modules. The 7,968 histories, the history counts and the orbit masses were recounted with separate code and agree. The whole-project build runs in CI.

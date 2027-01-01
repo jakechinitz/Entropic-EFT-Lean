@@ -220,3 +220,5 @@ import Entropic.SlabDilation
 import Entropic.VolumeCut
 -- Simplex action, reflections and discrete free quantization.
 import Entropic.Foundations
+-- Reconstruction of labelled slices and finite transfer correlations.
+import Entropic.Clock
