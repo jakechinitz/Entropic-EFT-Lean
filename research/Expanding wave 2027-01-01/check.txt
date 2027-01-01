@@ -1,0 +1,45 @@
+energy and signed vector at R=1, launch phase=1/7 turn
+ 2 ordinary  E=0.25 mark=(0.3117449,0.3909157)
+ 2 copy      E=1 mark=(0.6234898,0.7818315)
+ 2 double    E=1 mark=(-0.9009689,-0.4338837)
+ 2 bounded   E=0.25 mark=(-0.4504844,-0.2169419)
+ 6 ordinary  E=0.015625 mark=(0.0779362,0.0977289)
+ 6 copy      E=1 mark=(0.6234898,0.7818315)
+ 6 double    E=1 mark=(0.6234898,0.7818315)
+ 6 bounded   E=0.015625 mark=(0.0779362,0.0977289)
+12 ordinary  E=0.00024414063 mark=(0.0097420,0.0122161)
+12 copy      E=1 mark=(0.6234898,0.7818315)
+12 double    E=1 mark=(0.6234898,0.7818315)
+12 bounded   E=0.00024414063 mark=(0.0097420,0.0122161)
+angle bins: N center q width exact_TV eight_bin_TV
+5 0 3/4 7.59375 0.031764403 0.026748971
+5 0 1/2 1 0 0
+5 0 1/4 0.03125 0.96875 0.75
+5 1/3 3/4 7.59375 0.031764403 0.028635117
+5 1/3 1/2 1 0 0
+5 1/3 1/4 0.03125 0.96875 0.875
+12 0 3/4 129.7463 0.0014591367 0.0014380712
+12 0 1/2 1 0 0
+12 0 1/4 0.0002441406 0.99975586 0.75
+12 1/3 3/4 129.7463 0.0014591367 0.0012219136
+12 1/3 1/2 1 0 0
+12 1/3 1/4 0.0002441406 0.99975586 0.875
+smooth density max bin error 0 0.0634
+smooth density max bin error 1 4.02e-16
+smooth density max bin error 5 3.75e-16
+N=10, 2^-5 launch interval; b distinct_outputs
+8 1
+10 1
+11 2
+16 64
+20 1024
+fair words: every word appears once for all lengths 1..12
+orthogonal detection 1 copies 4 gap 0.9375000000
+orthogonal detection 4 copies 256 gap 0.9155313571
+orthogonal detection 8 copies 65536 gap 0.9151963405
+orthogonal detection 16 copies 4294967296 gap 0.9151950275
+orthogonal detection 32 copies 18446744073709551616 gap 0.9151950275
+block end 9 [0.6660156250000002, 0.6679687499999998]
+block end 10 [0.33300781249999983, 0.3339843749999997]
+block end 11 [0.6665039062499988, 0.6669921874999996]
+block end 12 [0.3332519531249985, 0.33349609374999994]

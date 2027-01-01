@@ -1,0 +1,33 @@
+These files are adapted from https://github.com/leanprover-community/mathlib4 and distributed under the included Apache 2.0 license. This is a local compatibility backport for Lean 4.35.0 and mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679, which already includes the analytical part. The proof of Lindemann-Weierstrass is due to the cited mathlib contributors.
+
+The local AlgebraicPart includes compatibility excerpts from the last three files below. Local edits adapt instance resolution, finite sum and polynomial lemma names, and coercions. An explicit proof of integrality for the group algebra replaces an unavailable instance. Basic imports this copy and uses the pinned linear independence lemma.
+
+Mathlib/NumberTheory/Transcendental/Lindemann/AlgebraicPart.lean
+Git blob aa845c1555b23442cfe40c5a80687dc61a17a516
+Copyright (c) 2022 Yuyang Zhao. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Yuyang Zhao
+
+Mathlib/NumberTheory/Transcendental/Lindemann/Basic.lean
+Git blob 9a72376a51c00dd5ec21e73be8f1af93e074fbd2
+Copyright (c) 2022 Yuyang Zhao. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Yuyang Zhao
+
+Mathlib/Algebra/MonoidAlgebra/Basic.lean
+Git blob cdbc1bb92db9526f705e550f0b3efcd462d6a365
+Copyright (c) 2017 Johannes Hölzl. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Johannes Hölzl, Yury Kudryashov, Kim Morrison
+
+Mathlib/Data/Finsupp/Quotient.lean
+Git blob 2a0cb04f9754b274152ed2a7f9d767890b2cb6ef
+Copyright (c) 2022 Yuyang Zhao. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Yuyang Zhao
+
+Mathlib/RingTheory/Localization/Integral.lean
+Git blob 76cde8a65248f69598085fd404dbce25504dd9e3
+Copyright (c) 2018 Kenny Lau. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Kenny Lau, Mario Carneiro, Johan Commelin, Amelia Livingston, Anne Baanen

@@ -2,6 +2,84 @@
 
 Dated notes for the Lean library, newest first. They were the opening sections of the README until 2026-11-08.
 
+## Time slices from triangle channels, and a finite transfer test (2027-01-01)
+
+`Entropic/Clock/` (map: `ledger/NATIVE_CLOCK.md`). The one-channel and three-channel triangles of Q.11b store which
+vertices share a slice: given compatible charts the slices are recovered up to direction, and on the regular lattice the
+clock is a difference of two coordinates. The channels are assigned from the slices, so this is recovery of stored
+information. `Arrow.lean` adds that one uniform record direction removes both the no-fold condition and the free sign;
+that slices follow the record order is its premise. For the smallest two-boundary transfer, the correlations, reflection
+positivity and a positive gap at all weights are proved from the counted histories. That model has one yes/no observable
+and does not bear on gravitons. A three-time test for a spin-two limit is stated and proved; no native ensemble has been
+put through it. C03-46, C08-69 to C08-71 and C15-68 are updated.
+
+Developed by GPT. Checked by Claude, who recounted the 7,968 histories with separate code and added `Arrow.lean`. No
+manuscript text changed.
+
+## Graviton foundations on the regular lattice (2027-01-01)
+
+`Entropic/Foundations/` (map: `ledger/GRAVITON_FOUNDATIONS.md`). Two hard mathematical gaps are closed. C09-59: all 100
+second derivatives of the flat simplex follow from the Regge action, so the integer table behind the graviton result is no
+longer an outside input. C09-60: the lattice Hessian is exactly gauge invariant at every momentum. Also proved: the first
+variation of the nonlinear finite Regge action, a classification of one-layer lattice clocks, reflection positivity for
+paired finite regions, and a free graviton Fock space for discrete modes. C07-115, C08-61, C08-63, C08-66 to C08-69, C08-71,
+C08-72, C08-79 and C09-62 are updated.
+
+The Regge action, the regular lattice, the time direction and the free quantization remain inputs. Nonlinear convergence
+and positivity of the full transfer are open. Developed by GPT, checked by Claude, who also recomputed the table
+numerically from the action. No manuscript text changed.
+
+## Regge lattice gravitons, exact renewal and geometry coupling (2027-01-01)
+
+`Entropic/Propagation/` (map: `ledger/REGGE_PROPAGATION.md`): given the Regge weight on the regular lattice and a chosen
+time direction and continuation, the continuum modes obey the linearized Einstein equation, with two helicities ±2,
+massless dispersion, positive norm and a retarded response. C09-61 is proved, C09-62 is partial, and C08-61, C08-63,
+C08-67, C08-68 and C09-63 are updated. The Regge weight itself, the tabulated simplex Hessian and the time direction are
+inputs.
+
+Two research notes with Lean (map: `ledger/RENEWAL_AND_GEOMETRY_20270101.md`). `Exact renewal`: the closure record supplies
+exactly fair outcomes in numbers dividing 48^n, and the Gibbs entropy is the best rate when skipping is allowed.
+`Geometry coupling`: for the two geometries of H.15, renewing only the active registers removes almost all coherence in
+one interval, while three spectator registers can keep it. The theory does not yet select between these. Developed by
+GPT, checked by Claude. No manuscript text changed.
+
+## Lorentzian gravity proofs (2027-01-01)
+
+New folder `Entropic/Lorentzian/` with six modules (map: `ledger/LORENTZIAN_20270101.md`). Three statements that were
+not formalized are now proved: matter conservation from the contracted Bianchi identity (C11-46), the kernel count with
+two physical polarizations on the light cone (C09-63), and the linear Ward identity on flat spacetime (C12-30, linear
+part). C13-03 and C13-11 are strengthened: a trace-free equation with conservation gives one constant Λ, and separately
+conserved ordinary matter fixes the exchange between capacity and vacuum. C03-07 and C06-11 gain uniqueness of the
+static vacuum solution for a given curvature form, and general Birkhoff stays open. Also included: reconstruction of
+curvature from tidal readings.
+
+These results take the Lorentzian Einstein equation or its linearized operator as given. Its emergence from the
+microscopic network, its quantization and a universal coupling to matter are open. Geometry, the static reduction and
+the tidal readings are adapted from Emad Mostaque's `physics` repository under its MIT license
+(`third_party/emad-physics/LICENSE`). Verified by compiling the six modules with warnings as errors, the axiom audit
+(118 theorems, standard axioms only) and the citation check of the 15 new names. Developed by GPT, checked by Claude.
+
+## Record laws, finite seeds and an expanding wave (2027-01-01; research note and Lean)
+
+Nine modules (map: `ledger/RECORDS_AND_EXPANDING_WAVE_20270101.md`). Complete quantum instruments give exactly one law on
+infinite record histories. A random seed with M values and a fixed readout stays at distance at least 1 − M/2^k from k
+fair bits, so endless fair randomness needs new input. A solvable wave in an expanding region settles, remembers,
+forgets or oscillates according to the reflection law imposed on it, which is not derived from the theory. Developed by
+GPT, checked by Claude. No paper or ledger row changed.
+
+## Predictability of a layered finite web (2027-01-01; research note and Lean)
+
+New folder `Entropic/Extensions20270101/` with two modules (map: `ledger/FINITE_WEB_PREDICTABILITY_20270101.md`).
+`Predictability`: in a layered web every causal past reaches the first layer, so there is no Cauchy horizon; a
+normalized rule gives exactly one law on complete histories; steps at least τ apart cannot pile up; and the echo,
+setting and memory bounds for a collapse with a shortest length. `AfterCollapse`: completeness of quantum record
+weights, and conditions for three outcomes (not exhaustive) at the largest scale.
+
+The collapse bounds take their constants from OpenAI's preprint of 30 December 2026, which is neither formalized nor
+checked. Verified by compiling both modules, the source scan and an axiom audit of the two modules (standard axioms
+only). Not formalized: which outcome applies to gravity, and the large-scale limit of the layering.
+No paper or ledger row changed. New research folder `research/Finite web predictability 2027-01-01`.
+
 ## Native response, direction records and ring matching (2026-12-14)
 
 New folder `Entropic/Extensions20261214/` with four modules (map: `ledger/NATIVE_RESPONSE_RING_20261214.md`).

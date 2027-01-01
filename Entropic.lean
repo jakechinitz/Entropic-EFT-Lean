@@ -193,3 +193,32 @@ import Entropic.Extensions20261214.CP8MeanField
 import Entropic.Extensions20261214.DiamondPhoton
 import Entropic.Extensions20261214.FermionRecord
 import Entropic.Extensions20261214.RingMatching
+-- predictability of a layered finite web and what survives a collapse, 2027-01-01.
+import Entropic.Extensions20270101.Predictability
+import Entropic.Extensions20270101.AfterCollapse
+-- Lorentzian geometry, gravitational symbol and Ward identity.
+import Entropic.Lorentzian
+-- record laws, finite seeds and the expanding wave, 2027-01-01.
+import Entropic.WebHistory
+import Entropic.RecordLaw
+import Entropic.ScaleMemory
+import Entropic.AngleTransfer
+import Entropic.WaveWords
+import Entropic.SeedLimits
+import Entropic.ExpandingWave
+import Entropic.TipReadout
+import Entropic.TipPrecision
+-- Regular lattice to the free Lorentzian sector.
+import Entropic.Propagation
+-- Exact renewal records and scalar readouts, 2027-01-01.
+import Entropic.RenewalThreshold
+import Entropic.DyadicCoin
+import Entropic.QuietRenewal
+import Entropic.SectorMemory
+-- Renewal across two geometries of H.15 and the N.13 volume mode, 2027-01-01.
+import Entropic.SlabDilation
+import Entropic.VolumeCut
+-- Simplex action, reflections and discrete free quantization.
+import Entropic.Foundations
+-- Reconstruction of labelled slices and finite transfer correlations.
+import Entropic.Clock

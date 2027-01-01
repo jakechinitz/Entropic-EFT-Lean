@@ -155,7 +155,7 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C03-04 | A | hard | Spherically reduced Einstein-Hilbert + GHY action | partial: AppFG.reduced_integrand, reduced_prefactor |
 | C03-05 | A | hard | Misner-Sharp mass conservation | proved: AppFG.misner_sharp_conserved |
 | C03-06 | A | easy | q_geo identity | proved (existing): EFT.Gravity.qgeo_from_misnerSharp |
-| C03-07 | A | hard | Birkhoff: static vacuum gives Schwarzschild | partial: BlackHole.vacuum_iff_schwarzschild |
+| C03-07 | A | hard | Birkhoff: static vacuum gives Schwarzschild | partial: BlackHole.vacuum_iff_schwarzschild and Lorentzian.Static.schwarzschild for a static areal-radius curvature ansatz. General spherical staticity is open |
 | C03-08 | A | easy | q_geo = N^2 on Schwarzschild | proved (existing): BlackHole.lapse_sq_eq_qgeo; AppFG.qgeo_inverse_metric |
 | C03-09 | A | easy | Marginal sphere location | proved (existing): BlackHole.qS_sign |
 | C03-10 | E | n | Domain postulate q_geo > 0 | premise (C): domain postulate |
@@ -194,7 +194,7 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C03-43 | A | easy | Angular rule replica trace and curvature weight | proved: AppQ.hinge_semigroup, hinge_trace, replica_traces |
 | C03-44 | C | easy | Bare Einstein coefficient from angular rule | proved (C): the angular rule is forced by flat-subdivision invariance, Extensions20261119.AngularRule.flat_subdivision_fixes_rule, Extensions20261119.AngularRule.wrong_amplitude_weight, Extensions20261119.AngularRule.hinge_linear; on the causal host the hinge traces fix κ₀ + 6Δ = 2r ln 2, Extensions20261119.HostCount.einstein_coefficient, Extensions20261119.HostCount.six_ln_two. Premises: wedge factors are scalars of the angle alone; Regge identity; channel area A_ch; per-channel corner boost of the Lorentzian quantization of GR (Chandrasekaran 2026): Extensions20261126.CornerBoost.channel_boost_eq_rule |
 | C03-45 | C | medium | Provisional G_0/G_* value | premise (C) |
-| C03-46 | C | medium | Integer bundles with area ratio 1:3 give alpha = 7 | premise (C) |
+| C03-46 | C | medium | Integer bundles with area ratio 1:3 give alpha = 7 | proved (C) in squared-area units. Premise: triangle area is proportional to its channel count. Clock.Metric.area_ratio gives the mixed Euclidean square length. Clock.Metric.formula, Clock.Metric.rank_one and Clock.Metric.time_form give the signed quadratic forms on a two-level simplex. Clock.Metric.sign_choice assumes fixed absolute mixed length and the existence of a negative direction. |
 | C03-47 | A | medium | Intertwiner space dimensions 7 and 19 | partial: AppQ.W.intertwiner_counts (weight counts 7, 19) |
 | C03-48 | C | medium | Static source check in quadratic constrained response | premise (C) |
 | C03-49 | A | medium | Mass derivative of Omega(m) | not formalized (matrix square-root derivative) (second pass, time-boxed: derivative of the matrix square root √(D² + m²) not formalized) |
@@ -518,7 +518,7 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C06-08 | A | hard | Reduced vacuum field equations | not formalized (variational calculus on curved 2D metric) (second pass, time-boxed: variational calculus on a curved 2-metric not formalized) |
 | C06-09 | A | medium | Misner-Sharp mass is conserved in vacuum | proved: AppFG.misner_sharp_conserved (pointwise tensor form); BlackHole.vacuum_iff_schwarzschild (static radial form) |
 | C06-10 | A | easy | Multiplier form gives lambda = 0 | proved: AppFG.multiplier_zero |
-| C06-11 | A | hard | Schwarzschild is the unique static spherical vacuum exterior (Birkhoff) | partial: BlackHole.vacuum_iff_schwarzschild (static reduced form); full Birkhoff deferred |
+| C06-11 | A | hard | Schwarzschild is the unique static spherical vacuum exterior (Birkhoff) | partial: BlackHole.vacuum_iff_schwarzschild, Lorentzian.Static.static_iff, Lorentzian.Static.kottler and Lorentzian.Static.schwarzschild (unique mass and constant lapse offset on a nonempty connected static exterior interval). The curvature ansatz is input. General Birkhoff and the global chart are outside this proof |
 | C06-12 | A | easy | q_geo equals N^2 on Schwarzschild exterior; zero at r_h; negative inside | proved (existing): BlackHole.qS_sign, lapse_sq_eq_qgeo; AppFG.qgeo_inverse_metric |
 | C06-13 | C | easy | Agreement with weak-field capacity deficit | proved: AppFG.weak_deficit_matches |
 | C06-14 | A | easy | Dynamical q_geo in terms of Misner-Sharp mass | proved (existing): EFT.Gravity.qgeo_from_misnerSharp |
@@ -676,7 +676,7 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C07-112 | C | medium | Face-wise lock gives regular cells; edge length | proved: AppH1.cell_edge |
 | C07-113 | A | medium | Hinge amplitude from Cauchy equations | not formalized: continuous U(1) Cauchy equation in two variables (second pass, time-boxed: continuous bimultiplicative U(1) maps (Cauchy equations) not formalized) |
 | C07-114 | A | easy | Regge coefficient and channel form | proved: AppH1.regge_coefficient |
-| C07-115 | C | hard | Regge-to-Einstein–Hilbert limit | partial: quadratic order on the regular Freudenthal–Kuhn lattice proved: ReggeGraviton.symbol_limit (∑A ε = ½∫√g R at second order, coefficient 1), ReggeGraviton.Kred_schur, ReggeGraviton.regge_strong_resolvent_normalized (per-simplex Hessian computed exactly in tools/regge_simplex_hessian.py); nonlinear and irregular triangulations not formalized |
+| C07-115 | C | hard | Regge-to-Einstein–Hilbert limit | partial. ReggeGraviton.symbol_limit, ReggeGraviton.Kred_schur and ReggeGraviton.regge_strong_resolvent_normalized give the regular quadratic limit. Foundations.Kuhn.action_hessian and Foundations.Kuhn.assembled derive its input from the simplex action. Foundations.ComplexAction.variation proves the nonlinear finite deficit variation for matching hinge areas. General nonlinear convergence remains open. |
 | C07-116 | C | hard | Two-derivative uniqueness | premise C (Lovelock); not formalized |
 | C07-117 | A | easy | Proper-time composition gives worldline action | proved: AppH1.phase_composition |
 | C07-118 | A | hard | Point-particle stress tensor | not formalized: functional derivative on Lorentzian manifolds (second pass, time-boxed: functional derivative on Lorentzian manifolds not formalized) |
@@ -755,25 +755,25 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C08-58 | B | easy | Momentum condition | proved: AppH10.momentum_condition |
 | C08-59 | C | hard | Regge length-metric TT symbol | premise C (Dittrich-Kogios symbol) |
 | C08-60 | A | easy | Pointwise resolvent limit and uniform bound | proved: AppH10.resolvent_bound, AppH10.resolvent_lower (uniform bound; pointwise limit is continuity of inversion) |
-| C08-61 | A | hard | Strong-resolvent convergence to Z_G(-Delta)P_TT | proved in Euclidean four-dimensional form for the Freudenthal–Kuhn regular branch (not the centrally subdivided lattice of the cited symbol): ReggeGraviton.regge_strong_resolvent_normalized, ReggeGraviton.KEHg_TT (TT eigenvalue −¼|k|², Frobenius-normalized) (per-simplex Hessian computed exactly in tools/regge_simplex_hessian.py); Lorentzian/3D TT and reflection positivity not formalized |
+| C08-61 | A | hard | Strong-resolvent convergence to Z_G(-Delta)P_TT | proved in Euclidean signature on the regular Freudenthal–Kuhn branch by ReggeGraviton.regge_strong_resolvent_normalized and ReggeGraviton.KEHg_TT with Foundations.Kuhn.geometric_limit. Propagation.TT_euclidean and Propagation.TT_real_time give continuum coefficients. Foundations.FiniteCell.time_asymmetry and Foundations.FiniteCell.averaged_asymmetry test finite spacing. Foundations.FiniteCell.parity_restored and Foundations.FiniteCell.averaged_ir give the leading limits. Lorentzian strong-resolvent convergence remains open. |
 | C08-62 | A | hard | Strong-resolvent convergence of the Hamiltonians | not formalized: functional calculus for s.r. convergence |
-| C08-63 | A | medium | Massless TT spectrum | partial: massless TT symbol ReggeGraviton.KEHg_TT (TT eigenspace, eigenvalue −¼|k|²); spectrum of the multiplication operator not formalized |
+| C08-63 | A | medium | Massless TT spectrum | partial. ReggeGraviton.KEHg_TT and Propagation.regge_mode give the massless TT symbol. Propagation.axial_complete, Propagation.regge_helicities, Propagation.spin_two and Propagation.circular identify the helicities. Foundations.Bose.intertwines and Foundations.Bose.rotation_time_commute implement them in the discrete free model. A full spectral limit remains open. |
 | C08-64 | A | easy | Primitive pullback with hierarchical complement | proved: AppH10.prim_resolvent_general |
 | C08-65 | A | easy | TT projector trace | proved: AppH10.tt_trace, AppH10.tt_projector, AppH10.ttMap_apply |
-| C08-66 | E | n | Graviton Fock space | E: definition |
-| C08-67 | A | medium | Euclidean TT covariance | proved (forward transform): Sweep.Ana.two_sided_transform |
-| C08-68 | A | medium | Reflection positivity of the Gaussian TT theory | proved: AppH10.reflection_positive (finite/discretized form) |
-| C08-69 | C | hard | OS reconstruction yields graviton Fock representation | premise C (OS reconstruction) |
-| C08-70 | A | hard | Convergence of Gaussian characteristic functionals | not formalized: characteristic functional convergence |
-| C08-71 | E | n | Native phase condition (H_phase) | E: not well posed |
-| C08-72 | C | easy | Decoration rescales the propagator | premise C; remainder: positive rescaling preserves zeros and residue signs (trivial) |
+| C08-66 | E | n | Graviton Fock space | constructed for distinct positive null momenta with discrete mode labels. Foundations.Bose.ccr, Foundations.Bose.creations_commute, Foundations.Bose.lower_commute and Foundations.Bose.adjoint hold on the dense core by Foundations.Bose.complete_domain. Foundations.Bose.energy_nonneg, Foundations.Bose.one_particle, Foundations.Bose.unitary_add, Foundations.Bose.unitary_onto, Foundations.Bose.strong_continuity and Foundations.Bose.derivative_on_core give free dynamics. |
+| C08-67 | A | medium | Euclidean TT covariance | proved for continuum modes by Sweep.Ana.two_sided_transform and Propagation.regge_covariance. Foundations.Bose.two_point and Foundations.geometric_vacuum match the discrete free vacuum to the inverse of the restricted quadratic coefficient in the limit. |
+| C08-68 | A | medium | Reflection positivity of the Gaussian TT theory | proved for the free sector. AppH10.reflection_positive and Propagation.reflection_positive cover finite samples. Propagation.unitary_time, Propagation.time_generator and Propagation.continuation_unique give the analytic continuation under the stated conditions. Foundations.Bose.wick_recursion, Foundations.Bose.reflection_moment, Foundations.Bose.history_positive and Foundations.marked_free_sector extend the test to free polynomials and factorized marks. |
+| C08-69 | C | hard | OS reconstruction yields graviton Fock representation | partial: proved for the constructed discrete free correlations with positive normalization. Foundations.Bose.polynomial_inner, Foundations.Bose.polynomial_null, Foundations.Bose.cyclic and Foundations.Bose.polynomial_quotient identify the quotient with the dense occupation core. Foundations.Bose.os_dense covers occupation tests. Native reconstruction and the continuum momentum measure remain open. Clock.Test.tt_moments passes an assumed three-lag bound and a vanishing higher pairing defect to all ordered free moments. The finite two-boundary observable fails Gaussianity by Clock.Slab.non_gaussian. |
+| C08-70 | A | hard | Convergence of Gaussian characteristic functionals | partial: proved for finite-dimensional Gaussian tests by Clock.Test.gaussian_limit under covariance convergence. Clock.Test.exact_test, Clock.Test.three_lags and Clock.Test.tt_limit give criteria on symmetric normalized transfers with variable state spaces. The native limiting estimates and infinite-dimensional convergence remain open. |
+| C08-71 | E | n | Native phase condition (H_phase) | E: not well posed as stated. Related results: Foundations.Clock.cell_symmetry, Foundations.Clock.no_cell_axis and Foundations.Clock.no_invariant_line delimit selection. Foundations.Slicing.classification, Foundations.Slicing.reflected_simplex and Foundations.Slicing.no_crossing give admissible one-layer clocks. Foundations.Exchange.exact_reflection, Foundations.Exchange.cone, Foundations.Exchange.difference_equation and Foundations.Exchange.sector cover the first coordinate difference. Foundations.Slicing.paired_positive and Foundations.Slicing.marked_regge prove positivity for conjugate simplex pairs with shared boundary data. Foundations.Transfer.marked_criterion and Foundations.Transfer.undecided_by_marks leave the independent native gluing dynamics open. On the Q.11b labelled branch, Clock.recovery, Clock.split_unique and Clock.global_rigidity recover the slices used to assign the channels, and determine compatible time assignments up to sign and translation with connected nonfolding overlaps. Clock.no_arrow and Clock.Grid.folded show the limitations. Clock.Grid.infer_pair and Clock.Grid.read_back concern the labelled regular lattice. Clock.Grid.unequal_metrics separates the two length assignments. Clock.Grid.no_fold and Clock.Grid.arrow replace the nonfolding condition and the free sign by one input, a uniform record direction that agrees with the clock. |
+| C08-72 | C | easy | Decoration rescales the propagator | proved for the geometry-independent nine-state trace when 8η < 49. Foundations.Transfer.trace_formula, Foundations.Transfer.same_zeros, Foundations.Transfer.residue_iff, Foundations.Transfer.positive_residue and Foundations.Transfer.traced_iff check rescaling, residues and positivity. The factorization is a premise. |
 | C08-73 | C | easy | Dilated update is an isometry | proved: AppH10.dilation_isometry |
 | C08-74 | A | easy | Refresh-first trigger independence | partial: channel identity AppH10.idReplace_kron, AppH10.idReplace_unitary; expectation equality premise C |
 | C08-75 | C | easy | Local Einstein-phase stability | proved: AppH10.einstein_phase_stability (premises: Ward identity, quasilocality) |
 | C08-76 | A | easy | Schur complement of the coupled kernel | proved: AppH10.capacity_schur |
 | C08-77 | A | easy | Small-k expansion and norm bound | proved: AppH10.schur_norm_bound, AppH10.coercive_inverse (small-k expansion is the algebra K_eff = k²(…) for B = kB₁) |
 | C08-78 | A | easy | Sufficient condition for no extra massless pole | proved: AppH10.no_extra_pole |
-| C08-79 | C | medium | Capacity invariants independent of the gluing tensor | premise C |
+| C08-79 | C | medium | Capacity invariants independent of the gluing tensor | proved for finite product weights with nonzero partition sums by Foundations.Transfer.normalization and Foundations.Transfer.host_independence. Coupled weights require a separate argument. |
 | C08-80 | E | n | Saddle existence does not imply phase dominance | E |
 | C08-81 | E | n | Non-uniqueness of G_v | E |
 | C08-82 | E | n | Area-law / PEPS theorems do not fix the host | E/C (cited theorems) |
@@ -851,11 +851,11 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C09-56 | A | medium | Variational upper bound on path gaps | proved: AppH11.path_gap_bound (variational premise from C09-55) |
 | C09-57 | A | medium | Kuhn triangulation counts | proved: AppH11.kuhn_counts |
 | C09-58 | B | hard | Angular contraction equals Einstein-Regge weight on a six-simplex complex | B: numerical |
-| C09-59 | A | hard | Schläfli Hessian at a flat simplex | not formalized: Schläfli identity (second pass, time-boxed: Schläfli identity not formalized) |
-| C09-60 | A | hard | Bloch-assembled Hessian annihilates gauge modes | not formalized: Bloch Hessian gauge modes (second pass, time-boxed: Bloch-assembled Regge Hessian not formalized) |
-| C09-61 | C | easy | Edge response to a plane-wave metric | premise C |
-| C09-62 | C | hard | Effective quadratic metric form (linearized Einstein) | premise C |
-| C09-63 | A | medium | Lorentzian kernel counting | not formalized: linearized Einstein kernel counting (second pass, time-boxed: kernel dimension of the linearized Einstein operator for general p not formalized) |
+| C09-59 | A | hard | Schläfli Hessian at a flat simplex | proved for the flat Kuhn simplex. Foundations.Kuhn.complementary, Foundations.Kuhn.area_normal, Foundations.Regge.schlafli and Foundations.Kuhn.simplex_variation give the exact geometric variation. Foundations.Kuhn.flat_shape, Foundations.Kuhn.hessian_table and Foundations.Kuhn.action_hessian identify all 100 entries of the squared-length Hessian. |
+| C09-60 | A | hard | Bloch-assembled Hessian annihilates gauge modes | proved for the full fifteen-edge regular Hessian by Foundations.Ward.ward_check, Foundations.Ward.exact_balance and Foundations.Ward.bloch_gauge at all Bloch momenta. |
+| C09-61 | A | easy | Edge response to a plane-wave metric | proved for a fixed straight edge of positive background length. Propagation.length_variation and Propagation.edge_response differentiate the length integral in both quadratures, including zero phase advance. Propagation.edge_map checks the integer contraction. |
+| C09-62 | C | hard | Effective quadratic metric form (linearized Einstein) | partial. Propagation.unit_line and Propagation.pair_line give the straight-edge maps. Propagation.line_action_limit, Propagation.regge_equation and Foundations.geometric_equation derive the regular quadratic equation under a chosen continuation. General backgrounds and native time selection remain open. |
+| C09-63 | A | medium | Lorentzian kernel counting | proved. Lorentzian.Symbol.metricGauge_apply, Lorentzian.Symbol.metric_off_shell, Lorentzian.Symbol.metric_count and Lorentzian.Symbol.physical_dimension apply to all nonzero real momenta. Propagation.regge_sector and Propagation.regge_TT connect the gauge quotient and unique TT representative to the regular limit. Propagation.retarded_transform and Propagation.poles_below give the causal prescription at fixed momentum. |
 | C09-64 | B | hard | Sheared-background errors and Newton coefficient | B |
 | C09-65 | A | medium | Staggered constraint complex identities | proved: Sweep.Stag.CG_zero, Sweep.Stag.LG_zero, Sweep.Stag.CK_half, Sweep.Stag.L_symmetric, Sweep.Stag.CK_lambda (C(2K_λ) + dGᵀ = 2(2λ − 1)ΔT) |
 | C09-66 | A | medium | TT frequencies and unit speed | proved: AppH11.lattice_symbol_zero (zeros of k̂²; unit speed limit not separately formalized) |
@@ -1057,7 +1057,7 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C11-43 | A | easy | Both cap readings sit on the c_s^2 pole | proved: AppKN.cap_readings |
 | C11-44 | A | easy | Instantaneous coupling of periodic bounded input | proved: AppKN.instantaneous_coupling |
 | C11-45 | A | easy | Einstein-Hilbert normalization conventions | proved: AppKN.eh_conventions |
-| C11-46 | A | hard | Matter conservation from the Bianchi identity | not formalized: contracted Bianchi identity (differential geometry) (second pass, time-boxed: contracted Bianchi identity needs Lorentzian differential geometry) |
+| C11-46 | A | hard | Matter conservation from the Bianchi identity | proved: Lorentzian.BianchiEvolution.bianchi, Lorentzian.FixedLambda.conserved and Lorentzian.EFT.matter_conservation on a smooth connected Lorentzian chart with Levi-Civita connection, differentiable stress, constant Λ and constant nonzero coupling |
 | C11-47 | A | medium | Trace coupling vanishes for classical radiation | proved: AppKN.maxwell_traceless |
 | C11-48 | A | easy | Lapse expansion | proved: AppKN.lapse_expansion (explicit 2φ² remainder) |
 | C11-49 | A | easy | Conformal factor expansion | proved: Sweep.Alg.conformal_expansion (remainder ≤ 4∣ψ∣³/(1 − 2∣ψ∣)) |
@@ -1149,7 +1149,7 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C12-27 | B | hard | Dwarf dispersion table and c window | B |
 | C12-28 | A | easy | CTP influence functional unitarity conditions | proved: AppKN.influence_unitarity |
 | C12-29 | A | easy | Quasistatic contact: no-slip metric response | proved: AppKN.no_slip_response (a),(b); (c) premise |
-| C12-30 | A | hard | Linear Ward identity from Bianchi; covariance of carrier maps | not formalized: linearized Bianchi (second pass, time-boxed: linearized Bianchi identity not formalized) |
+| C12-30 | A | hard | Linear Ward identity from Bianchi; covariance of carrier maps | proved (linear statement): Lorentzian.Symbol.differential_ward, Lorentzian.Symbol.fourier_response and Lorentzian.Symbol.metric_ward on flat spacetime for C³ perturbations. Nonlinear covariance of carrier maps remains a requirement |
 | C12-31 | C | hard | Kubo retarded kernel sign and noise kernel | premise C |
 | C12-32 | C | medium | Point-mass deep-regime lensing | premise C |
 | C12-33 | A | easy | Causal transport: response function and poles | proved: AppKN.causal_transport |
@@ -1209,7 +1209,7 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C12-87 | C | easy | Composite renewal map is an isometry | proved: AppKN.composite_isometry |
 | C13-01 | A | easy | Primitive face-map dimension count | proved: AppO.face_map_dims (dimension count; unitarity of the CG isomorphism not formalized) |
 | C13-02 | C | hard | Unimodular trace-free field equation | premise (C): unimodular variational restriction; trace-free form taken as input to C13-03 |
-| C13-03 | A | easy | Bianchi integration gives Lambda as integration constant | proved: AppO.unimodular_to_einstein (algebra) + AppO.integration_constant (zero gradient ⇒ constant) |
+| C13-03 | A | easy | Bianchi integration gives Lambda as integration constant | proved: AppO.unimodular_to_einstein, AppO.integration_constant and Lorentzian.EFT.unimodular (trace-free equation plus covariant conservation yields one constant on a connected chart) |
 | C13-04 | A | easy | Vacuum-shift decoupling | proved: AppO.vacuum_shift |
 | C13-05 | A | easy | Constant-mode projection of the release profile | proved: AppO.constant_mode |
 | C13-06 | A | medium | Spatial-average estimator: mean and variance | proved (finite form): AppO.average_mean_var, AppO.average_var_bound (Σ_j v_j∣C_ij∣ ≤ L ⇒ Var ≤ L/V); continuum L¹ version not formalized |
@@ -1217,7 +1217,7 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C13-08 | E | n | Zero-derivative stress of orthogonal history output | premise (E) |
 | C13-09 | C | hard | Monopole capacity stress and correction order | premise (C) |
 | C13-10 | A | hard | Constrained clock action: field equations | partial: field equations from the action not formalized (variational calculus); stress form used as input by C13-11/13 |
-| C13-11 | A | medium | Geodesic flow and exchange from the clock action | proved: AppO.clock_geodesic (symmetric Hessian + constant norm ⇒ geodesic); exchange currents AppO.currents_sum |
+| C13-11 | A | medium | Geodesic flow and exchange from the clock action | proved: AppO.clock_geodesic, AppO.currents_sum and Lorentzian.EFT.capacity_exchange (gradient exchange from the sourced equation with separately conserved ordinary matter). Action variation remains C13-10 |
 | C13-12 | A | easy | Composition-preserving drain allocation (uniqueness) | proved: PositiveLedger.common_fractional_drain_unique |
 | C13-13 | A | easy | Covariant exchange currents sum to zero | proved: AppO.currents_sum, PositiveLedger.common_drain_conserves |
 | C13-14 | A | easy | Common-clock evolution equations | proved: AppO.common_clock |
@@ -1467,7 +1467,7 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C15-65 | A | easy | Count-lift sizes and move directions; exact intertwining | partial: AppQ.lift_counts; intertwining not formalized |
 | C15-66 | A | easy | CDT asymmetry parameter from channel counts | proved: AppQ.cdt_asymmetry |
 | C15-67 | A | easy | Port parity forces odd mixed counts | proved: AppQ.port_parity, AppQ.odd_mixed |
-| C15-68 | A | easy | The n = 3 branch: alpha = 7 | proved: AppQ.alpha_seven |
+| C15-68 | A | easy | The n = 3 branch: alpha = 7 | proved: AppQ.alpha_seven. Clock.Metric.unique_normal and Clock.Metric.causal identify the normal and the two squared proper heights under the signed continuation. |
 | C15-69 | A | medium | Intertwiner dimensions 7, 7, 19 | partial: AppQ.W.intertwiner_counts (c₀ − c₁ = 7, 7, 19); the character formula for dim Inv is not formalized |
 | C15-70 | A | medium | Spin nine is the maximal fusion of three spin-three facets | partial: AppQ.W.top_fusion (weight 9 once, 10 never) |
 | C15-71 | A | easy | Three-facet fusion matrix is a coisometry | proved: AppQ.Fock.vandermonde3, F3_coisometry |
@@ -1475,8 +1475,8 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C15-73 | A | easy | Polar-normalized gluing is isometric | proved: AppQ.Fock.polar_gluing |
 | C15-74 | A | easy | Block interaction selects the code | proved: AppQ.block_selection |
 | C15-75 | A | easy | Half-turn boundary factor | proved: AppQ.half_turn |
-| C15-76 | C | medium | Factorized history weight W(T) | premise (C) |
-| C15-77 | A | easy | Symmetrized sewing kernel | proved: AppQ.sewing, sewing_psd |
+| C15-76 | C | medium | Factorized history weight W(T) | partial (C): Clock.Angular.packet_eq and Clock.Angular.weight_eq prove factorization for normalized scalar packets. Clock.Angular.from_packets reduces the two-type expression with specified incidence totals to the slab exponent. The gluing prescription and finite inventory are inputs. |
+| C15-77 | A | easy | Symmetrized sewing kernel | proved: AppQ.sewing, sewing_psd. For the restricted Q.11b staircase family with one move and its symmetry quotient, Clock.Slab.marked_det and Clock.Slab.quotient_det give the signed determinants. Clock.Slab.finite_sector, Clock.Slab.gap_bound, Clock.Slab.all_moments, Clock.Slab.marked and Clock.Slab.unitary cover reflection, transfer and quantum correlations of the scalar boundary observable. The inventory comes from tools/clock_slabs.py. |
 | C15-78 | A | easy | Encoded transfer powers | proved: AppQ.encoded_powers |
 | C15-79 | E | n | Status ledgers and schematic chains | status ledger (E) |
 | C15-80 | C | easy | Second commitment: a history has one weight, the trace of the angular transfer of its bonds, and one full turn is the bond state | proved (C): Extensions20261213.SingleWeight.full_turn_state_iff, Extensions20261213.SingleWeight.hinge_trace, Extensions20261213.SingleWeight.commitment_fixes_rule, Extensions20261213.SingleWeight.no_second_weight. Premises: the commitment; the semigroup law; a wedge factor that is a scalar of its angle alone |

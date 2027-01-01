@@ -1,0 +1,29 @@
+Focused local verification on 2027-01-01
+Lean 4.35.0, x86_64-w64-windows-gnu, eb6cafb7290e8bd5f2937522d8d804f58f02bafc
+
+All 40 modules in Entropic.Foundations including the umbrella compiled with direct Lean invocations. Pinned Mathlib and existing Propagation, Lorentzian and ReggeGraviton dependencies were reused. See propagation_2027-01-01.log for the earlier build. This change only edits the introductory comment in ReggeGraviton/Data.lean.
+
+lean -DwarningAsError=true -o <build>/Entropic/Foundations.olean Entropic/Foundations.lean
+Exit 0
+
+lean -DwarningAsError=true scripts/FoundationsAudit.lean
+Entropic.Foundations: 419 theorems; 0 with nonstandard axioms
+Foundations ledger citations: 63 names; unresolved 0
+Exit 0
+
+Kernel replay in two passes, using Lean.Kernel.Environment.replay
+lean -DwarningAsError=true scripts/FoundationsReplay.lean
+Foundations kernel replay passed for 39 modules
+Exit 0
+After adding Adapted and rebuilding the umbrella, the same replay restricted to the two changed modules with their dependencies imported reported
+Replaying Entropic.Foundations.Adapted
+Replaying Entropic.Foundations
+Foundations kernel replay passed for 2 modules
+Exit 0
+The checked-in script selects the whole Foundations subtree for a single run.
+
+python tools/scan_sources.py
+source scan passed: no sorry, admit, native_decide or axiom declarations
+Exit 0
+All 40 modules reachable from the umbrella. Ledger IDs preserved, all 63 new references registered in CiteCheck.lean.
+The whole-project build and project-wide citation audit were not run.

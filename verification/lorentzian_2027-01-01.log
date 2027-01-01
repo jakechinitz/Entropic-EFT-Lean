@@ -1,0 +1,28 @@
+Focused clean build on Windows, 2027-01-01
+Base 63bccaab8ffd0341c4aa43c4e1cd8d2bdca12138
+Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
+Direct lean -DwarningAsError=true -o per module, fresh output with cached Mathlib and dependencies.
+Scope excludes the pre-existing full-library build.
+
+Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Checking Entropic/Lorentzian/Symbol.lean
+Checking Entropic/Lorentzian/Ward.lean
+Checking Entropic/Lorentzian/Geometry.lean
+Checking Entropic/Lorentzian/Conservation.lean
+Checking Entropic/Lorentzian/Static.lean
+Checking Entropic/Lorentzian/Tidal.lean
+Checking Entropic/Lorentzian.lean
+Entropic.Lorentzian: 118 theorems; 0 with nonstandard axioms
+Lorentzian ledger citations: 15 names; unresolved 0
+source scan passed: no sorry, admit, native_decide or axiom declarations
+Lorentzian checks passed
+
+CiteCheck subset for all new citations and #print axioms on representative results
+total 15 unresolved 0
+'Entropic.Lorentzian.EFT.matter_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.Lorentzian.EFT.unimodular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.Lorentzian.EFT.capacity_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.Lorentzian.Static.schwarzschild' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.Lorentzian.Symbol.differential_ward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.Lorentzian.Symbol.physical_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.Lorentzian.TidalSample.single' depends on axioms: [propext, Classical.choice, Quot.sound]

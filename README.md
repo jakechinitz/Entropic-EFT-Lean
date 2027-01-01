@@ -28,6 +28,10 @@ bash verify.sh
 
 The Lean project stays at the repository root; `papers/`, `data/` and `docs/` hold no Lean code and are ignored by the build.
 
+## Lorentzian gravity proofs (2027-01-01)
+
+The [proof map](ledger/LORENTZIAN_20270101.md) covers the gravity and conservation claims, the scope of the static reduction, and the focused axiom audit. [Emad Mostaque’s geometric proofs](third_party/emad-physics/LICENSE) are integrated under the MIT license. The table below records the earlier release.
+
 ## Status (2026-12-13)
 
 | Item | Value |
@@ -95,6 +99,13 @@ with the cited data; E (interpretive) is not formalized.
 | `Entropic/Extensions20261126/` | the Q.11 angular rule as the per-channel corner boost weight of quantized GR; replica saturation of each area level and its unit contribution to the corner trace (Q.11) |
 | `Entropic/Extensions20261213/` | one weight per history (second commitment), finite angular sewing, vertex and slice factors, count form of the host normalization (1.1, H.10, Q.11, Q.11b, J.12); the count of the galactic response in native units and the export test; algebra of the research notes of 12 and 13 December ([map](ledger/SINGLE_WEIGHT_SEWING_EXPORT_20261213.md)) |
 | `Entropic/Extensions20261214/` | CP⁸ product mean field (S.9), the full diamond scalar determinant (S.7), direction records and the diamond spinor response (I.9, S.7), ring curvature, separation and the fourteen-slot match (I.7a) ([map](ledger/NATIVE_RESPONSE_RING_20261214.md)) |
+| `Entropic/Extensions20270101/` | predictability of a layered finite web: no Cauchy horizon, one law on histories, no pile-up of steps; what the largest scale remembers of the smallest; bounds on a collapse with a shortest length (research note) ([map](ledger/FINITE_WEB_PREDICTABILITY_20270101.md)) |
+| `Entropic/Lorentzian/` | Bianchi identity and matter conservation on a Lorentzian chart (C11-46), two graviton polarizations (C09-63), linear Ward identity (C12-30), capacity exchange and the constant Λ (O.3, C13-03, C13-11), static vacuum reduction (C03-07, C06-11), tidal reconstruction ([map](ledger/LORENTZIAN_20270101.md)) |
+| `Entropic/Propagation/` | given the Regge weight on a regular lattice and a chosen time continuation: linearized Einstein equation, two helicities ±2, massless dispersion, positive norm, retarded response (C09-61, C09-62 partial) ([map](ledger/REGGE_PROPAGATION.md)) |
+| `Entropic/Foundations/` | the 100 simplex derivatives from the Regge action, exact lattice gauge invariance, difference clocks and reflection positivity for paired regions, a free graviton Fock space (C09-59, C09-60) ([map](ledger/GRAVITON_FOUNDATIONS.md)) |
+| `Entropic/RecordLaw.lean`, `WebHistory.lean`, `SeedLimits.lean`, `ScaleMemory.lean` | one law on infinite record histories, limits of a finite random seed, when a bit survives across scales (research notes) ([map](ledger/RECORDS_AND_EXPANDING_WAVE_20270101.md)) |
+| `Entropic/ExpandingWave.lean`, `AngleTransfer.lean`, `WaveWords.lean`, `TipPrecision.lean`, `TipReadout.lean` | solvable expanding wave with noise at the tip (research note) |
+| `Entropic/RenewalThreshold.lean` and related, `Entropic/SlabDilation.lean` and related, `Entropic/Lindemann/` | how much exact randomness a closure record supplies; what renewal does to coherence between the two geometries of H.15 (research notes) ([map](ledger/RENEWAL_AND_GEOMETRY_20270101.md)) |
 | `Entropic/RetainedRelaxation.lean` | retained angular-marginal update of O.3 |
 | `Entropic/Pass2` | second pass on the open claims: ladder Schur lemma and commutants (frame lock up to phase, block phases, V₀⊕V₁⊕V₂ commutant, spin-3/2 pair commutant via an integer coupled basis, H_mark → Q intertwiner and its uniqueness, SU(3) invariant form, real forms); first variation on ℝⁿ (integration by parts, fundamental lemma, Euler–Lagrange theorem) and the field equations of the two-potential, Newton, scalar and carrier actions; weak maximum principle and vanishing of decaying harmonic functions; curvature of conformally flat 3-metrics and the static weak-field expansion; tensor-product Lie generation (𝔰𝔩(mn)), 𝔰𝔩(16) from the spin-3/2 bilinears, 𝔰𝔩(64) and the 𝔰𝔩(81) bridge closure (complex forms) |
 | `Entropic/EFT/` | v0.8 library, ported to Lean 4.35.0 (namespace `Entropic.EFT`) |
