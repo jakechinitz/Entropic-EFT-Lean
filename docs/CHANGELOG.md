@@ -2,6 +2,19 @@
 
 Dated notes for the Lean library, newest first. They were the opening sections of the README until 2026-11-08.
 
+## Predictability of a layered finite web (2027-01-01; research note and Lean)
+
+New folder `Entropic/Extensions20270101/` with two modules (map: `ledger/FINITE_WEB_PREDICTABILITY_20270101.md`).
+`Predictability`: in a layered web every causal past reaches the first layer, so there is no Cauchy horizon; a
+normalized rule gives exactly one law on complete histories; steps at least τ apart cannot pile up; and the echo,
+setting and memory bounds for a collapse with a shortest length. `AfterCollapse`: completeness of quantum record
+weights, and the three cases for what the largest scale remembers of the smallest.
+
+The collapse bounds take their constants from OpenAI's preprint of 30 December 2026, which is neither formalized nor
+checked. Verified by compiling both modules, the source scan and an axiom audit of the two modules (standard axioms
+only). Not formalized: which case of `AfterCollapse` applies to gravity, and the large-scale limit of the layering.
+No paper or ledger row changed. New research folder `research/Finite web predictability 2027-01-01`.
+
 ## Native response, direction records and ring matching (2026-12-14)
 
 New folder `Entropic/Extensions20261214/` with four modules (map: `ledger/NATIVE_RESPONSE_RING_20261214.md`).

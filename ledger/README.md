@@ -24,6 +24,7 @@ inputs the Lean takes as given.
 | 2026-11-26 | [`CORNER_BOOST_FINITE_CAPACITY_20261126.md`](CORNER_BOOST_FINITE_CAPACITY_20261126.md) | `Extensions20261126/` | corner boost and the finite-capacity premise |
 | 2026-12-13 | [`SINGLE_WEIGHT_SEWING_EXPORT_20261213.md`](SINGLE_WEIGHT_SEWING_EXPORT_20261213.md) | `Extensions20261213/` | one weight per history, angular sewing, export test |
 | 2026-12-14 | [`NATIVE_RESPONSE_RING_20261214.md`](NATIVE_RESPONSE_RING_20261214.md) | `Extensions20261214/` | CP⁸ mean field, diamond photon speed, direction records, ring matching (S.7, S.9, I.7a, I.9) |
+| 2027-01-01 | [`FINITE_WEB_PREDICTABILITY_20270101.md`](FINITE_WEB_PREDICTABILITY_20270101.md) | `Extensions20270101/` | predictability of a layered finite web, what survives a collapse (research note) |
 
 ## Archive
 
