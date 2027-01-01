@@ -16,5 +16,6 @@ is unchanged, so no row of [`LEDGER.md`](LEDGER.md) is added or edited.
 Inputs that the Lean takes as given: the layering and the neighbour one layer down, the shortest time τ, the normalized
 rule, the finite set of states in A4, and the update count, wavelength bound and minimum update length taken from OpenAI's preprint in B2.
 
-Not formalized: the preprint, the extension of the quantum record weights to infinite histories, the large-scale limit
-of the layering, and which outcome applies after a collapse. The cases of A4 are not exhaustive.
+The extension of quantum record weights to infinite histories is in `RecordLaw`.
+
+Not formalized: the preprint, the large-scale limit of the layering, and which outcome applies after a collapse. The cases of A4 are not exhaustive.

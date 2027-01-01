@@ -18,6 +18,14 @@ the tidal readings are adapted from Emad Mostaque's `physics` repository under i
 (`third_party/emad-physics/LICENSE`). Verified by compiling the six modules with warnings as errors, the axiom audit
 (118 theorems, standard axioms only) and the citation check of the 15 new names. Developed by GPT, checked by Claude.
 
+## Record laws, finite seeds and an expanding wave (2027-01-01; research note and Lean)
+
+Nine modules (map: `ledger/RECORDS_AND_EXPANDING_WAVE_20270101.md`). Complete quantum instruments give exactly one law on
+infinite record histories. A random seed with M values and a fixed readout stays at distance at least 1 − M/2^k from k
+fair bits, so endless fair randomness needs new input. A solvable wave in an expanding region settles, remembers,
+forgets or oscillates according to the reflection law imposed on it, which is not derived from the theory. Developed by
+GPT, checked by Claude. No paper or ledger row changed.
+
 ## Predictability of a layered finite web (2027-01-01; research note and Lean)
 
 New folder `Entropic/Extensions20270101/` with two modules (map: `ledger/FINITE_WEB_PREDICTABILITY_20270101.md`).

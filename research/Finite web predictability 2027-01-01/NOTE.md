@@ -21,7 +21,8 @@ the next layer given the history so far.
   time, so the statement applies to them after they are cut open at one layer.
 - **A2. One law on histories.** A starting law and the normalized rule fix exactly one probability law on complete
   histories (`unique_history_law`). For recorded quantum steps, the weights of the possible next records add up to
-  the weight of the record so far and are never negative (`next_record_complete`, `record_weight_nonneg`).
+  the weight of the record so far and are never negative (`next_record_complete`, `record_weight_nonneg`),
+  and they extend to one law on infinite record histories (`RecordLaw.born_records`).
 - **A3. No pile-up.** At most (T − t₀)/τ steps occur by time T (`layer_count_bound`). Echoes that shrink by a fixed
   factor all fit before a finite time (`shrinking_echoes_accumulate`), and this is how the classical law is exhausted.
 

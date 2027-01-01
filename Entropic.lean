@@ -198,3 +198,13 @@ import Entropic.Extensions20270101.Predictability
 import Entropic.Extensions20270101.AfterCollapse
 -- Lorentzian geometry, gravitational symbol and Ward identity.
 import Entropic.Lorentzian
+-- record laws, finite seeds and the expanding wave, 2027-01-01.
+import Entropic.WebHistory
+import Entropic.RecordLaw
+import Entropic.ScaleMemory
+import Entropic.AngleTransfer
+import Entropic.WaveWords
+import Entropic.SeedLimits
+import Entropic.ExpandingWave
+import Entropic.TipReadout
+import Entropic.TipPrecision
