@@ -1,8 +1,7 @@
 import Entropic
-open Lean in
-#eval show CoreM Unit from do
-  let env ← getEnv
-  let items : List (String × List String) := [
+
+-- Compile the table in halves to stay below the code generator recursion limit.
+private def citeEntriesA : List (String × List String) := [
     ("Clock.Angular.from_packets", ["Entropic.Clock.Angular.from_packets"]),
     ("Clock.Angular.packet_eq", ["Entropic.Clock.Angular.packet_eq"]),
     ("Clock.Angular.weight_eq", ["Entropic.Clock.Angular.weight_eq"]),
@@ -659,7 +658,9 @@ open Lean in
     ("AppH10.tt_trace", ["AppH10.tt_trace", "Entropic.AppH10.tt_trace"]),
     ("AppH10.whiten", ["AppH10.whiten", "Entropic.AppH10.whiten"]),
     ("AppH10.whiten_inv", ["AppH10.whiten_inv", "Entropic.AppH10.whiten_inv"]),
-    ("AppH10.whiten_posDef", ["AppH10.whiten_posDef", "Entropic.AppH10.whiten_posDef"]),
+    ("AppH10.whiten_posDef", ["AppH10.whiten_posDef", "Entropic.AppH10.whiten_posDef"])]
+
+private def citeEntriesB : List (String × List String) := [
     ("AppH11.bridge_not_additive", ["AppH11.bridge_not_additive", "Entropic.AppH11.bridge_not_additive"]),
     ("AppH11.bridge_spectrum_arith", ["AppH11.bridge_spectrum_arith", "Entropic.AppH11.bridge_spectrum_arith"]),
     ("AppH11.canonical_map", ["AppH11.canonical_map", "Entropic.AppH11.canonical_map"]),
@@ -1357,6 +1358,11 @@ open Lean in
     ("Var.scalar_EL", ["Var.scalar_EL", "Entropic.Var.scalar_EL"]),
     ("Var.two_potential_Φ", ["Var.two_potential_Φ", "Entropic.Var.two_potential_Φ"]),
     ("Var.weak_max", ["Var.weak_max", "Entropic.Var.weak_max"])]
+
+open Lean in
+#eval show CoreM Unit from do
+  let env ← getEnv
+  let items := citeEntriesA ++ citeEntriesB
   let mut bad := 0
   for (tok, cs) in items do
     let found := cs.filter (fun c => env.contains c.toName)
