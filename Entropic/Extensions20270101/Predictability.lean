@@ -13,9 +13,9 @@ histories (`unique_history_law`). Steps at least `τ` apart cannot pile up befor
 (`finitely_many_layers`).
 
 The last section bounds a collapse that shrinks by a fixed factor per echo when lengths below `L`
-do not exist. The exponent `1/10`, the bound `h ≤ 2^(-100)` and the six e-folds per update are read
-from OpenAI, *Vacuum gravitational collapse I* (30 December 2026), Vb1.2, Vb2.1 and Vb2.2. They
-enter only as hypotheses. That preprint is not formalized or checked here.
+do not exist. The count `2^(h^(-1/10))` of updates per setting and the bound `h ≤ 2^(-100)` are read
+from OpenAI, *Vacuum gravitational collapse I* (30 December 2026), Vb1.2 and Vb2.2. They enter only
+as hypotheses. That preprint is not formalized or checked here.
 
 Inputs: the layering, the shortest time and the normalized rule. Their large-scale Lorentz
 invariance is not addressed.
@@ -248,29 +248,37 @@ theorem echo_budget {R L P : ℝ} (hR : 0 < R) (hL : 0 < L) (hP : 0 < P) {n : �
   rw [Real.log_div hR.ne' hL.ne']
   linarith
 
-/-- With `h ≤ 2^(-100)`, one setting of `2 h^(-1/10)` updates of at least six e-folds needs at
-least 12,288 e-folds. -/
-theorem setting_cost {h d : ℝ} (h0 : 0 < h) (h1 : h ≤ (2 : ℝ) ^ (-100 : ℝ)) (hd : 6 ≤ d) :
-    12288 ≤ 2 * h ^ (-(1 / 10) : ℝ) * d := by
+/-- With `h ≤ 2^(-100)`, one setting is held for `2^(h^(-1/10)) ≥ 2^1024` updates. -/
+theorem setting_cost {h : ℝ} (h0 : 0 < h) (h1 : h ≤ (2 : ℝ) ^ (-100 : ℝ)) :
+    (2 : ℝ) ^ 1024 ≤ (2 : ℝ) ^ (h ^ (-(1 / 10) : ℝ)) := by
   have e : ((2 : ℝ) ^ (-100 : ℝ)) ^ (-(1 / 10) : ℝ) = 1024 := by
     rw [← Real.rpow_mul (by norm_num)]
     norm_num
-  have h2 : (1024 : ℝ) ≤ h ^ (-(1 / 10) : ℝ) := by
+  have h2 : ((1024 : ℕ) : ℝ) ≤ h ^ (-(1 / 10) : ℝ) := by
+    push_cast
     rw [← e]
     exact Real.rpow_le_rpow_of_nonpos h0 h1 (by norm_num)
-  nlinarith
+  rw [← Real.rpow_natCast]
+  exact Real.rpow_le_rpow_of_exponent_le (by norm_num) h2
 
-/-- No region up to `10^61` times the shortest length can supply that. -/
+/-- If each update takes at least one e-fold, no region up to `10^61` times the shortest length
+can complete a setting. -/
 theorem setting_never_completed {R L h d : ℝ} (hR : 0 < R) (hL : 0 < L) (hRL : R / L ≤ 10 ^ 61)
-    (h0 : 0 < h) (h1 : h ≤ (2 : ℝ) ^ (-100 : ℝ)) (hd : 6 ≤ d) :
-    Real.log (R / L) < 2 * h ^ (-(1 / 10) : ℝ) * d := by
+    (h0 : 0 < h) (h1 : h ≤ (2 : ℝ) ^ (-100 : ℝ)) (hd : 1 ≤ d) :
+    Real.log (R / L) < (2 : ℝ) ^ (h ^ (-(1 / 10) : ℝ)) * d := by
   have hl : Real.log (R / L) ≤ 61 * Real.log 10 := by
     calc Real.log (R / L) ≤ Real.log (10 ^ 61) := Real.log_le_log (div_pos hR hL) hRL
       _ = 61 * Real.log 10 := by rw [Real.log_pow]; norm_num
   have h10 : Real.log 10 ≤ 9 := by
     have := Real.log_le_sub_one_of_pos (show (0 : ℝ) < 10 by norm_num)
     linarith
-  linarith [setting_cost h0 h1 hd]
+  have big : (1024 : ℝ) ≤ (2 : ℝ) ^ 1024 :=
+    calc (1024 : ℝ) = 2 ^ 10 := by norm_num
+      _ ≤ 2 ^ 1024 := pow_le_pow_right₀ (by norm_num) (by norm_num)
+  have hM := big.trans (setting_cost h0 h1)
+  generalize (2 : ℝ) ^ (h ^ (-(1 / 10) : ℝ)) = M at hM ⊢
+  have hd' : M * 1 ≤ M * d := mul_le_mul_of_nonneg_left hd (by linarith)
+  linarith
 
 /-- While waves of length `h R` are still at least one cell `L` long, a memory of `h^(-s)` bits
 with `s ≤ 2` is within the area count `(R/L)^2`. Resolution is lost before memory. -/

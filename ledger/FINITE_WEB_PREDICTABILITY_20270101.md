@@ -14,7 +14,7 @@ is unchanged, so no row of [`LEDGER.md`](LEDGER.md) is added or edited.
 | B1 to B3 | `Predictability` | `echo_budget`; `setting_cost`, `setting_never_completed`; `memory_fits_while_resolved` |
 
 Inputs that the Lean takes as given: the layering and the neighbour one layer down, the shortest time τ, the normalized
-rule, the finite set of states in A4, and the exponent, wavelength bound and update length of OpenAI's preprint in B2.
+rule, the finite set of states in A4, and the update count, wavelength bound and minimum update length taken from OpenAI's preprint in B2.
 
 Not formalized: the preprint, the extension of the quantum record weights to infinite histories, the large-scale limit
-of the layering, and which case of A4 applies after a collapse.
+of the layering, and which outcome applies after a collapse. The cases of A4 are not exhaustive.

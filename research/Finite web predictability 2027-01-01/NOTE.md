@@ -17,7 +17,8 @@ the next layer given the history so far.
   back from layer n reaches layer 0 in exactly n steps. Layer 0 therefore determines the domain of the whole web
   (`first_layer_cauchy`), and any later layer does so for everything after it (`later_layer_cauchy`). Layered
   triangulations meet the premise: each cell of a layer is the base of a piece whose tip lies one layer down. In two
-  measured 32,000-piece webs, none of 5,119 and 5,133 points lacked a link back or forward.
+  measured 32,000-piece webs, none of 5,119 and 5,133 points lacked a link back or forward. Those webs are periodic in
+  time, so the statement applies to them after they are cut open at one layer.
 - **A2. One law on histories.** A starting law and the normalized rule fix exactly one probability law on complete
   histories (`unique_history_law`). For recorded quantum steps, the weights of the possible next records add up to
   the weight of the record so far and are never negative (`next_record_complete`, `record_weight_nonneg`).
@@ -33,7 +34,8 @@ invisible at large scale, and the region of F.4 where the lapse reaches zero lie
   error after n scales is at most 2(1 − ε)^⌊n/m⌋ (`forgets`). If all states lead to one state, that future is certain
   (`settles`). If some class of states is never entered or left, its chance at every scale is the chance the cells
   gave it (`remembers`). One bit is forgotten when its flip chances have a divergent sum (`bit_forgotten`) and partly
-  kept when the sum is finite (`bit_kept`).
+  kept when the sum is finite (`bit_kept`). These cases are not exhaustive. A periodic rule can oscillate, and a rule
+  that changes with scale can forget the cell law and still have no limit.
 
 **Open:** which case describes the region after a collapse. The question has the form of spontaneous stochasticity in
 turbulence after blow-up ([Mailybaev and Moriconi](https://arxiv.org/abs/2602.24221)).
@@ -42,12 +44,13 @@ turbulence after blow-up ([Mailybaev and Moriconi](https://arxiv.org/abs/2602.24
 
 - **B1.** A region of size R shrinking by e^P per echo has at most ln(R/L)/P echoes above the shortest length L
   (`echo_budget`): 88 e-folds from 3 km, 140 from the observable universe.
-- **B2.** The preprint's stabilizing waves start at wavelength h ≤ 2^(−100) of the region. One setting is held for
-  2h^(−1/10) ≥ 2,048 updates of at least six e-folds, so it needs at least 12,288 (`setting_cost`). No region up to
+- **B2.** The preprint's stabilizing waves start at wavelength comparable to h ≤ 2^(−100) of the region. One setting is
+  held for 2^(h^(−1/10)) ≥ 2^1024 updates (`setting_cost`), and an update takes more than one e-fold. No region up to
   10^61 L supplies them (`setting_never_completed`).
 - **B3.** While the waves are longer than L, a memory of h^(−s) bits with s ≤ 2 stays within (R/L)²
-  (`memory_fits_while_resolved`). Resolution is lost before memory, at R = L/h, about 2 × 10⁻⁵ m for h = 2^(−100) and
-  the Planck length.
+  (`memory_fits_while_resolved`). Resolution is lost before memory, at R = L/h. For illustration this is 2 × 10⁻⁵ m when
+  the wavelength is exactly hR, h = 2^(−100) and L is the Planck length. The preprint fixes the wavelength only up to a
+  constant factor.
 
 B2 and B3 concern this construction only. B1 is general. Large finite curvature can still be seen from outside, and
 what the region does next is open.
@@ -57,4 +60,5 @@ what the region does next is open.
 gives the echo budget, the shortfall in cycles and a bound of the memory by the area. B1 and most of B2 are his in
 substance.
 
-**Read from the preprint, not proved here:** the values in B2 (Vb1.2, Vb2.1, Vb2.2 and Section 5.1).
+**Read from the preprint, not proved here:** the values in B2 (Vb1.2, Vb2.1, Vb2.2 and Section 5.1). An earlier version of
+this note misread the number of updates as 2h^(−1/10); GPT found the error against the LaTeX source.

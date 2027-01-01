@@ -8,11 +8,11 @@ New folder `Entropic/Extensions20270101/` with two modules (map: `ledger/FINITE_
 `Predictability`: in a layered web every causal past reaches the first layer, so there is no Cauchy horizon; a
 normalized rule gives exactly one law on complete histories; steps at least τ apart cannot pile up; and the echo,
 setting and memory bounds for a collapse with a shortest length. `AfterCollapse`: completeness of quantum record
-weights, and the three cases for what the largest scale remembers of the smallest.
+weights, and conditions for three outcomes (not exhaustive) at the largest scale.
 
 The collapse bounds take their constants from OpenAI's preprint of 30 December 2026, which is neither formalized nor
 checked. Verified by compiling both modules, the source scan and an axiom audit of the two modules (standard axioms
-only). Not formalized: which case of `AfterCollapse` applies to gravity, and the large-scale limit of the layering.
+only). Not formalized: which outcome applies to gravity, and the large-scale limit of the layering.
 No paper or ledger row changed. New research folder `research/Finite web predictability 2027-01-01`.
 
 ## Native response, direction records and ring matching (2026-12-14)

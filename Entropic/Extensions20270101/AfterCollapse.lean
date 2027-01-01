@@ -10,8 +10,9 @@ import Mathlib.Tactic
 the possible next records always add up to the weight of the record so far, and are never negative.
 
 The second part follows a probability law outward from the cell scale by one rule per scale, on a
-finite set of states. It proves the three cases of the research note: the rule forgets the cell law
-(`forgets`), settles on one future (`settles`), or keeps a part of it (`remembers`). For one bit the
+finite set of states. It proves sufficient conditions for three outcomes: the rule forgets the cell
+law (`forgets`), settles on one future (`settles`), or keeps a part of it (`remembers`). They are not
+exhaustive: a periodic rule, or one that changes with scale, can oscillate without a limit. For one bit the
 deciding quantity is the sum of its flip chances (`bit_forgotten`, `bit_kept`).
 
 Which case holds for gravity is open. The analogy is spontaneous stochasticity after blow-up in
