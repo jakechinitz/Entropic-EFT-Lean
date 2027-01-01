@@ -218,3 +218,5 @@ import Entropic.SectorMemory
 -- Renewal across two geometries of H.15 and the N.13 volume mode, 2027-01-01.
 import Entropic.SlabDilation
 import Entropic.VolumeCut
+-- Simplex action, reflections and discrete free quantization.
+import Entropic.Foundations

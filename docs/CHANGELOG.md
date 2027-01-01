@@ -2,6 +2,19 @@
 
 Dated notes for the Lean library, newest first. They were the opening sections of the README until 2026-11-08.
 
+## Graviton foundations on the regular lattice (2027-01-01)
+
+`Entropic/Foundations/` (map: `ledger/GRAVITON_FOUNDATIONS.md`). Two hard mathematical gaps are closed. C09-59: all 100
+second derivatives of the flat simplex follow from the Regge action, so the integer table behind the graviton result is no
+longer an outside input. C09-60: the lattice Hessian is exactly gauge invariant at every momentum. Also proved: the first
+variation of the nonlinear finite Regge action, a classification of one-layer lattice clocks, reflection positivity for
+paired finite regions, and a free graviton Fock space for discrete modes. C07-115, C08-61, C08-63, C08-66 to C08-69, C08-71,
+C08-72, C08-79 and C09-62 are updated.
+
+The Regge action, the regular lattice, the time direction and the free quantization remain inputs. Nonlinear convergence
+and positivity of the full transfer are open. Developed by GPT, checked by Claude, who also recomputed the table
+numerically from the action. No manuscript text changed.
+
 ## Regge lattice gravitons, exact renewal and geometry coupling (2027-01-01)
 
 `Entropic/Propagation/` (map: `ledger/REGGE_PROPAGATION.md`): given the Regge weight on the regular lattice and a chosen

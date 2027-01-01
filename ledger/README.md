@@ -27,6 +27,7 @@ inputs the Lean takes as given.
 | 2027-01-01 | [`FINITE_WEB_PREDICTABILITY_20270101.md`](FINITE_WEB_PREDICTABILITY_20270101.md) | `Extensions20270101/` | predictability of a layered finite web, what survives a collapse (research note) |
 | 2027-01-01 | [`LORENTZIAN_20270101.md`](LORENTZIAN_20270101.md) | `Lorentzian/` | Gravity, matter conservation, Ward identity, polarizations and tidal reconstruction |
 | 2027-01-01 | [`REGGE_PROPAGATION.md`](REGGE_PROPAGATION.md) | `Propagation/` | regular Regge lattice to the free Lorentzian graviton sector |
+| 2027-01-01 | [`GRAVITON_FOUNDATIONS.md`](GRAVITON_FOUNDATIONS.md) | `Foundations/` | simplex action, gauge invariance, lattice reflections, free quantization |
 | 2027-01-01 | [`RENEWAL_AND_GEOMETRY_20270101.md`](RENEWAL_AND_GEOMETRY_20270101.md) | `RenewalThreshold`, `SlabDilation` and others | exact renewal randomness, coherence between geometries (research notes) |
 | 2027-01-01 | [`RECORDS_AND_EXPANDING_WAVE_20270101.md`](RECORDS_AND_EXPANDING_WAVE_20270101.md) | `RecordLaw`, `SeedLimits`, `ExpandingWave` and six others | record laws, finite seeds, a solvable expanding wave (research notes) |
 

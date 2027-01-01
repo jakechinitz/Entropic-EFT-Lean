@@ -6,7 +6,7 @@ standard weak-field limit is known since Roček and Williams (1981, 1984). These
 branch used in the manuscript. They do not derive the Regge weight from the capacity cells, and the sampled webs are not
 regular lattices.
 
-The calculation uses the regular Freudenthal–Kuhn branch, with 24 flat path simplices per hypercube. It starts with the integer simplex Hessian in `ReggeGraviton.Data`, whose geometric evaluation is external to Lean. Frequencies and momenta use units with wave speed one.
+The calculation uses the regular Freudenthal–Kuhn branch, with 24 flat path simplices per hypercube. It starts with the integer simplex Hessian in `ReggeGraviton.Data`, whose independent derivation is now in [Graviton foundations](GRAVITON_FOUNDATIONS.md). Frequencies and momenta use units with wave speed one.
 
 ## What the proofs do
 
