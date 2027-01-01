@@ -1,5 +1,11 @@
 # From the regular Regge kernel to free Lorentzian modes
 
+**What is assumed.** The Regge weight on a regular lattice, which is a discrete form of Einstein gravity, with a chosen
+time direction and continuation. Given these, the continuum modes follow. That flat-lattice Regge calculus has the
+standard weak-field limit is known since Roček and Williams (1981, 1984). These proofs formalize that step for the
+branch used in the manuscript. They do not derive the Regge weight from the capacity cells, and the sampled webs are not
+regular lattices.
+
 The calculation uses the regular Freudenthal–Kuhn branch, with 24 flat path simplices per hypercube. It starts with the integer simplex Hessian in `ReggeGraviton.Data`, whose geometric evaluation is external to Lean. Frequencies and momenta use units with wave speed one.
 
 ## What the proofs do

@@ -2,6 +2,20 @@
 
 Dated notes for the Lean library, newest first. They were the opening sections of the README until 2026-11-08.
 
+## Regge lattice gravitons, exact renewal and geometry coupling (2027-01-01)
+
+`Entropic/Propagation/` (map: `ledger/REGGE_PROPAGATION.md`): given the Regge weight on the regular lattice and a chosen
+time direction and continuation, the continuum modes obey the linearized Einstein equation, with two helicities ±2,
+massless dispersion, positive norm and a retarded response. C09-61 is proved, C09-62 is partial, and C08-61, C08-63,
+C08-67, C08-68 and C09-63 are updated. The Regge weight itself, the tabulated simplex Hessian and the time direction are
+inputs.
+
+Two research notes with Lean (map: `ledger/RENEWAL_AND_GEOMETRY_20270101.md`). `Exact renewal`: the closure record supplies
+exactly fair outcomes in numbers dividing 48^n, and the Gibbs entropy is the best rate when skipping is allowed.
+`Geometry coupling`: for the two geometries of H.15, renewing only the active registers removes almost all coherence in
+one interval, while three spectator registers can keep it. The theory does not yet select between these. Developed by
+GPT, checked by Claude. No manuscript text changed.
+
 ## Lorentzian gravity proofs (2027-01-01)
 
 New folder `Entropic/Lorentzian/` with six modules (map: `ledger/LORENTZIAN_20270101.md`). Three statements that were

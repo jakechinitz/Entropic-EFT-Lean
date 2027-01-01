@@ -1,0 +1,11 @@
+'Entropic.ScalarRecord.reweight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.ScalarRecord.total_blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.ScalarRecord.tag_blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.DyadicCoin.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.DyadicCoin.skip_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.DyadicCoin.fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.DyadicCoin.flat_injective' does not depend on any axioms
+'Entropic.DyadicCoin.const_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.DyadicCoin.skip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.DyadicCoin.vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Entropic.DyadicCoin.mandatory' depends on axioms: [propext, Classical.choice, Quot.sound]

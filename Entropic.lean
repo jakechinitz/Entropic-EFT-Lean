@@ -210,3 +210,11 @@ import Entropic.TipReadout
 import Entropic.TipPrecision
 -- Regular lattice to the free Lorentzian sector.
 import Entropic.Propagation
+-- Exact renewal records and scalar readouts, 2027-01-01.
+import Entropic.RenewalThreshold
+import Entropic.DyadicCoin
+import Entropic.QuietRenewal
+import Entropic.SectorMemory
+-- Renewal across two geometries of H.15 and the N.13 volume mode, 2027-01-01.
+import Entropic.SlabDilation
+import Entropic.VolumeCut
