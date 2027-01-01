@@ -2,6 +2,22 @@
 
 Dated notes for the Lean library, newest first. They were the opening sections of the README until 2026-11-08.
 
+## Lorentzian gravity proofs (2027-01-01)
+
+New folder `Entropic/Lorentzian/` with six modules (map: `ledger/LORENTZIAN_20270101.md`). Three statements that were
+not formalized are now proved: matter conservation from the contracted Bianchi identity (C11-46), the kernel count with
+two physical polarizations on the light cone (C09-63), and the linear Ward identity on flat spacetime (C12-30, linear
+part). C13-03 and C13-11 are strengthened: a trace-free equation with conservation gives one constant Λ, and separately
+conserved ordinary matter fixes the exchange between capacity and vacuum. C03-07 and C06-11 gain uniqueness of the
+static vacuum solution for a given curvature form, and general Birkhoff stays open. Also included: reconstruction of
+curvature from tidal readings.
+
+These results take the Lorentzian Einstein equation or its linearized operator as given. Its emergence from the
+microscopic network, its quantization and a universal coupling to matter are open. Geometry, the static reduction and
+the tidal readings are adapted from Emad Mostaque's `physics` repository under its MIT license
+(`third_party/emad-physics/LICENSE`). Verified by compiling the six modules with warnings as errors, the axiom audit
+(118 theorems, standard axioms only) and the citation check of the 15 new names. Developed by GPT, checked by Claude.
+
 ## Predictability of a layered finite web (2027-01-01; research note and Lean)
 
 New folder `Entropic/Extensions20270101/` with two modules (map: `ledger/FINITE_WEB_PREDICTABILITY_20270101.md`).

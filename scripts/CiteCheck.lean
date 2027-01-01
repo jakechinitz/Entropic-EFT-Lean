@@ -3,6 +3,21 @@ open Lean in
 #eval show CoreM Unit from do
   let env ← getEnv
   let items : List (String × List String) := [
+    ("Lorentzian.BianchiEvolution.bianchi", ["Entropic.Lorentzian.BianchiEvolution.bianchi"]),
+    ("Lorentzian.EFT.capacity_exchange", ["Entropic.Lorentzian.EFT.capacity_exchange"]),
+    ("Lorentzian.EFT.matter_conservation", ["Entropic.Lorentzian.EFT.matter_conservation"]),
+    ("Lorentzian.EFT.unimodular", ["Entropic.Lorentzian.EFT.unimodular"]),
+    ("Lorentzian.FixedLambda.conserved", ["Entropic.Lorentzian.FixedLambda.conserved"]),
+    ("Lorentzian.Static.kottler", ["Entropic.Lorentzian.Static.kottler"]),
+    ("Lorentzian.Static.schwarzschild", ["Entropic.Lorentzian.Static.schwarzschild"]),
+    ("Lorentzian.Static.static_iff", ["Entropic.Lorentzian.Static.static_iff"]),
+    ("Lorentzian.Symbol.differential_ward", ["Entropic.Lorentzian.Symbol.differential_ward"]),
+    ("Lorentzian.Symbol.fourier_response", ["Entropic.Lorentzian.Symbol.fourier_response"]),
+    ("Lorentzian.Symbol.metricGauge_apply", ["Entropic.Lorentzian.Symbol.metricGauge_apply"]),
+    ("Lorentzian.Symbol.metric_count", ["Entropic.Lorentzian.Symbol.metric_count"]),
+    ("Lorentzian.Symbol.metric_off_shell", ["Entropic.Lorentzian.Symbol.metric_off_shell"]),
+    ("Lorentzian.Symbol.metric_ward", ["Entropic.Lorentzian.Symbol.metric_ward"]),
+    ("Lorentzian.Symbol.physical_dimension", ["Entropic.Lorentzian.Symbol.physical_dimension"]),
     ("Extensions20261119.CellDensity.cell_grip", ["Extensions20261119.CellDensity.cell_grip", "Entropic.Extensions20261119.CellDensity.cell_grip"]),
     ("Extensions20261119.CellDensity.eps_le", ["Extensions20261119.CellDensity.eps_le", "Entropic.Extensions20261119.CellDensity.eps_le"]),
     ("Extensions20261119.CellDensity.half_theta_mutual", ["Extensions20261119.CellDensity.half_theta_mutual", "Entropic.Extensions20261119.CellDensity.half_theta_mutual"]),

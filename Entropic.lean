@@ -196,3 +196,5 @@ import Entropic.Extensions20261214.RingMatching
 -- predictability of a layered finite web and what survives a collapse, 2027-01-01.
 import Entropic.Extensions20270101.Predictability
 import Entropic.Extensions20270101.AfterCollapse
+-- Lorentzian geometry, gravitational symbol and Ward identity.
+import Entropic.Lorentzian

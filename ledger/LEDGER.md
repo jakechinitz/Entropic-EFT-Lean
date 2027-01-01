@@ -155,7 +155,7 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C03-04 | A | hard | Spherically reduced Einstein-Hilbert + GHY action | partial: AppFG.reduced_integrand, reduced_prefactor |
 | C03-05 | A | hard | Misner-Sharp mass conservation | proved: AppFG.misner_sharp_conserved |
 | C03-06 | A | easy | q_geo identity | proved (existing): EFT.Gravity.qgeo_from_misnerSharp |
-| C03-07 | A | hard | Birkhoff: static vacuum gives Schwarzschild | partial: BlackHole.vacuum_iff_schwarzschild |
+| C03-07 | A | hard | Birkhoff: static vacuum gives Schwarzschild | partial: BlackHole.vacuum_iff_schwarzschild and Lorentzian.Static.schwarzschild for a static areal-radius curvature ansatz. General spherical staticity is open |
 | C03-08 | A | easy | q_geo = N^2 on Schwarzschild | proved (existing): BlackHole.lapse_sq_eq_qgeo; AppFG.qgeo_inverse_metric |
 | C03-09 | A | easy | Marginal sphere location | proved (existing): BlackHole.qS_sign |
 | C03-10 | E | n | Domain postulate q_geo > 0 | premise (C): domain postulate |
@@ -518,7 +518,7 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C06-08 | A | hard | Reduced vacuum field equations | not formalized (variational calculus on curved 2D metric) (second pass, time-boxed: variational calculus on a curved 2-metric not formalized) |
 | C06-09 | A | medium | Misner-Sharp mass is conserved in vacuum | proved: AppFG.misner_sharp_conserved (pointwise tensor form); BlackHole.vacuum_iff_schwarzschild (static radial form) |
 | C06-10 | A | easy | Multiplier form gives lambda = 0 | proved: AppFG.multiplier_zero |
-| C06-11 | A | hard | Schwarzschild is the unique static spherical vacuum exterior (Birkhoff) | partial: BlackHole.vacuum_iff_schwarzschild (static reduced form); full Birkhoff deferred |
+| C06-11 | A | hard | Schwarzschild is the unique static spherical vacuum exterior (Birkhoff) | partial: BlackHole.vacuum_iff_schwarzschild, Lorentzian.Static.static_iff, Lorentzian.Static.kottler and Lorentzian.Static.schwarzschild (unique mass and constant lapse offset on a nonempty connected static exterior interval). The curvature ansatz is input. General Birkhoff and the global chart are outside this proof |
 | C06-12 | A | easy | q_geo equals N^2 on Schwarzschild exterior; zero at r_h; negative inside | proved (existing): BlackHole.qS_sign, lapse_sq_eq_qgeo; AppFG.qgeo_inverse_metric |
 | C06-13 | C | easy | Agreement with weak-field capacity deficit | proved: AppFG.weak_deficit_matches |
 | C06-14 | A | easy | Dynamical q_geo in terms of Misner-Sharp mass | proved (existing): EFT.Gravity.qgeo_from_misnerSharp |
@@ -855,7 +855,7 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C09-60 | A | hard | Bloch-assembled Hessian annihilates gauge modes | not formalized: Bloch Hessian gauge modes (second pass, time-boxed: Bloch-assembled Regge Hessian not formalized) |
 | C09-61 | C | easy | Edge response to a plane-wave metric | premise C |
 | C09-62 | C | hard | Effective quadratic metric form (linearized Einstein) | premise C |
-| C09-63 | A | medium | Lorentzian kernel counting | not formalized: linearized Einstein kernel counting (second pass, time-boxed: kernel dimension of the linearized Einstein operator for general p not formalized) |
+| C09-63 | A | medium | Lorentzian kernel counting | proved: Lorentzian.Symbol.metricGauge_apply, Lorentzian.Symbol.metric_off_shell, Lorentzian.Symbol.metric_count and Lorentzian.Symbol.physical_dimension (all nonzero real four-momenta, kernel 4 off shell and 6 on the null cone, gauge dimension 4). The continuum operator is input as in C09-62 |
 | C09-64 | B | hard | Sheared-background errors and Newton coefficient | B |
 | C09-65 | A | medium | Staggered constraint complex identities | proved: Sweep.Stag.CG_zero, Sweep.Stag.LG_zero, Sweep.Stag.CK_half, Sweep.Stag.L_symmetric, Sweep.Stag.CK_lambda (C(2K_λ) + dGᵀ = 2(2λ − 1)ΔT) |
 | C09-66 | A | medium | TT frequencies and unit speed | proved: AppH11.lattice_symbol_zero (zeros of k̂²; unit speed limit not separately formalized) |
@@ -1057,7 +1057,7 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C11-43 | A | easy | Both cap readings sit on the c_s^2 pole | proved: AppKN.cap_readings |
 | C11-44 | A | easy | Instantaneous coupling of periodic bounded input | proved: AppKN.instantaneous_coupling |
 | C11-45 | A | easy | Einstein-Hilbert normalization conventions | proved: AppKN.eh_conventions |
-| C11-46 | A | hard | Matter conservation from the Bianchi identity | not formalized: contracted Bianchi identity (differential geometry) (second pass, time-boxed: contracted Bianchi identity needs Lorentzian differential geometry) |
+| C11-46 | A | hard | Matter conservation from the Bianchi identity | proved: Lorentzian.BianchiEvolution.bianchi, Lorentzian.FixedLambda.conserved and Lorentzian.EFT.matter_conservation on a smooth connected Lorentzian chart with Levi-Civita connection, differentiable stress, constant Λ and constant nonzero coupling |
 | C11-47 | A | medium | Trace coupling vanishes for classical radiation | proved: AppKN.maxwell_traceless |
 | C11-48 | A | easy | Lapse expansion | proved: AppKN.lapse_expansion (explicit 2φ² remainder) |
 | C11-49 | A | easy | Conformal factor expansion | proved: Sweep.Alg.conformal_expansion (remainder ≤ 4∣ψ∣³/(1 − 2∣ψ∣)) |
@@ -1149,7 +1149,7 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C12-27 | B | hard | Dwarf dispersion table and c window | B |
 | C12-28 | A | easy | CTP influence functional unitarity conditions | proved: AppKN.influence_unitarity |
 | C12-29 | A | easy | Quasistatic contact: no-slip metric response | proved: AppKN.no_slip_response (a),(b); (c) premise |
-| C12-30 | A | hard | Linear Ward identity from Bianchi; covariance of carrier maps | not formalized: linearized Bianchi (second pass, time-boxed: linearized Bianchi identity not formalized) |
+| C12-30 | A | hard | Linear Ward identity from Bianchi; covariance of carrier maps | proved (linear statement): Lorentzian.Symbol.differential_ward, Lorentzian.Symbol.fourier_response and Lorentzian.Symbol.metric_ward on flat spacetime for C³ perturbations. Nonlinear covariance of carrier maps remains a requirement |
 | C12-31 | C | hard | Kubo retarded kernel sign and noise kernel | premise C |
 | C12-32 | C | medium | Point-mass deep-regime lensing | premise C |
 | C12-33 | A | easy | Causal transport: response function and poles | proved: AppKN.causal_transport |
@@ -1209,7 +1209,7 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C12-87 | C | easy | Composite renewal map is an isometry | proved: AppKN.composite_isometry |
 | C13-01 | A | easy | Primitive face-map dimension count | proved: AppO.face_map_dims (dimension count; unitarity of the CG isomorphism not formalized) |
 | C13-02 | C | hard | Unimodular trace-free field equation | premise (C): unimodular variational restriction; trace-free form taken as input to C13-03 |
-| C13-03 | A | easy | Bianchi integration gives Lambda as integration constant | proved: AppO.unimodular_to_einstein (algebra) + AppO.integration_constant (zero gradient ⇒ constant) |
+| C13-03 | A | easy | Bianchi integration gives Lambda as integration constant | proved: AppO.unimodular_to_einstein, AppO.integration_constant and Lorentzian.EFT.unimodular (trace-free equation plus covariant conservation yields one constant on a connected chart) |
 | C13-04 | A | easy | Vacuum-shift decoupling | proved: AppO.vacuum_shift |
 | C13-05 | A | easy | Constant-mode projection of the release profile | proved: AppO.constant_mode |
 | C13-06 | A | medium | Spatial-average estimator: mean and variance | proved (finite form): AppO.average_mean_var, AppO.average_var_bound (Σ_j v_j∣C_ij∣ ≤ L ⇒ Var ≤ L/V); continuum L¹ version not formalized |
@@ -1217,7 +1217,7 @@ Status: pending unless marked. Kinds: A exact, B numeric, C premise-conditional,
 | C13-08 | E | n | Zero-derivative stress of orthogonal history output | premise (E) |
 | C13-09 | C | hard | Monopole capacity stress and correction order | premise (C) |
 | C13-10 | A | hard | Constrained clock action: field equations | partial: field equations from the action not formalized (variational calculus); stress form used as input by C13-11/13 |
-| C13-11 | A | medium | Geodesic flow and exchange from the clock action | proved: AppO.clock_geodesic (symmetric Hessian + constant norm ⇒ geodesic); exchange currents AppO.currents_sum |
+| C13-11 | A | medium | Geodesic flow and exchange from the clock action | proved: AppO.clock_geodesic, AppO.currents_sum and Lorentzian.EFT.capacity_exchange (gradient exchange from the sourced equation with separately conserved ordinary matter). Action variation remains C13-10 |
 | C13-12 | A | easy | Composition-preserving drain allocation (uniqueness) | proved: PositiveLedger.common_fractional_drain_unique |
 | C13-13 | A | easy | Covariant exchange currents sum to zero | proved: AppO.currents_sum, PositiveLedger.common_drain_conserves |
 | C13-14 | A | easy | Common-clock evolution equations | proved: AppO.common_clock |
