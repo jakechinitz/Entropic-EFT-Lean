@@ -2,6 +2,12 @@
 
 Dated notes for the Lean library, newest first. They were the opening sections of the README until 2026-11-08.
 
+## Side projects moved out (2027-01-01)
+
+Three research notes of 1 January that support no claim of the papers are removed with their Lean: exact renewal
+randomness, the expanding wave, and the coupling of two geometries. They remain in the history at commit 3526789. No
+ledger row or paper cites them.
+
 ## Record order does not fix layer order (2027-01-01)
 
 `Entropic/Clock/ExportOrder.lean` (map: `ledger/EXPORT_ORDER.md`). Under the record rules of H.8, P.8 and P.9 alone, one
@@ -36,7 +42,7 @@ The Regge action, the regular lattice, the time direction and the free quantizat
 and positivity of the full transfer are open. Developed by GPT, checked by Claude, who also recomputed the table
 numerically from the action. No manuscript text changed.
 
-## Regge lattice gravitons, exact renewal and geometry coupling (2027-01-01)
+## Regge lattice gravitons (2027-01-01)
 
 `Entropic/Propagation/` (map: `ledger/REGGE_PROPAGATION.md`): given the Regge weight on the regular lattice and a chosen
 time direction and continuation, the continuum modes obey the linearized Einstein equation, with two helicities ±2,
@@ -44,11 +50,8 @@ massless dispersion, positive norm and a retarded response. C09-61 is proved, C0
 C08-67, C08-68 and C09-63 are updated. The Regge weight itself, the tabulated simplex Hessian and the time direction are
 inputs.
 
-Two research notes with Lean (map: `ledger/RENEWAL_AND_GEOMETRY_20270101.md`). `Exact renewal`: the closure record supplies
-exactly fair outcomes in numbers dividing 48^n, and the Gibbs entropy is the best rate when skipping is allowed.
-`Geometry coupling`: for the two geometries of H.15, renewing only the active registers removes almost all coherence in
-one interval, while three spectator registers can keep it. The theory does not yet select between these. Developed by
-GPT, checked by Claude. No manuscript text changed.
+`QuietRenewal`: if the persistent system evolves by an exact unitary, the exported record is the same for every input.
+Developed by GPT, checked by Claude. No manuscript text changed.
 
 ## Lorentzian gravity proofs (2027-01-01)
 
@@ -66,13 +69,10 @@ the tidal readings are adapted from Emad Mostaque's `physics` repository under i
 (`third_party/emad-physics/LICENSE`). Verified by compiling the six modules with warnings as errors, the axiom audit
 (118 theorems, standard axioms only) and the citation check of the 15 new names. Developed by GPT, checked by Claude.
 
-## Record laws, finite seeds and an expanding wave (2027-01-01; research note and Lean)
+## Record laws (2027-01-01; Lean)
 
-Nine modules (map: `ledger/RECORDS_AND_EXPANDING_WAVE_20270101.md`). Complete quantum instruments give exactly one law on
-infinite record histories. A random seed with M values and a fixed readout stays at distance at least 1 − M/2^k from k
-fair bits, so endless fair randomness needs new input. A solvable wave in an expanding region settles, remembers,
-forgets or oscillates according to the reflection law imposed on it, which is not derived from the theory. Developed by
-GPT, checked by Claude. No paper or ledger row changed.
+`WebHistory` and `RecordLaw` (map: `ledger/FINITE_WEB_PREDICTABILITY_20270101.md`): complete quantum instruments give
+exactly one law on infinite record histories. Developed by GPT, checked by Claude. No paper or ledger row changed.
 
 ## Predictability of a layered finite web (2027-01-01; research note and Lean)
 

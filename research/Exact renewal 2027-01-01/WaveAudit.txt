@@ -1,5 +1,0 @@
-'Entropic.SectorMemory.mark' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Entropic.SectorMemory.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Entropic.SectorMemory.precision' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Entropic.SectorMemory.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Entropic.SectorMemory.indistinguishable' depends on axioms: [propext, Classical.choice, Quot.sound]
