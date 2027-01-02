@@ -2,6 +2,13 @@
 
 Dated notes for the Lean library, newest first. They were the opening sections of the README until 2026-11-08.
 
+## Record order does not fix layer order (2027-01-01)
+
+`Entropic/Clock/ExportOrder.lean` (map: `ledger/EXPORT_ORDER.md`). Under the record rules of H.8, P.8 and P.9 alone, one
+register can visit layers 0, 1, 0 while its history keeps growing. So those rules do not supply the premise of `Arrow.lean`.
+Also proved: layers follow record order exactly when no value drawn in a later layer appears as the old value recorded in
+an earlier one. That condition is an input. C08-71 is updated. Developed by GPT, checked by Claude. No manuscript text changed.
+
 ## Time slices from triangle channels, and a finite transfer test (2027-01-01)
 
 `Entropic/Clock/` (map: `ledger/NATIVE_CLOCK.md`). The one-channel and three-channel triangles of Q.11b store which
