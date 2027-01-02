@@ -198,26 +198,14 @@ import Entropic.Extensions20270101.Predictability
 import Entropic.Extensions20270101.AfterCollapse
 -- Lorentzian geometry, gravitational symbol and Ward identity.
 import Entropic.Lorentzian
--- record laws, finite seeds and the expanding wave, 2027-01-01.
+-- one law on infinite record histories, 2027-01-01.
 import Entropic.WebHistory
 import Entropic.RecordLaw
-import Entropic.ScaleMemory
-import Entropic.AngleTransfer
-import Entropic.WaveWords
-import Entropic.SeedLimits
-import Entropic.ExpandingWave
-import Entropic.TipReadout
-import Entropic.TipPrecision
 -- Regular lattice to the free Lorentzian sector.
 import Entropic.Propagation
--- Exact renewal records and scalar readouts, 2027-01-01.
-import Entropic.RenewalThreshold
-import Entropic.DyadicCoin
+-- exact unitary evolution exports an input-independent record, 2027-01-01.
+import Entropic.TipReadout
 import Entropic.QuietRenewal
-import Entropic.SectorMemory
--- Renewal across two geometries of H.15 and the N.13 volume mode, 2027-01-01.
-import Entropic.SlabDilation
-import Entropic.VolumeCut
 -- Simplex action, reflections and discrete free quantization.
 import Entropic.Foundations
 -- Reconstruction of labelled slices and finite transfer correlations.
